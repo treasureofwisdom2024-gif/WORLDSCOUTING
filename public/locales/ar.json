@@ -1,0 +1,149 @@
+{
+    "nav": {
+        "home": "الرئيسية",
+        "academy": "الأكاديمية",
+        "shop": "المتجر",
+        "cart": "السلة",
+        "profile": "حسابتي",
+        "login": "دخول",
+        "language": "English"
+    },
+    "hero": {
+        "title": "مكتبة عالم الكشافة",
+        "subtitle": "مكتبة فاخرة للكشافة والمعرفة",
+        "description": "اكتشف مجموعة حصرية من الكتب والمواد التدريبية الكشفية من جميع أنحاء العالم",
+        "ctaShop": "تسوق الآن",
+        "ctaAcademy": "ابدأ التعلم",
+        "statsBooks": "+200 كتاب",
+        "statsCourses": "+50 دورة",
+        "statsCountries": "173 دولة",
+        "statsReaders": "+50K قارئ"
+    },
+    "features": {
+        "luxury": {
+            "title": "تجربة فاخرة",
+            "desc": "تصميم أنيق مع تأثيرات زجاجية ثلاثية الأبعاد"
+        },
+        "arabic": {
+            "title": "دعم كامل للعربية",
+            "desc": "واجهة عربية كاملة مع دعم RTL"
+        },
+        "premium": {
+            "title": "محتوى مميز",
+            "desc": "كتب ودورات حصرية من خبراء الكشافة العالميين"
+        },
+        "accessible": {
+            "title": "شامل للجميع",
+            "desc": "تصميم متاح لذوي الهمم مع دعم لغة الإشارة"
+        }
+    },
+    "academy": {
+        "title": "أكاديمية الكشافة",
+        "subtitle": "تعلم من أفضل المدربين الكشفيين في العالم",
+        "free": "مجاني",
+        "premium": "مميز",
+        "all": "الكل",
+        "beginner": "مبتدئ",
+        "intermediate": "متوسط",
+        "advanced": "متقدم",
+        "views": "مشاهدة",
+        "duration": "المدة",
+        "instructor": "المدرب",
+        "startLearning": "ابدأ التعلم",
+        "unlockPremium": "فتح المحتوى المميز",
+        "lessonsCount": "دورة تدريبية",
+        "freeLessons": "دورات مجانية",
+        "premiumLessons": "دورات مميزة"
+    },
+    "products": {
+        "title": "متجر المكتبة",
+        "subtitle": "منتجات كشفية أصلية ومعتمدة",
+        "addToCart": "أضف للسلة",
+        "buyNow": "اشتري الآن",
+        "outOfStock": "نفذ المخزون",
+        "inStock": "متوفر",
+        "sale": "خصم",
+        "bestseller": "الأكثر مبيعاً",
+        "featured": "مميز",
+        "premium": "مميز",
+        "categories": {
+            "all": "الكل",
+            "books": "الكتب",
+            "gear": "المعدات",
+            "courses": "الدورات"
+        },
+        "price": "السعر",
+        "reviews": "تقييم",
+        "stockLeft": "باقي",
+        "viewDetails": "عرض التفاصيل"
+    },
+    "cart": {
+        "title": "سلة التسوق",
+        "empty": "سلتك فارغة",
+        "emptyDesc": "أضف بعض المنتجات للبدء",
+        "subtotal": "المجموع الفرعي",
+        "shipping": "الشحن",
+        "total": "الإجمالي",
+        "checkout": "إتمام الشراء",
+        "continueShopping": "تابع التسوق",
+        "remove": "إزالة",
+        "quantity": "الكمية",
+        "freeShipping": "شحن مجاني",
+        "securePayment": "دفع آمن"
+    },
+    "checkout": {
+        "title": "إتمام الشراء",
+        "billingInfo": "معلومات الفوترة",
+        "fullName": "الاسم الكامل",
+        "email": "البريد الإلكتروني",
+        "phone": "رقم الهاتف",
+        "city": "المدينة",
+        "address": "العنوان",
+        "paymentInfo": "معلومات الدفع",
+        "cardNumber": "رقم البطاقة",
+        "cardName": "الاسم على البطاقة",
+        "expiry": 'تاريخ الانتهاء',
+        "cvv": "CVV",
+        "placeOrder": "تأكيد الطلب",
+        "orderSuccess": "تم تأكيد طلبك بنجاح!",
+        "orderNumber": "رقم الطلب",
+        "orderMessage": "سيتم إرسال تفاصل الطلب إلى بريدك الإلكتروني",
+        "continueShopping": "تابع التسوق",
+        "orderTracking": "تتبع الطلب"
+    },
+    "tracking": {
+        "title": "تتبع الطلب",
+        "orderId": "رقم الطلب",
+        "status": "حالة الطلب",
+        "confirmed": "تم تأكيد الطلب",
+        "processing": "قيد التجهيز",
+        "shipped": "تم الشحن",
+        "delivered": "تم التسليم",
+        "estimatedDelivery": "التوصيل المتوقع خلال 3-5 أيام عمل"
+    },
+    "profile": {
+        "title": "حسابي",
+        "myOrders": "طلباتي",
+        "myCourses": "دوراتي",
+        "settings": "الإعدادات",
+        "logout": "تسجيل الخروج",
+        "welcome": "مرحباً",
+        "ordersCount": "طلب",
+        "coursesCount": "دورة"
+    },
+    "accessibility": {
+        "signLanguage": "ترجمة لإشارة",
+        "signLanguageDesc": "مرر فوق النص لترجمته إلى لغة الإشارة",
+        "highContrast": "تباين عالي",
+        "screenReader": "قارئ شاشة",
+        "skipToContent": "تخطى إلى المحتوى"
+    },
+    "footer": {
+        "description": "مكتبة عالم الكشافة - الوجهة الرسمية للكتب والموارد الكشفية",
+        "quickLinks": "روابط سريعة",
+        "contact": "تواصل معنا",
+        "newsletter": "النشرة الإخبارية",
+        "subscribe": "اشترك",
+        "rights": "© 2025 مكتبة عالم الكشافة. جميع الحقوق محفوظة.",
+        "address": "الرياض، المملكة العربية السعودية",
+        "email": info@scoutlibrary.sa", "phone": "+966 11 234 5678"}}
