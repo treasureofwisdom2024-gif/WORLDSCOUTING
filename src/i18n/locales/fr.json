@@ -1,0 +1,139 @@
+﻿{
+  "nav": {
+    "title": "Monde du Scoutisme",
+    "group": "Groupe Al-Fahoud",
+    "home": "Accueil",
+    "about": "Qui Sommes-Nous",
+    "whatWeDo": "Ce Que Nous Faisons",
+    "events": "أ‰vأ©nements",
+    "newsroom": "Espace Presse",
+    "library": "Bibliothأ¨que",
+    "store": "Boutique",
+    "games": "Jeux",
+    "contact": "Contact",
+    "joinUs": "Rejoignez-nous"
+  },
+  "hero": {
+    "slides": [
+      {
+        "badge": "Monde du Scoutisme",
+        "title": "La Force dans le Dأ©fi",
+        "subtitle": "La Croissance par l'Action",
+        "description": "Auto-أ©ducation par les huit أ©lأ©ments essentiels du scoutisme mondial."
+      },
+      {
+        "badge": "Art des Bois",
+        "title": "Compأ©tences de Plein Air",
+        "subtitle": "Pionniأ©risme et Nature",
+        "description": "Maأ®triser les brأھlages, les nإ“uds et la survie en plein air."
+      },
+      {
+        "badge": "Camping",
+        "title": "L'Art du Camping",
+        "subtitle": "Soyez Prأھts",
+        "description": "Crأ©er un foyer dans la nature avec discipline et ingأ©niositأ©."
+      },
+      {
+        "badge": "Leadership",
+        "title": "Leadership Serviteur",
+        "subtitle": "Guider la Patrouille",
+        "description": "Dأ©velopper le caractأ¨re et la responsabilitأ© grأ¢ce au systأ¨me de patrouille."
+      },
+      {
+        "badge": "ODD",
+        "title": "Scouts pour les ODD",
+        "subtitle": "Impacter le Futur",
+        "description": "Agir localement pour atteindre les Objectifs de Dأ©veloppement Durable."
+      },
+      {
+        "badge": "Valeurs",
+        "title": "Promesse et Loi",
+        "subtitle": "Notre Code Sacrأ©",
+        "description": "Les valeurs qui guident chaque action et dأ©cision que nous prenons."
+      },
+      {
+        "badge": "Inclusion",
+        "title": "Ponts d'Espoir",
+        "subtitle": "Inclusion pour Tous",
+        "description": "Scoutisme intأ©grأ© pour les jeunes handicapأ©s et leurs pairs."
+      },
+      {
+        "badge": "Patrimoine",
+        "title": "Traditions Scoutes",
+        "subtitle": "Hأ©ritage Al-Fahoud",
+        "description": "Prأ©server l'hأ©ritage d'Alexandria Scouts Hub et du Groupe Al-Fahoud."
+      },
+      {
+        "badge": "Service",
+        "title": "Service aux Autres",
+        "subtitle": "Foi en Action",
+        "description": "Faire une bonne action chaque jour pour aider أ  construire un monde meilleur."
+      },
+      {
+        "badge": "Fraternitأ©",
+        "title": "Fraternitأ© Mondiale",
+        "subtitle": "Un Monde, Un Scout",
+        "description": "Liأ©s par l'esprit de paix et d'amitiأ© internationale."
+      }
+    ],
+    "explore": "Explorer le Concept",
+    "watchStory": "Voir l'Histoire"
+  },
+  "footer": {
+    "branding": "Monde du Scoutisme - Groupe Al-Fahoud",
+    "description": "Le Monde du Scoutisme â€” La plateforme mondiale complأ¨te du scoutisme. La force dans le dأ©fi, l'espoir dans l'inclusion.",
+    "newsletter": "Bulletin",
+    "emailPlaceholder": "Votre adresse e-mail",
+    "subscribe": "S'abonner",
+    "rights": "Tous droits rأ©servأ©s",
+    "sections": {
+      "organization": "Organisation",
+      "resources": "Ressources",
+      "quickLinks": "Liens Rapides"
+    },
+    "links": {
+      "whoWeAre": "Qui Sommes-Nous",
+      "leadership": "أ‰quipe de Direction",
+      "partnerships": "Partenariats",
+      "visualIdentity": "Identitأ© Visuelle",
+      "scoutMethod": "Mأ©thode Scoute",
+      "safeFromHarm": "أ€ l'Abri de la Maltraitance",
+      "sdgs": "Durabilitأ©",
+      "guides": "Guides et Outils",
+      "privacyPolicy": "Confidentialitأ©",
+      "termsOfUse": "Conditions",
+      "contactUs": "Contact",
+      "childSafety": "Sأ©curitأ© des Enfants"
+    }
+  },
+  "store": {
+    "title": "Boutique Scoute Inclusive",
+    "subtitle": "أ‰quipement Al-Fahoud â€” Qualitأ© et excellence",
+    "search": "Rechercher un produit...",
+    "addToCart": "Ajouter au Panier",
+    "inquire": "Demander le Prix",
+    "estimatedPrice": "Prix Estimأ©",
+    "talkToExpert": "Parler أ  un Expert",
+    "helpTitle": "Besoin d'aide pour choisir le bon produit ?",
+    "helpDesc": "Nos experts sont lأ  pour vous aider أ  obtenir les meilleures solutions inclusives.",
+    "qualityGuaranteed": "Qualitأ© Garantie",
+    "egp": "EGP",
+    "usd": "USD",
+    "relatedGear": "أ‰quipement Liأ©",
+    "viewInStore": "Voir en Boutique",
+    "departments": {
+      "blind": "Dأ©ficience Visuelle",
+      "sign": "Sourds et Malentendants",
+      "motor": "Mobilitأ© Rأ©duite",
+      "general": "Scouts Standards",
+      "comprehensive": "Le Coin Complet"
+    }
+  },
+  "common": {
+    "loading": "Chargement...",
+    "returnToCity": "Retour أ  la Ville",
+    "language": "Langue",
+    "internalWiki": "Monde du Scoutisme - Wiki Interne",
+    "officialResource": "Ressource de Connaissance Officielle"
+  }
+}

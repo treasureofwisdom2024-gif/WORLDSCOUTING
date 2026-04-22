@@ -31,6 +31,7 @@ export interface User {
     joinDate: string;
     status: string;
     statusEn: string;
+    role?: 'admin' | 'user' | 'leader';
     achievements: Achievement[];
     activities: Activity[];
 }

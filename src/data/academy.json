@@ -1,0 +1,155 @@
+[
+  {
+    "id": "acad-1",
+    "title": { "ar": "أساسيات الكشافة للأشبال", "en": "Scouting Basics for Cubs" },
+    "description": { "ar": "برنامج مبسط لفهم التقاليد الكشفية والتحية والمبادئ الأولى.", "en": "A simplified program to understand scouting traditions, salutes, and first principles." },
+    "stage": "primary",
+    "subject": "scouting",
+    "thumbnail": "https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-2",
+    "title": { "ar": "مقدمة في البرمجة والتقنية", "en": "Intro to Programming and Tech" },
+    "description": { "ar": "تعريف الكشافة بأساسيات البرمجة وكيفية تفعيل التكنولوجيا في المشاريع الكشفية.", "en": "Introducing scouts to programming basics and how to leverage tech in scouting projects." },
+    "stage": "preparatory",
+    "subject": "technology",
+    "thumbnail": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-3",
+    "title": { "ar": "تاريخ الحركة الكشفية العالمية", "en": "History of the Global Scouting Movement" },
+    "description": { "ar": "رحلة تاريخية مفصلة عن مؤسس الحركة وأهم التطورات العالمية عبر العصور.", "en": "A detailed historical journey of the founder and major global developments." },
+    "stage": "secondary",
+    "subject": "history",
+    "thumbnail": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-4",
+    "title": { "ar": "ألعاب اللياقة الدماغية", "en": "Brain Fitness Games" },
+    "description": { "ar": "أنشطة تفاعلية لتنمية مهارات التفكير السريع والذاكرة لأطفال رياض الأطفال.", "en": "Interactive activities to develop quick thinking and memory for KG children." },
+    "stage": "kg",
+    "subject": "sports",
+    "thumbnail": "https://images.unsplash.com/photo-1549737328-8b9f32528136?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-5",
+    "title": { "ar": "تقنيات التخييم والملاحة الفلكية", "en": "Camping Tech & Celestial Navigation" },
+    "description": { "ar": "دمج التكنولوجيا مع الخلاء لمعرفة الاتجاهات وحساب مسارات النجوم.", "en": "Combining technology with the outdoors for directions and stargazing paths." },
+    "stage": "secondary",
+    "subject": "scouting",
+    "thumbnail": "https://images.unsplash.com/photo-1536697246787-1f276329e4fa?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-quran-1",
+    "title": { "ar": "دروس التجويد والقراءات السبع", "en": "Tajweed & The Seven Qira'at" },
+    "description": { "ar": "شرح مفصل لأحكام التجويد وأساسيات الاختلاف بين القراءات السبع المتواترة.", "en": "Detailed explanation of Tajweed rules and the foundations of the seven Qira'at." },
+    "stage": "preparatory",
+    "subject": "quran",
+    "thumbnail": "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-quran-2",
+    "title": { "ar": "حفظ واستماع: منارة القرآن", "en": "Hifz & Listening: Quran Beacon" },
+    "description": { "ar": "منصة تفاعلية للحفظ والمراجعة مع استماع لمشاهير القراء بمختلف الروايات.", "en": "Interactive platform for memorization and revision with audio from famous reciters in various narrations." },
+    "stage": "primary",
+    "subject": "quran",
+    "thumbnail": "https://images.unsplash.com/photo-1584281729288-6110d97f47b5?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-scout-6",
+    "title": { "ar": "عقد وربطات الحبال المتقدمة", "en": "Advanced Knots & Lashings" },
+    "description": { "ar": "إتقان العقد الكشفية الاحترافية لبناء الجسور والأبراج الخشبية.", "en": "Mastering professional scout knots to build bridges and wooden towers." },
+    "stage": "secondary",
+    "subject": "scouting",
+    "thumbnail": "https://images.unsplash.com/photo-1510134017618-69317537bced?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-scout-7",
+    "title": { "ar": "فن القيادة الكشفية", "en": "Art of Scout Leadership" },
+    "description": { "ar": "تطوير مهارات القائد الصغير وكيفية إدارة الطلائع بنجاح.", "en": "Developing the junior leader skills and how to manage patrols successfully." },
+    "stage": "preparatory",
+    "subject": "scouting",
+    "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-scout-8",
+    "title": { "ar": "رحلة الخلاء الطويلة", "en": "The Long Expedition" },
+    "description": { "ar": "كيفية التخطيط لرحلات السير الطويلة وحمل الحقائب والمبيت في الغابات.", "en": "How to plan long hiking trips, carry packs, and camp in forests." },
+    "stage": "secondary",
+    "subject": "scouting",
+    "thumbnail": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-tech-6",
+    "title": { "ar": "إنترنت الأشياء في الكشافة", "en": "IoT in Scouting" },
+    "description": { "ar": "استخدام الحساسات الذكية في المعسكرات لمراقبة البيئة والصحة.", "en": "Using smart sensors in camps for environmental and health monitoring." },
+    "stage": "secondary",
+    "subject": "technology",
+    "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-tech-7",
+    "title": { "ar": "الإسعافات الأولية الرقمية", "en": "Digital First Aid" },
+    "description": { "ar": "استخدام تطبيقات الهواتف الذكية والساعات في حالات الطوارئ الطبية.", "en": "Using smartphone apps and watches in medical emergencies." },
+    "stage": "preparatory",
+    "subject": "technology",
+    "thumbnail": "https://images.unsplash.com/photo-1576091160550-217359f4b162?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-tech-8",
+    "title": { "ar": "التصوير الجوي والدرون", "en": "Aerial Photography & Drones" },
+    "description": { "ar": "أساسيات قيادة الطائرات بدون طيار للتصوير الكشفي والاستطلاع.", "en": "Basics of flying drones for scouting photography and reconnaissance." },
+    "stage": "secondary",
+    "subject": "technology",
+    "thumbnail": "https://images.unsplash.com/photo-1473968512647-3e44a224fe8f?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-tech-9",
+    "title": { "ar": "تصميم الألعاب الكشفية", "en": "Scout Game Design" },
+    "description": { "ar": "كيفية بناء ألعاب تعليمية كشفية باستخدام منصات بسيطة.", "en": "How to build educational scouting games using simple platforms." },
+    "stage": "primary",
+    "subject": "technology",
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-quran-3",
+    "title": { "ar": "تفسير آيات الطبيعة", "en": "Tafsir: Verses of Nature" },
+    "description": { "ar": "شرح الآيات التي تتحدث عن الكون والجبال والمخلوقات من منظور كشفي.", "en": "Explaining verses about the universe, mountains, and creatures from a scout perspective." },
+    "stage": "secondary",
+    "subject": "quran",
+    "thumbnail": "https://images.unsplash.com/photo-1444464666168-49d633b867ad?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-quran-4",
+    "title": { "ar": "أخلاق الكشافة من القرآن", "en": "Scout Ethics from Quran" },
+    "description": { "ar": "ربط قانون الكشافة بالأخلاق القرآنية والقدوات النبوية.", "en": "Linking the scout law with Quranic ethics and prophetic examples." },
+    "stage": "primary",
+    "subject": "quran",
+    "thumbnail": "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  },
+  {
+    "id": "acad-quran-5",
+    "title": { "ar": "آداب المسلم الصغير", "en": "Etiquette for Young Muslims" },
+    "description": { "ar": "دروس يومية للأشبال حول الآداب الإسلامية المستمدة من السنة.", "en": "Daily lessons for cubs on Islamic etiquette derived from the Sunnah." },
+    "stage": "kg",
+    "subject": "quran",
+    "thumbnail": "https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&q=80&w=600",
+    "link": "/academy/training"
+  }
+]

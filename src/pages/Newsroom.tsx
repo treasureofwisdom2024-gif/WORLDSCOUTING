@@ -5,6 +5,7 @@ import { Calendar, Tag, Share2, Search, Filter, ArrowRight, Clock, Newspaper } f
 import { useSanityData } from '../hooks/useSanity';
 import { urlFor } from '../lib/sanity';
 import { NewsItem } from '../types/news';
+import YoutubeGallery from '../components/YoutubeGallery';
 
 const Newsroom = () => {
     const { t, i18n } = useTranslation();
@@ -201,6 +202,9 @@ const Newsroom = () => {
                     )}
                 </div>
             </section>
+
+            {/* YouTube Gallery Section */}
+            <YoutubeGallery />
 
             {/* Media Resources Section */}
             <section className="py-20 bg-slate-900/50">

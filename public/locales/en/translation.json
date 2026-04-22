@@ -1,0 +1,295 @@
+{
+  "common": {
+    "switchLanguage": "Switch Language",
+    "all": "All",
+    "loading": "Loading...",
+    "search": "Search...",
+    "error": "An error occurred",
+    "returnToCity": "Return to City",
+    "success": "Operation successful",
+    "delete_confirm": "Are you sure you want to delete?"
+  },
+  "nav": {
+    "title": "Scout World",
+    "group": "Fahoud City",
+    "home": "Home",
+    "academy": "Academy",
+    "library": "Library",
+    "shop": "Store",
+    "games": "Field",
+    "contact": "Contact",
+    "whoWeAre": "Who We Are",
+    "whatWeDo": "What We Do",
+    "news": "News",
+    "events": "Events",
+    "magazine": "Magazine",
+    "login": "Login",
+    "register": "Register",
+    "loginTitle": "City Login",
+    "registerTitle": "Join Leopards"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter your full name",
+    "emailPlaceholder": "example@domain.com",
+    "passwordPlaceholder": "••••••••",
+    "loginBtn": "Enter the City",
+    "registerBtn": "Join Alfohod",
+    "processing": "Processing...",
+    "loginSuccess": "Login Successful",
+    "loginError": "Login Error",
+    "registerSuccess": "Registration Successful",
+    "registerError": "Registration Error",
+    "verifyEmail": "Check your email to confirm your account",
+    "securityAlert": "Security Alert (Hardware Lock)",
+    "deviceLocked": "This device is already linked to a Fahoud account. Multi-account login from the same device is restricted.",
+    "close": "Close"
+  },
+  "hero": {
+    "title": "Digital Scout World",
+    "subtitle": "Adventure, Skill, Leadership",
+    "welcome": "Welcome to Leopards Digital City!",
+    "cta_primary": "Start Journey",
+    "cta_secondary": "City Tour",
+    "badge": "Al-Fahoud Scouting Group",
+    "explore": "Explore Now",
+    "watchStory": "Watch Story",
+    "slides": {
+      "0": { "badge": "Fahoud Way", "title": "Scout Method", "subtitle": "Global Educational System", "description": "Learning by doing in small groups to achieve maximum growth and impact." },
+      "1": { "badge": "Outdoors", "title": "Woodcraft", "subtitle": "Camping & Survival", "description": "Mastering the art of living in nature and self-reliance in all environments." },
+      "2": { "badge": "Adventure", "title": "Camping Skills", "subtitle": "Wilderness Journey", "description": "Building shelters, safe fire management, and environmental preservation." },
+      "3": { "badge": "Youth Leaders", "title": "Leadership Development", "subtitle": "Where Future Leaders Are Made", "description": "Developing leadership and responsibility in youth to serve their communities." },
+      "4": { "badge": "SDGs", "title": "Sustainability Goals", "subtitle": "For a Better World", "description": "Contributing to the UN SDGs through meaningful community engagement." },
+      "5": { "badge": "Promise", "title": "Promise & Law", "subtitle": "Our Constitution", "description": "Committing to high principles and the scout promise that guides us." },
+      "6": { "badge": "Craftsmanship", "title": "Handicrafts", "subtitle": "Nature's Creativity", "description": "Making tools and artistic models using wood, rope, and natural resources." },
+      "7": { "badge": "Navigation", "title": "Maps & Compass", "subtitle": "Compass of Your Life", "description": "Learning to read maps and using compass and stars to find your way." },
+      "8": { "badge": "Service", "title": "Community Service", "subtitle": "Be Prepared to Serve", "description": "Improving our surroundings and helping others whenever possible." },
+      "9": { "badge": "Challenge", "title": "Strength & Activity", "subtitle": "Fitness & Intelligence", "description": "Integrated physical and mental activities to hone character and build strength." }
+    }
+  },
+  "access": {
+    "gatewayBadge": "Universal Access Gateway",
+    "title": "Choose Your Browsing Mode",
+    "desc": "We believe in the right to knowledge for all. Choose the mode that suits your needs for a tailored experience.",
+    "active": "Currently Active",
+    "modes": {
+      "standard": { "title": "Standard Mode", "desc": "Normal browsing with all visual and technical features." },
+      "audio": { "title": "Voice Assist", "desc": "Full support for blind and visually impaired through text-to-speech." },
+      "sign": { "title": "Sign Language", "desc": "AI Sign Language assistant for deaf and hard of hearing support." },
+      "motor": { "title": "Motor Support", "desc": "Facilitating navigation for those with physical challenges through custom shortcuts." }
+    }
+  },
+  "academy": {
+    "title": "Educational Academy",
+    "subtitle": "A comprehensive curriculum linking scouting skills with academic subjects.",
+    "training": "Visual Training",
+    "freeCourses": "Free Courses",
+    "premiumCourses": "Premium Courses",
+    "searchPlaceholder": "Search for training...",
+    "knowledgeCheck": "Knowledge Check",
+    "wrongAnswer": "Wrong answer! Focus and try again.",
+    "correctAnswer": "Correct answer!",
+    "next": "Next",
+    "lockedPath": "Locked Path",
+    "lockedDesc": "This path requires premium subscription activation. Enter code to proceed.",
+    "activateNow": "Activate Now",
+    "invalidCode": "Invalid activation code",
+    "curriculum": "Program Curriculum",
+    "certificateReady": "Success! Get your certificate",
+    "fullNamePlaceholder": "Full Name",
+    "printCertificate": "Download Certificate",
+    "stages": {
+      "all": "All Stages",
+      "kg": "Kindergarten",
+      "primary": "Cubs / Brownies",
+      "preparatory": "Scouts / Guides",
+      "secondary": "Venture / Rangers",
+      "university": "Rovers"
+    },
+    "subjects": {
+      "all": "All",
+      "quran": "Holy Quran",
+      "scouting": "Scout Skills",
+      "languages": "Languages",
+      "mathematics": "Mathematics",
+      "science": "Science",
+      "history": "Scout History",
+      "technology": "Programming & Tech",
+      "sports": "Sports",
+      "animation": "Animation"
+    }
+  },
+  "library": {
+    "title": "Digital Library",
+    "subtitle": "Mirror of Scout Knowledge. Explore thousands of books and interactive guides.",
+    "search": "Search library...",
+    "all": "All",
+    "noResources": "No resources matching your search",
+    "buy": "Buy",
+    "categories": {
+      "training": "Training Kits",
+      "tradition": "Scout Traditions",
+      "curriculum": "New Curricula",
+      "skills": "Woodcraft Skills",
+      "history": "Scout History",
+      "media": "Scout Media",
+      "first-aid": "First Aid",
+      "leadership": "Leadership"
+    }
+  },
+  "shop": {
+    "title": "Fahoud Store",
+    "subtitle": "Equip yourself for your next adventure with the best certified gear.",
+    "cart": "Shopping Cart",
+    "checkout": "Checkout",
+    "currency": "Currency",
+    "land_scouting": "Land Scouting",
+    "sea_scouting": "Sea Scouting",
+    "air_scouting": "Air Scouting",
+    "girl_guides": "Girl Guides",
+    "addToCart": "Add to Cart",
+    "outOfStock": "Out of Stock"
+  },
+  "store": {
+    "title": "Fahoud Store",
+    "subtitle": "Equip yourself for your next adventure with the best certified gear.",
+    "cart": "Shopping Cart",
+    "checkout": "Checkout",
+    "currency": "Currency",
+    "land": "Land Scouting",
+    "sea": "Sea Scouting",
+    "air": "Air Scouting",
+    "guides": "Girl Guides",
+    "addToCart": "Add to Cart",
+    "outOfStock": "Out of Stock"
+  },
+  "whatWeDo": {
+    "title": "What We Do at Fahoud",
+    "desc": "We build strong generations striving to leave a positive mark in society through learning skills and living in nature.",
+    "cta": "Discover Our Mission",
+    "badge": "Our Programs & Activities",
+    "ourPrograms": "Our Programs",
+    "integratedDesign": "Integrated design combining adventure, learning, and community service",
+    "sdgTitle": "Scouts for SDGs",
+    "sdgDesc": "Leopards adopt the Scouts for SDGs initiative launched by WOSM to empower youth for 2030 goals.",
+    "safeFromHarmTitle": "Safe from Harm",
+    "safeFromHarmDesc": "We commit to the Safe from Harm policy approved by WOSM, putting youth safety first in every activity.",
+    "features": {
+      "leadership": { "title": "Leadership", "desc": "Empowering youth to take responsibility and make decisions." },
+      "inclusion": { "title": "Inclusion", "desc": "The first scout group to integrate people of determination with their peers." },
+      "civic": { "title": "Civic Engagement", "desc": "Instilling values of service and positive community participation." },
+      "transformative": { "title": "Transformation", "desc": "Nature adventures that hone character and body." }
+    },
+    "programs": {
+      "camps": { "title": "Camps & Nature Trips", "desc": "Seasonal training camps and life skills in nature." },
+      "badges": { "title": "Badges & Advancement", "desc": "Progressive competency badge system for self-development." },
+      "leadership": { "title": "Youth Leadership Programs", "desc": "Training youth on leadership, planning, and project management." },
+      "volunteer": { "title": "Volunteering & Service", "desc": "Community service initiatives in Alexandria." },
+      "environment": { "title": "Environmental Education", "desc": "Environmental awareness programs and nature protection activities." },
+      "lifeSkills": { "title": "Life Skills", "desc": "Workshops in first aid, communication, and problem-solving." }
+    },
+    "sfhPrinciples": [
+      "Training all leaders on approved youth protection policies",
+      "Clear procedures for reporting any safety concerns",
+      "Specific supervision ratios to ensure participant safety",
+      "Inclusive and safe environment free from discrimination",
+      "Mandatory parental consent for all activities",
+      "Prior risk assessment for each activity according to international standards"
+    ]
+  },
+  "whoWeAre": {
+    "title": "About Al-Fahoud",
+    "subtitle": "We believe every young person has the potential to make a positive change in the world.",
+    "badge": "Our Story & Mission",
+    "vision": "Our Vision",
+    "visionDesc": "Building a generation of youth capable of leadership and effective contribution to society.",
+    "mission": "Our Mission",
+    "missionDesc": "Contributing to youth development to achieve their full physical, mental, social, and spiritual potential.",
+    "scoutMethod": "Scout Method",
+    "scoutMethodDesc": "An integrated educational system of eight interconnected elements for scout goals.",
+    "leadershipModel": "Scout Leadership Model",
+    "leadershipDesc": "Youth are the key drivers of decisions and activities, while adult leaders provide support.",
+    "quote": "We believe leadership is not a position but a daily practice - and every scout is a leader.",
+    "methodElements": {
+      "law": { "title": "Scout Promise & Law", "desc": "The moral foundation that every scout commits to." },
+      "patrol": { "title": "Patrol System", "desc": "Small groups led by youth themselves." },
+      "doing": { "title": "Learning by Doing", "desc": "Education through direct experience and practical activities." },
+      "outdoors": { "title": "Life in the Outdoors", "desc": "Nature is the classroom for camping and trips." },
+      "symbolic": { "title": "Scout Symbolism", "desc": "Badges and symbols that enhance belonging and identity." },
+      "service": { "title": "Community Service", "desc": "Commitment to helping others and leaving the world better." },
+      "progression": { "title": "Progressive Personal Development", "desc": "A progressive curriculum that respects growth stages." },
+      "adult": { "title": "Adult Leader Support", "desc": "The scout leader is a facilitator and mentor supporting youth." }
+    }
+  },
+  "stats": {
+    "activeScouts": "Over 500 Scouts",
+    "location": "From All Governorates",
+    "globalDesc": "We are one family united by noble principles striving for global excellence.",
+    "years": "Years of Service",
+    "camps": "Annual Camps",
+    "sdgTitle": "Contribution to SDGs",
+    "sdgDesc": "\"Scouting for a better world\" - working together for a bright future.",
+    "members": "Scout Members",
+    "awards": "Badges & Awards",
+    "events": "Annual Events",
+    "groups": "Scout Patrols"
+  },
+  "latestNews": {
+    "title": "Fahoud News",
+    "subtitle": "Follow latest events and achievements in our group.",
+    "readMore": "Read More",
+    "items": {
+      "news1": { "title": "Annual Winter Camp Starts", "date": "April 14, 2026", "category": "Camps" },
+      "news2": { "title": "Honoring Fahoud Pioneers", "date": "April 12, 2026", "category": "Awards" },
+      "news3": { "title": "Launching Digital Learning Platform", "date": "April 10, 2026", "category": "Technology" }
+    }
+  },
+  "footer": {
+    "branding": "Scout World - Fahoud City",
+    "rights": "All Rights Reserved © 2026",
+    "linksTitle": "Quick Links",
+    "social": "Follow Us On",
+    "description": "Scout World — The comprehensive global scout platform. Strength in challenge, hope in inclusion.",
+    "newsletter": "Newsletter",
+    "emailPlaceholder": "Your Email",
+    "subscribe": "Subscribe Now",
+    "sections": {
+      "organization": "Organization",
+      "resources": "Resources",
+      "quickLinks": "Quick Links"
+    },
+    "links": {
+      "whoWeAre": "Who We Are",
+      "leadership": "Leadership Team",
+      "partnerships": "Partnerships",
+      "visualIdentity": "Visual Identity",
+      "scoutMethod": "Scout Method",
+      "safeFromHarm": "Safe from Harm",
+      "sdgs": "Sustainability",
+      "guides": "Guides & Tools",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfUse": "Terms of Use",
+      "contactUs": "Contact Us",
+      "childSafety": "Child Safety"
+    }
+  },
+  "groups": {
+    "gateway": "Scout Groups Gateway",
+    "gatewayDesc": "Discover the various scout groups affiliated with Al-Fahoud group.",
+    "gallery": "Photo Gallery",
+    "videoLibrary": "Video Library",
+    "announcements": "Announcements",
+    "backToGroups": "Back to Groups",
+    "enterHQ": "Enter HQ",
+    "latestPhotos": "Latest Photos",
+    "featuredVideo": "Featured Video"
+  },
+  "cta": {
+    "title": "Join Al-Fahoud Today",
+    "desc": "Be part of the largest scout movement and start your journey of adventure."
+  }
+}

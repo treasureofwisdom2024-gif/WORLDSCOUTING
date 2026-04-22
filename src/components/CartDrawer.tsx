@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Plus, Minus, Trash2, ShoppingBag, Truck, Shield, ArrowRight } from 'lucide-react';
-import { useCart } from '../context/CartContext';
+import { useCart } from '../contexts/CartContext';
 
 const CartDrawer = () => {
     const { i18n } = useTranslation();
@@ -59,7 +59,7 @@ const CartDrawer = () => {
                                 </div>
                             ) : (
                                 <AnimatePresence>
-                                    {state.items.map((item: import('../context/CartContext').CartItem) => (
+                                    {state.items.map((item: import('../contexts/CartContext').CartItem) => (
                                         <motion.div
                                             key={item.product.id}
                                             layout

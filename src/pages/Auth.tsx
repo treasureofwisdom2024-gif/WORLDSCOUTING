@@ -5,7 +5,7 @@ import {
     Mail, Lock, Eye, EyeOff, User, ArrowRight, CheckCircle,
     AlertCircle, Loader2, Shield
 } from 'lucide-react';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../contexts/AuthContext';
 
 type AuthMode = 'login' | 'register' | 'forgot';
 

@@ -7,7 +7,7 @@ import {
     Truck, ShieldCheck, RotateCcw, Award, TrendingUp
 } from 'lucide-react';
 import { products as staticProducts, shopCategories, searchProducts } from '../data/shopProducts';
-import { useCart } from '../context/CartContext';
+import { useCart } from '../contexts/CartContext';
 import ProductModal from '../components/ProductModal';
 import { useSanityData } from '../hooks/useSanity';
 import { Product } from '../data/shopProducts';
@@ -412,8 +412,8 @@ const Shop = () => {
                                                         onClick={() => { addItem(product); openCart(); }}
                                                         disabled={!product.inStock}
                                                         className={`w-full py-3 rounded-xl font-semibold text-sm transition-all duration-300 flex items-center justify-center gap-2 ${product.inStock
-                                                                ? 'bg-gradient-to-r from-purple-600 to-violet-600 text-white hover:from-purple-500 hover:to-violet-500 shadow-lg shadow-purple-500/25'
-                                                                : 'bg-gray-700 text-gray-400 cursor-not-allowed'
+                                                            ? 'bg-gradient-to-r from-purple-600 to-violet-600 text-white hover:from-purple-500 hover:to-violet-500 shadow-lg shadow-purple-500/25'
+                                                            : 'bg-gray-700 text-gray-400 cursor-not-allowed'
                                                             }`}
                                                     >
                                                         <ShoppingCart size={16} />

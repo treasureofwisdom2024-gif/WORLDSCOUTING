@@ -6,7 +6,7 @@ export const client = createClient({
     dataset: import.meta.env.VITE_SANITY_DATASET || 'production',
     apiVersion: import.meta.env.VITE_SANITY_API_VERSION || '2023-05-03',
     useCdn: true, // `false` if you want to ensure fresh data
-    token: import.meta.env.VITE_SANITY_API_TOKEN, // Optional, only if you need to bypass CORS or write
+    token: import.meta.env.VITE_SANITY_TOKEN, // Optional, only if you need to bypass CORS or write
 });
 
 const builder = imageUrlBuilder(client);

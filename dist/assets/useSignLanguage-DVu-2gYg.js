@@ -1,0 +1,1 @@
+import{T as e}from"./index-CbgtRivV.js";function t(){let{isSignMode:t,setSignVideo:n}=e();return{getSignProps:e=>t?{"data-sign":e,onClick:()=>{n(null),setTimeout(()=>n(e),50)}}:{},isSignMode:t}}export{t};

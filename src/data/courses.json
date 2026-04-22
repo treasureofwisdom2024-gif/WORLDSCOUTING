@@ -1,0 +1,1406 @@
+[
+    {
+        "id": "scouting-basics",
+        "title": {
+            "ar": "أساسيات العقد والربطات الكشفية",
+            "en": "Scout Knots and Lashings Basics"
+        },
+        "description": {
+            "ar": "تعلم كيفية ربط العقد الأساسية (الوتدية، الأفقية، التوصيلية) واستخداماتها في التخييم.",
+            "en": "Learn basic scout knots (clove hitch, reef knot, sheet bend) and their camping applications."
+        },
+        "access": "free",
+        "category": "land",
+        "price": {
+            "EGP": 0,
+            "USD": 0,
+            "EUR": 0
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1510134017618-69317537bced?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "knot-1",
+                "title": {
+                    "ar": "العقدة الوتدية: الربط السريع",
+                    "en": "Clove Hitch: Quick Fastening"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "isFree": true,
+                "durationHours": 0.2,
+                "mcq": {
+                    "question": {
+                        "ar": "ما هي استخدامات العقدة الوتدية الأساسية؟",
+                        "en": "What is the primary use of the clove hitch?"
+                    },
+                    "options": [
+                        {
+                            "ar": "ربط حبلين معاً",
+                            "en": "Joining two ropes"
+                        },
+                        {
+                            "ar": "تثبيت حبل في عمود أو سارية",
+                            "en": "Fastening a rope to a post or spar"
+                        },
+                        {
+                            "ar": "تكوين حلقة ثابتة",
+                            "en": "Forming a fixed loop"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "knot-2",
+                "title": {
+                    "ar": "العقدة المسطحة: الربط الأساسي",
+                    "en": "Reef Knot: The Basic Knot"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+                "isFree": true,
+                "durationHours": 0.2,
+                "mcq": {
+                    "question": {
+                        "ar": "متى تُستخدم العقدة المسطحة؟",
+                        "en": "When is the reef knot used?"
+                    },
+                    "options": [
+                        {
+                            "ar": "لربط شيء ثقيل جداً",
+                            "en": "Tying very heavy loads"
+                        },
+                        {
+                            "ar": "ربط نهايتي حبل واحد حول حزمة",
+                            "en": "Joining two ends around a bundle"
+                        },
+                        {
+                            "ar": "بناء الجسور",
+                            "en": "Building bridges"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "knot-3",
+                "title": {
+                    "ar": "عقدة الربط التوصيلية",
+                    "en": "Sheet Bend: Joining Two Ropes"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+                "isFree": false,
+                "durationHours": 0.25,
+                "mcq": {
+                    "question": {
+                        "ar": "ما ميزة عقدة الربط التوصيلية على غيرها؟",
+                        "en": "What is special about the sheet bend?"
+                    },
+                    "options": [
+                        {
+                            "ar": "تربط حبلين بسماكتين مختلفتين",
+                            "en": "Joins ropes of different thicknesses"
+                        },
+                        {
+                            "ar": "أسهل عقدة تُفك",
+                            "en": "Easiest knot to untie"
+                        },
+                        {
+                            "ar": "مخصصة للبحارة فقط",
+                            "en": "For sailors only"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    },
+    {
+        "id": "first-aid-intro",
+        "title": {
+            "ar": "مقدمة في الإسعافات الأولية الميدانية",
+            "en": "Intro to Field First Aid"
+        },
+        "description": {
+            "ar": "دليل الكشاف للتعامل مع الجروح والحروق الطفيفة وتجبير العظام في الخلاء.",
+            "en": "A scout's guide to handling minor cuts, burns, and splinting in the wild."
+        },
+        "access": "free",
+        "category": "land",
+        "price": {
+            "EGP": 0,
+            "USD": 0,
+            "EUR": 0
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1576091160550-217359f4b162?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "aid-1",
+                "title": {
+                    "ar": "التعامل مع الإغماء الشمسي",
+                    "en": "Handling Heat Stroke"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+                "isFree": true,
+                "durationHours": 0.3,
+                "mcq": {
+                    "question": {
+                        "ar": "ما هو أول إجراء عند تعرض شخص لضربة شمس؟",
+                        "en": "What is the first step for heat stroke?"
+                    },
+                    "options": [
+                        {
+                            "ar": "إعطاؤه ماء مثلجاً للتبريد",
+                            "en": "Give ice cold water"
+                        },
+                        {
+                            "ar": "نقله لمكان بارد ورفع قدميه",
+                            "en": "Move to a cool place and elevate legs"
+                        },
+                        {
+                            "ar": "تغطيته ببطانية دافئة",
+                            "en": "Cover with a warm blanket"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "aid-2",
+                "title": {
+                    "ar": "وقف النزيف وتضميد الجروح",
+                    "en": "Stopping Bleeding & Bandaging"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+                "isFree": true,
+                "durationHours": 0.3,
+                "mcq": {
+                    "question": {
+                        "ar": "ما الخطوة الأولى لوقف النزيف؟",
+                        "en": "What is the first step to stop bleeding?"
+                    },
+                    "options": [
+                        {
+                            "ar": "غسل الجرح بالكحول مباشرة",
+                            "en": "Pour alcohol on the wound immediately"
+                        },
+                        {
+                            "ar": "الضغط المباشر على الجرح بقماش نظيف",
+                            "en": "Apply direct pressure with clean cloth"
+                        },
+                        {
+                            "ar": "ترك الجرح مفتوحاً للهواء",
+                            "en": "Leave the wound open to air"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "aid-3",
+                "title": {
+                    "ar": "تجبير الكسور في الخلاء",
+                    "en": "Field Fracture Splinting"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+                "isFree": false,
+                "durationHours": 0.4,
+                "mcq": {
+                    "question": {
+                        "ar": "ما مبدأ الجبيرة الطارئة في الخلاء؟",
+                        "en": "What is the principle of a field splint?"
+                    },
+                    "options": [
+                        {
+                            "ar": "تحريك العظم لوضعه بشكل صحيح",
+                            "en": "Moving the bone into correct position"
+                        },
+                        {
+                            "ar": "تثبيت المنطقة وعدم تحريكها",
+                            "en": "Immobilizing the area and keeping it still"
+                        },
+                        {
+                            "ar": "ضغط العظم بقوة حتى يلتئم",
+                            "en": "Pressing hard until it heals"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    },
+    {
+        "id": "scouting-4",
+        "title": {
+            "ar": "فنون التخييم وبناء الملاجئ",
+            "en": "Camping & Shelter Building"
+        },
+        "description": {
+            "ar": "تعلم كيفية اختيار مكان المعسكر وبناء مأوى طوارئ باستخدام مواد طبيعية.",
+            "en": "Learn how to choose a campsite and build an emergency shelter using natural materials."
+        },
+        "access": "premium",
+        "category": "land",
+        "price": {
+            "EGP": 250,
+            "USD": 5,
+            "EUR": 4
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "camp-1",
+                "title": {
+                    "ar": "بناء خيمة الـ 'A' للمحترفين",
+                    "en": "Professional A-Frame Shelter"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+                "isFree": false,
+                "durationHours": 0.5,
+                "mcq": {
+                    "question": {
+                        "ar": "ما هي أهم قاعدة عند اختيار موقع الخيمة؟",
+                        "en": "What is the most important rule for choosing a tent site?"
+                    },
+                    "options": [
+                        {
+                            "ar": "أن يكون الموقع تحت شجرة كبيرة مباشرة",
+                            "en": "Directly under a large tree"
+                        },
+                        {
+                            "ar": "أن تكون الأرض مستوية ومرتفعة قليلاً",
+                            "en": "Flat ground, slightly elevated"
+                        },
+                        {
+                            "ar": "أن يكون بجانب الماء الجاري مباشرة",
+                            "en": "Right next to running water"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "camp-2",
+                "title": {
+                    "ar": "اختيار المكان المثالي للمعسكر",
+                    "en": "Choosing the Perfect Campsite"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+                "isFree": false,
+                "durationHours": 0.4,
+                "mcq": {
+                    "question": {
+                        "ar": "أي من هذه العوامل الأهم عند اختيار موقع المعسكر؟",
+                        "en": "Which factor matters most when picking a campsite?"
+                    },
+                    "options": [
+                        {
+                            "ar": "قربه من الطريق ليسهل الوصول",
+                            "en": "Proximity to the road for easy access"
+                        },
+                        {
+                            "ar": "الحماية من الريح والرطوبة ومصدر ماء قريب",
+                            "en": "Wind protection, dryness, and nearby water"
+                        },
+                        {
+                            "ar": "الجمال الطبيعي فقط",
+                            "en": "Natural beauty only"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "camp-3",
+                "title": {
+                    "ar": "إشعال النار وإطفاؤها بأمان",
+                    "en": "Lighting & Safely Extinguishing Fire"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+                "isFree": false,
+                "durationHours": 0.45,
+                "mcq": {
+                    "question": {
+                        "ar": "كيف تطفئ نار المعسكر بأمان قبل النوم؟",
+                        "en": "How do you safely extinguish a campfire before sleep?"
+                    },
+                    "options": [
+                        {
+                            "ar": "اتركها تنطفئ وحدها",
+                            "en": "Leave it to die out on its own"
+                        },
+                        {
+                            "ar": "صب الماء وتقليب الرماد حتى يبرد تماماً",
+                            "en": "Pour water and stir ash until completely cold"
+                        },
+                        {
+                            "ar": "تغطيتها بالتراب فقط",
+                            "en": "Cover with dirt only"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    },
+    {
+        "id": "sea-basics",
+        "title": {
+            "ar": "مقدمة في الكشافة البحرية",
+            "en": "Introduction to Sea Scouting"
+        },
+        "description": {
+            "ar": "تعرف على أساسيات الملاحة البحرية، قراءة البوصلة، وأنواع القوارب الكشفية.",
+            "en": "Discover the basics of maritime navigation, compass reading, and scout vessel types."
+        },
+        "access": "free",
+        "category": "sea",
+        "price": {
+            "EGP": 0,
+            "USD": 0,
+            "EUR": 0
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "sea-1",
+                "title": {
+                    "ar": "قراءة الخرائط البحرية",
+                    "en": "Reading Nautical Charts"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+                "isFree": true,
+                "durationHours": 0.3,
+                "mcq": {
+                    "question": {
+                        "ar": "ماذا تعني الأرقام المكتوبة على الخريطة البحرية؟",
+                        "en": "What do numbers on a nautical chart indicate?"
+                    },
+                    "options": [
+                        {
+                            "ar": "المسافات بالكيلومترات",
+                            "en": "Distances in kilometers"
+                        },
+                        {
+                            "ar": "أعماق المياه بالأمتار",
+                            "en": "Water depth in meters"
+                        },
+                        {
+                            "ar": "سرعة التيارات البحرية",
+                            "en": "Current speed"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "sea-1b",
+                "title": {
+                    "ar": "استخدام البوصلة البحرية",
+                    "en": "Using the Marine Compass"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+                "isFree": true,
+                "durationHours": 0.25,
+                "mcq": {
+                    "question": {
+                        "ar": "ما هي وحدة قياس الاتجاه في البوصلة البحرية؟",
+                        "en": "What unit measures direction on a marine compass?"
+                    },
+                    "options": [
+                        {
+                            "ar": "الدرجات (0 - 360)",
+                            "en": "Degrees (0 - 360)"
+                        },
+                        {
+                            "ar": "المتر",
+                            "en": "Meters"
+                        },
+                        {
+                            "ar": "الكيلومتر",
+                            "en": "Kilometers"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "sea-1c",
+                "title": {
+                    "ar": "أنواع القوارب الكشفية البحرية",
+                    "en": "Types of Scout Vessels"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+                "isFree": false,
+                "durationHours": 0.35,
+                "mcq": {
+                    "question": {
+                        "ar": "أي نوع من القوارب الأنسب للمناطق الضحلة الهادئة؟",
+                        "en": "Which vessel type is best for calm shallow waters?"
+                    },
+                    "options": [
+                        {
+                            "ar": "قارب الكانو (كياك)",
+                            "en": "Canoe / Kayak"
+                        },
+                        {
+                            "ar": "قارب الشراع الكبير",
+                            "en": "Large Sailboat"
+                        },
+                        {
+                            "ar": "السفينة البخارية",
+                            "en": "Steam Ship"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    },
+    {
+        "id": "sea-navigation",
+        "title": {
+            "ar": "مهارات الملاحة والتجديف",
+            "en": "Navigation & Rowing Skills"
+        },
+        "description": {
+            "ar": "كيفية استخدام المجذاف، قراءة الريح، واتخاذ القرار في البحر الهائج.",
+            "en": "How to use oars, read wind direction, and make decisions in rough seas."
+        },
+        "access": "premium",
+        "category": "sea",
+        "price": {
+            "EGP": 300,
+            "USD": 6,
+            "EUR": 5
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1500514966906-fe245eea9344?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "sea-2a",
+                "title": {
+                    "ar": "تقنيات التجديف البحري الصحيحة",
+                    "en": "Correct Sea Rowing Techniques"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+                "isFree": false,
+                "durationHours": 0.4,
+                "mcq": {
+                    "question": {
+                        "ar": "في أي اتجاه يجب أن تجلس عند التجديف في قارب كشفي؟",
+                        "en": "Which direction should you face when rowing a scout boat?"
+                    },
+                    "options": [
+                        {
+                            "ar": "في اتجاه الحركة",
+                            "en": "Facing the direction of travel"
+                        },
+                        {
+                            "ar": "عكس اتجاه الحركة",
+                            "en": "Facing away from the direction of travel"
+                        },
+                        {
+                            "ar": "الجانب الأيمن دائماً",
+                            "en": "Always to the right side"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "sea-2b",
+                "title": {
+                    "ar": "قراءة الريح والأمواج",
+                    "en": "Reading Wind and Waves"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4",
+                "isFree": false,
+                "durationHours": 0.35,
+                "mcq": {
+                    "question": {
+                        "ar": "ما هي علامة الريح الشمالية الشرقية على القارب؟",
+                        "en": "How is a northeast wind typically identified on a boat?"
+                    },
+                    "options": [
+                        {
+                            "ar": "الريح تضرب الجانب الأيسر للقارب",
+                            "en": "Wind hits the left side of the boat"
+                        },
+                        {
+                            "ar": "الريح تضرب المقدمة من الجانب الأيمن العلوي",
+                            "en": "Wind hits the front-right side"
+                        },
+                        {
+                            "ar": "لا توجد علامة واضحة",
+                            "en": "No clear sign"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "sea-2c",
+                "title": {
+                    "ar": "الملاحة الليلية في البحر",
+                    "en": "Nighttime Sea Navigation"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4",
+                "isFree": false,
+                "durationHours": 0.5,
+                "mcq": {
+                    "question": {
+                        "ar": "ما النجم الذي يستخدمه البحارة لتحديد الشمال ليلاً؟",
+                        "en": "Which star do sailors use to find north at night?"
+                    },
+                    "options": [
+                        {
+                            "ar": "نجم الشعرى اليمانية",
+                            "en": "Sirius"
+                        },
+                        {
+                            "ar": "النجم القطبي (الجدي)",
+                            "en": "Polaris (North Star)"
+                        },
+                        {
+                            "ar": "نجم الزهرة",
+                            "en": "Venus"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    },
+    {
+        "id": "sea-safety",
+        "title": {
+            "ar": "السلامة والإنقاذ في المياه",
+            "en": "Water Safety & Rescue"
+        },
+        "description": {
+            "ar": "بروتوكولات السلامة، الإشارات الدولية للطوارئ، وأساليب الإنقاذ البحري الكشفي.",
+            "en": "Safety protocols, international distress signals, and scout sea rescue techniques."
+        },
+        "access": "premium",
+        "category": "sea",
+        "price": {
+            "EGP": 350,
+            "USD": 7,
+            "EUR": 6
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "sea-3a",
+                "title": {
+                    "ar": "إشارات الطوارئ الدولية",
+                    "en": "International Distress Signals"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+                "isFree": false,
+                "durationHours": 0.35,
+                "mcq": {
+                    "question": {
+                        "ar": "ما هو اللون المعتمد دولياً لإشارة الطوارئ في البحر؟",
+                        "en": "What is the internationally recognized color for sea distress signals?"
+                    },
+                    "options": [
+                        {
+                            "ar": "الأزرق",
+                            "en": "Blue"
+                        },
+                        {
+                            "ar": "الأحمر أو البرتقالي",
+                            "en": "Red or orange"
+                        },
+                        {
+                            "ar": "الأبيض",
+                            "en": "White"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "sea-3b",
+                "title": {
+                    "ar": "ارتداء سترة النجاة الصحيح",
+                    "en": "Correctly Wearing a Life Jacket"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "isFree": false,
+                "durationHours": 0.2,
+                "mcq": {
+                    "question": {
+                        "ar": "متى يجب ارتداء سترة النجاة؟",
+                        "en": "When must a life jacket be worn?"
+                    },
+                    "options": [
+                        {
+                            "ar": "فقط عند الشعور بالخطر",
+                            "en": "Only when feeling danger"
+                        },
+                        {
+                            "ar": "دائماً على متن القوارب الصغيرة",
+                            "en": "Always on small vessels"
+                        },
+                        {
+                            "ar": "فقط للأطفال تحت 10 سنوات",
+                            "en": "Only for children under 10"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "sea-3c",
+                "title": {
+                    "ar": "تقنيات الإنقاذ من الغرق",
+                    "en": "Drowning Rescue Techniques"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+                "isFree": false,
+                "durationHours": 0.45,
+                "mcq": {
+                    "question": {
+                        "ar": "ما أول فعل عند رؤية شخص يغرق؟",
+                        "en": "What is the first action when seeing someone drowning?"
+                    },
+                    "options": [
+                        {
+                            "ar": "القفز فوراً لإنقاذه",
+                            "en": "Jump in immediately"
+                        },
+                        {
+                            "ar": "الصراخ طلباً للمساعدة ورمي طوق النجاة",
+                            "en": "Shout for help and throw a life ring"
+                        },
+                        {
+                            "ar": "الانتظار لمعرفة ما إذا كان سيطفو",
+                            "en": "Wait to see if they float"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    },
+    {
+        "id": "air-basics",
+        "title": {
+            "ar": "مقدمة في الكشافة الجوية",
+            "en": "Introduction to Air Scouting"
+        },
+        "description": {
+            "ar": "تعرف على مبادئ الطيران، أجزاء الطائرة، وقواعد الأمان الجوي الكشفي.",
+            "en": "Learn the principles of flight, aircraft components, and air scout safety rules."
+        },
+        "access": "free",
+        "category": "air",
+        "price": {
+            "EGP": 0,
+            "USD": 0,
+            "EUR": 0
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "air-1a",
+                "title": {
+                    "ar": "مبادئ الرفع والطيران",
+                    "en": "Principles of Lift and Flight"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+                "isFree": true,
+                "durationHours": 0.3,
+                "mcq": {
+                    "question": {
+                        "ar": "ما الذي يجعل الطائرة ترتفع في الهواء؟",
+                        "en": "What causes an aircraft to lift into the air?"
+                    },
+                    "options": [
+                        {
+                            "ar": "وزن الطائرة فقط",
+                            "en": "The weight of the aircraft"
+                        },
+                        {
+                            "ar": "قوة الرفع الناتجة عن شكل الجناح",
+                            "en": "Lift force generated by wing shape"
+                        },
+                        {
+                            "ar": "سرعة المحرك الأمامي فقط",
+                            "en": "Speed of the front engine only"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "air-1b",
+                "title": {
+                    "ar": "أجزاء الطائرة الرئيسية",
+                    "en": "Main Parts of an Aircraft"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+                "isFree": true,
+                "durationHours": 0.25,
+                "mcq": {
+                    "question": {
+                        "ar": "ما وظيفة ذيل الطائرة (الدفة)؟",
+                        "en": "What is the function of the aircraft rudder?"
+                    },
+                    "options": [
+                        {
+                            "ar": "رفع الطائرة للأعلى",
+                            "en": "Lifting the plane upward"
+                        },
+                        {
+                            "ar": "التحكم في الاتجاه يميناً ويساراً",
+                            "en": "Controlling left and right direction"
+                        },
+                        {
+                            "ar": "تشغيل المحركات",
+                            "en": "Running the engines"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "air-1c",
+                "title": {
+                    "ar": "قواعد السلامة الجوية للكشاف",
+                    "en": "Air Scout Safety Rules"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+                "isFree": false,
+                "durationHours": 0.35,
+                "mcq": {
+                    "question": {
+                        "ar": "ما المسافة الآمنة للبقاء بعيداً عن المدرجات؟",
+                        "en": "What is the safe distance to stay from runways?"
+                    },
+                    "options": [
+                        {
+                            "ar": "10 أمتار فقط",
+                            "en": "10 meters only"
+                        },
+                        {
+                            "ar": "خلف السياج المخصص دائماً",
+                            "en": "Always behind the designated fence"
+                        },
+                        {
+                            "ar": "لا توجد مسافة محددة",
+                            "en": "No specific distance"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    },
+    {
+        "id": "air-meteorology",
+        "title": {
+            "ar": "الأرصاد الجوية للكشاف الجوي",
+            "en": "Meteorology for Air Scouts"
+        },
+        "description": {
+            "ar": "كيفية قراءة التقارير الجوية، تحديد السحب، والتنبؤ بالطقس في الرحلات الجوية.",
+            "en": "How to read weather reports, identify clouds, and forecast conditions for air trips."
+        },
+        "access": "premium",
+        "category": "air",
+        "price": {
+            "EGP": 300,
+            "USD": 6,
+            "EUR": 5
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1504608524841-42584120d693?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "air-2a",
+                "title": {
+                    "ar": "قراءة الخرائط الجوية",
+                    "en": "Reading Weather Maps"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4",
+                "isFree": false,
+                "durationHours": 0.4,
+                "mcq": {
+                    "question": {
+                        "ar": "ما هي السحابة التي تشير إلى احتمال عواصف رعدية؟",
+                        "en": "Which cloud type indicates possible thunderstorms?"
+                    },
+                    "options": [
+                        {
+                            "ar": "السحاب الركامي الرعدي (كيومولونيمبس)",
+                            "en": "Cumulonimbus"
+                        },
+                        {
+                            "ar": "السحاب الطبقي (ستراتوس)",
+                            "en": "Stratus"
+                        },
+                        {
+                            "ar": "السحاب الريشي (سيروس)",
+                            "en": "Cirrus"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "air-2b",
+                "title": {
+                    "ar": "تفسير تقارير الطقس الجوية METAR",
+                    "en": "Reading METAR Weather Reports"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4",
+                "isFree": false,
+                "durationHours": 0.45,
+                "mcq": {
+                    "question": {
+                        "ar": "ماذا يعني اختصار METAR؟",
+                        "en": "What does METAR stand for?"
+                    },
+                    "options": [
+                        {
+                            "ar": "تقرير طقس اعتيادي للطيران",
+                            "en": "Aviation Routine Weather Report"
+                        },
+                        {
+                            "ar": "خريطة برق وعواصف",
+                            "en": "Lightning and Storm Map"
+                        },
+                        {
+                            "ar": "مستوى الرطوبة عند المطار",
+                            "en": "Airport humidity level"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "air-2c",
+                "title": {
+                    "ar": "أنواع الرياح وتأثيرها على الرحلات",
+                    "en": "Wind Types and Their Effect on Flights"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+                "isFree": false,
+                "durationHours": 0.35,
+                "mcq": {
+                    "question": {
+                        "ar": "أي نوع رياح أكثر خطورة على الطائرات الصغيرة؟",
+                        "en": "Which wind type is most dangerous for small aircraft?"
+                    },
+                    "options": [
+                        {
+                            "ar": "الريح الجانبية القوية (Crosswind)",
+                            "en": "Strong crosswind"
+                        },
+                        {
+                            "ar": "الريح الخلفية الخفيفة",
+                            "en": "Light tailwind"
+                        },
+                        {
+                            "ar": "الريح المعاكسة الروتينية",
+                            "en": "Routine headwind"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    },
+    {
+        "id": "air-drones",
+        "title": {
+            "ar": "الطائرات بدون طيار للكشاف الجوي",
+            "en": "Drones for Air Scouts"
+        },
+        "description": {
+            "ar": "تعلم كيفية تشغيل الطائرات المسيّرة بأمان واستخدامها في مهام الاستطلاع الكشفي.",
+            "en": "Learn how to safely operate drones and use them for scout reconnaissance missions."
+        },
+        "access": "premium",
+        "category": "air",
+        "price": {
+            "EGP": 400,
+            "USD": 8,
+            "EUR": 7
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "air-3a",
+                "title": {
+                    "ar": "قواعد الأمان عند تشغيل الدرون",
+                    "en": "Drone Safety Rules"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+                "isFree": false,
+                "durationHours": 0.45,
+                "mcq": {
+                    "question": {
+                        "ar": "ما هو الحد الأقصى المسموح به للارتفاع في معظم دول العالم للطائرات المسيّرة؟",
+                        "en": "What is the maximum altitude allowed for drones in most countries?"
+                    },
+                    "options": [
+                        {
+                            "ar": "500 متر",
+                            "en": "500 meters"
+                        },
+                        {
+                            "ar": "120 متر (400 قدم)",
+                            "en": "120 meters (400 feet)"
+                        },
+                        {
+                            "ar": "1000 متر",
+                            "en": "1000 meters"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "air-3b",
+                "title": {
+                    "ar": "صيانة الطائرة المسيّرة وبطاريتها",
+                    "en": "Drone Maintenance & Battery Care"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+                "isFree": false,
+                "durationHours": 0.3,
+                "mcq": {
+                    "question": {
+                        "ar": "ما الخطوة الأولى قبل تشغيل الطائرة المسيّرة؟",
+                        "en": "What is the first step before flying a drone?"
+                    },
+                    "options": [
+                        {
+                            "ar": "التحقق من مستوى البطارية والأجنحة",
+                            "en": "Check battery level and propellers"
+                        },
+                        {
+                            "ar": "الإقلاع مباشرة",
+                            "en": "Take off immediately"
+                        },
+                        {
+                            "ar": "تسجيل الفيديو أولاً",
+                            "en": "Start recording first"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "air-3c",
+                "title": {
+                    "ar": "استخدام الدرون في الاستطلاع الكشفي",
+                    "en": "Using Drones in Scout Reconnaissance"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "isFree": false,
+                "durationHours": 0.5,
+                "mcq": {
+                    "question": {
+                        "ar": "ما أهم استخدام للطائرة المسيّرة في المعسكرات الكشفية؟",
+                        "en": "What is the most useful drone application in scout camps?"
+                    },
+                    "options": [
+                        {
+                            "ar": "التصوير الجوي وخرائط المنطقة",
+                            "en": "Aerial photography and area mapping"
+                        },
+                        {
+                            "ar": "توصيل الطعام",
+                            "en": "Food delivery"
+                        },
+                        {
+                            "ar": "إطفاء الحرائق",
+                            "en": "Fire extinguishing"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    },
+    {
+        "id": "guides-basics",
+        "title": {
+            "ar": "أساسيات مرشدات الفهود",
+            "en": "Fahoud Girl Guides Basics"
+        },
+        "description": {
+            "ar": "مقدمة في قيم القيادة، مبادئ الإرشاديات، وكيفية بناء مجتمع فتيات قوي ومتماسك.",
+            "en": "An introduction to leadership values, guiding principles, and building a strong girl scout community."
+        },
+        "access": "free",
+        "category": "guides",
+        "price": {
+            "EGP": 0,
+            "USD": 0,
+            "EUR": 0
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "guide-1a",
+                "title": {
+                    "ar": "وعد المرشدة وقانونها",
+                    "en": "The Guide Promise and Law"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+                "isFree": true,
+                "durationHours": 0.25,
+                "mcq": {
+                    "question": {
+                        "ar": "كم عدد مبادئ القانون الكشفي للمرشدات؟",
+                        "en": "How many principles are in the Girl Guide Law?"
+                    },
+                    "options": [
+                        {
+                            "ar": "5 مبادئ",
+                            "en": "5 principles"
+                        },
+                        {
+                            "ar": "10 مبادئ",
+                            "en": "10 principles"
+                        },
+                        {
+                            "ar": "7 مبادئ",
+                            "en": "7 principles"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "guide-1b",
+                "title": {
+                    "ar": "تاريخ حركة المرشدات العالمية",
+                    "en": "History of the World Girl Guide Movement"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+                "isFree": true,
+                "durationHours": 0.3,
+                "mcq": {
+                    "question": {
+                        "ar": "من أسس حركة المرشدات العالمية؟",
+                        "en": "Who founded the world Girl Guide movement?"
+                    },
+                    "options": [
+                        {
+                            "ar": "روبرت بادن باول وأخته أنييس",
+                            "en": "Robert Baden-Powell and his sister Agnes"
+                        },
+                        {
+                            "ar": "نابليون بونابرت",
+                            "en": "Napoleon Bonaparte"
+                        },
+                        {
+                            "ar": "الملكة إليزابيث الأولى",
+                            "en": "Queen Elizabeth I"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "guide-1c",
+                "title": {
+                    "ar": "الشارات والرتب في الإرشاديات",
+                    "en": "Badges and Ranks in Girl Guides"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+                "isFree": false,
+                "durationHours": 0.3,
+                "mcq": {
+                    "question": {
+                        "ar": "ما الذي يرمز إليه شارة الزنبقة في الإرشاديات؟",
+                        "en": "What does the trefoil badge symbolize in Girl Guides?"
+                    },
+                    "options": [
+                        {
+                            "ar": "ثلاثة أجزاء الوعد: الذات، الآخرين، الله",
+                            "en": "Three parts of the promise: self, others, God"
+                        },
+                        {
+                            "ar": "الطبيعة والغابات",
+                            "en": "Nature and forests"
+                        },
+                        {
+                            "ar": "ثلاثة سنوات من الخدمة",
+                            "en": "Three years of service"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    },
+    {
+        "id": "guides-leadership",
+        "title": {
+            "ar": "مهارات القيادة للمرشدات",
+            "en": "Leadership Skills for Girl Guides"
+        },
+        "description": {
+            "ar": "كيفية إدارة الفريق، اتخاذ القرار، وبناء الثقة بالنفس من خلال الأنشطة الكشفية.",
+            "en": "How to manage a team, make decisions, and build self-confidence through scouting activities."
+        },
+        "access": "premium",
+        "category": "guides",
+        "price": {
+            "EGP": 250,
+            "USD": 5,
+            "EUR": 4
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1522661067900-ab829854a57f?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "guide-2a",
+                "title": {
+                    "ar": "فن الخطابة وإلقاء الكلمات",
+                    "en": "Public Speaking for Guides"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+                "isFree": false,
+                "durationHours": 0.4,
+                "mcq": {
+                    "question": {
+                        "ar": "ما أهم عنصر في التواصل الفعّال؟",
+                        "en": "What is the most important element of effective communication?"
+                    },
+                    "options": [
+                        {
+                            "ar": "سرعة الكلام",
+                            "en": "Speaking speed"
+                        },
+                        {
+                            "ar": "الاستماع النشط والتواصل البصري",
+                            "en": "Active listening and eye contact"
+                        },
+                        {
+                            "ar": "استخدام الكلمات المعقدة",
+                            "en": "Using complex vocabulary"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "guide-2b",
+                "title": {
+                    "ar": "إدارة الفريق وحل النزاعات",
+                    "en": "Team Management & Conflict Resolution"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+                "isFree": false,
+                "durationHours": 0.45,
+                "mcq": {
+                    "question": {
+                        "ar": "ما أفضل أسلوب لحل خلاف بين عضوتين في الفريق؟",
+                        "en": "What is the best approach to resolve a dispute between two team members?"
+                    },
+                    "options": [
+                        {
+                            "ar": "تجاهل الخلاف وإكمال العمل",
+                            "en": "Ignore it and keep working"
+                        },
+                        {
+                            "ar": "الاستماع لكلا الطرفين ثم الحل الوسط",
+                            "en": "Listen to both sides then find a compromise"
+                        },
+                        {
+                            "ar": "فرض رأي القائدة دون نقاش",
+                            "en": "Impose the leader's opinion without discussion"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "guide-2c",
+                "title": {
+                    "ar": "بناء الثقة بالنفس عبر التحديات",
+                    "en": "Building Self-Confidence Through Challenges"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+                "isFree": false,
+                "durationHours": 0.35,
+                "mcq": {
+                    "question": {
+                        "ar": "ما أفضل طريقة لبناء الثقة بالنفس لدى المرشدات الجديدات؟",
+                        "en": "What is the best way to build confidence in new guides?"
+                    },
+                    "options": [
+                        {
+                            "ar": "تحديات صغيرة متدرجة مع تشجيع مستمر",
+                            "en": "Small progressive challenges with constant encouragement"
+                        },
+                        {
+                            "ar": "مهام صعبة جداً من البداية",
+                            "en": "Very difficult tasks from the start"
+                        },
+                        {
+                            "ar": "تجنب المواقف الصعبة",
+                            "en": "Avoiding difficult situations"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    },
+    {
+        "id": "guides-crafts",
+        "title": {
+            "ar": "الحرف اليدوية والاستدامة",
+            "en": "Crafts & Sustainability"
+        },
+        "description": {
+            "ar": "مشاريع إبداعية للمرشدات تجمع بين الفن اليدوي والمسؤولية البيئية والمجتمعية.",
+            "en": "Creative guide projects that combine handcraft with environmental and community responsibility."
+        },
+        "access": "premium",
+        "category": "guides",
+        "price": {
+            "EGP": 200,
+            "USD": 4,
+            "EUR": 3
+        },
+        "thumbnail": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&q=80&w=800",
+        "lessons": [
+            {
+                "id": "guide-3a",
+                "title": {
+                    "ar": "صنع منتجات صديقة للبيئة",
+                    "en": "Making Eco-Friendly Products"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+                "isFree": false,
+                "durationHours": 0.5,
+                "mcq": {
+                    "question": {
+                        "ar": "ما هو المبدأ الذي يجعل منتجاً ما صديقاً للبيئة؟",
+                        "en": "What principle makes a product eco-friendly?"
+                    },
+                    "options": [
+                        {
+                            "ar": "أن يكون سعره منخفضاً",
+                            "en": "Having a low price"
+                        },
+                        {
+                            "ar": "أن يُصنع من مواد معاد تدويرها أو طبيعية",
+                            "en": "Made from recycled or natural materials"
+                        },
+                        {
+                            "ar": "أن يكون ملوناً بشكل جميل",
+                            "en": "Being colorfully designed"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "guide-3b",
+                "title": {
+                    "ar": "التطريز الكشفي التقليدي",
+                    "en": "Traditional Scout Embroidery"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+                "isFree": false,
+                "durationHours": 0.6,
+                "mcq": {
+                    "question": {
+                        "ar": "ما أهم فائدة للتطريز اليدوي في تنمية المرشدة؟",
+                        "en": "What is the main benefit of embroidery for a guide's development?"
+                    },
+                    "options": [
+                        {
+                            "ar": "تنمية الصبر والتركيز والإبداع",
+                            "en": "Developing patience, focus, and creativity"
+                        },
+                        {
+                            "ar": "تحقيق الربح من بيع المنتجات",
+                            "en": "Achieving profit from selling products"
+                        },
+                        {
+                            "ar": "ملء وقت الفراغ فقط",
+                            "en": "Just filling free time"
+                        }
+                    ],
+                    "correctIndex": 0
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            },
+            {
+                "id": "guide-3c",
+                "title": {
+                    "ar": "مشاريع خدمة المجتمع للمرشدات",
+                    "en": "Community Service Projects for Guides"
+                },
+                "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4",
+                "isFree": false,
+                "durationHours": 0.4,
+                "mcq": {
+                    "question": {
+                        "ar": "ما أهم شرط في مشروع خدمة المجتمع الكشفي؟",
+                        "en": "What is the key requirement for a scout community service project?"
+                    },
+                    "options": [
+                        {
+                            "ar": "أن يكون كبيراً ومكلفاً",
+                            "en": "Being large and expensive"
+                        },
+                        {
+                            "ar": "أن يستجيب لحاجة حقيقية في المجتمع",
+                            "en": "Responding to a real community need"
+                        },
+                        {
+                            "ar": "أن يُنفَّذ في يوم واحد فقط",
+                            "en": "Being completed in one day only"
+                        }
+                    ],
+                    "correctIndex": 1
+                },
+                "signVideoUrl": "/videos/training.mp4"
+            }
+        ]
+    }
+]

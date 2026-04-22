@@ -1,0 +1,21 @@
+﻿{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkؤ±mؤ±zda",
+    "whatWeDo": "Ne Yapؤ±yoruz",
+    "events": "Etkinlikler",
+    "newsroom": "Haberler",
+    "library": "Kأ¼tأ¼phane",
+    "store": "Maؤںaza",
+    "games": "Oyunlar",
+    "contact": "ؤ°letiإںim",
+    "joinUs": "Bize Katؤ±l"
+  },
+  "access": { "standard": "Standart", "audio": "Sesli", "sign": "ؤ°إںaret", "motor": "Motor" },
+  "store": { "title": "Kapsayؤ±cؤ± ؤ°zci Maؤںazasؤ±", "search": "Ara...", "addToCart": "Sepete Ekle", "departments": { "blind": "Gأ¶rme Engelli Bأ¶lأ¼mأ¼", "sign": "ؤ°إںaret Dili Bأ¶lأ¼mأ¼", "motor": "Motor Bأ¶lأ¼mأ¼", "general": "Genel" } },
+  "library": { "title": "ؤ°zci Kأ¼tأ¼phanesi", "search": "Ara...", "summarize": "AI أ–zet", "summary": "أ–zet", "noResults": "Sonuأ§ bulunamadؤ±" },
+  "games": { "title": "ؤ°zci Oyun Kأ¶إںesi", "subtitle": "Bilgilerini test et", "quiz": "ؤ°zci Bilgi Yarؤ±إںmasؤ±", "riddles": "Bilmeceler", "memory": "Hafؤ±za Oyunu", "score": "Puan", "question": "Soru", "retry": "Tekrar Dene", "nextRiddle": "Sonraki Bilmece", "showAnswer": "Cevabؤ± Gأ¶ster", "moves": "Hamleler", "reset": "Sؤ±fؤ±rla", "won": "Kazandؤ±n!", "playAgain": "Tekrar Oyna", "excellent": "Mأ¼kemmel! Gerأ§ek bir izcisin ًںڈ†", "good": "Aferin! أ–ؤںrenmeye devam et", "tryAgain": "Tekrar dene!" },
+  "common": { "loading": "Yأ¼kleniyor...", "returnToCity": "إ‍ehre Dأ¶n", "language": "Dil" },
+  "hero": { "title": "Leoparlar ؤ°zci إ‍ehri", "subtitle": "ؤ°skenderiye" },
+  "signAvatar": { "title": "ؤ°zci ؤ°إںaret Tercأ¼manؤ±", "active": "ؤ°إںaret dili modu aktif", "currentPage": "إ‍u andasؤ±n:", "scoutSigns": "ؤ°zci ؤ°إںaretleri:" }
+}

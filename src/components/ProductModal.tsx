@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Star, ShoppingCart, Heart, CheckCircle, Truck, Shield, RotateCcw, Minus, Plus } from 'lucide-react';
 import { Product } from '../data/shopProducts';
-import { useCart } from '../context/CartContext';
+import { useCart } from '../contexts/CartContext';
 import { useState } from 'react';
 
 interface ProductModalProps {

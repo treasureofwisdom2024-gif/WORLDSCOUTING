@@ -6,7 +6,7 @@ import {
     Edit3, LogOut, Lock, Smartphone, Monitor, ChevronDown,
     Trophy, Star, TreePine, Tent, Heart, Settings, Globe
 } from 'lucide-react';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../contexts/AuthContext';
 import { Link } from 'react-router-dom';
 
 const Profile = () => {

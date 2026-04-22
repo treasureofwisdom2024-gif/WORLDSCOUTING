@@ -1,0 +1,149 @@
+{
+    "nav": {
+        "home": "Home",
+        "academy": "Academy",
+        "shop": "Shop",
+        "cart": "Cart",
+        "profile": "Profile",
+        "login": "Login",
+        "language": "العربية"
+    },
+    "hero": {
+        "title": "World Scouting Library",
+        "subtitle": "A Luxury Bookstore for Scouting & Knowledge",
+        "description": "Discover an exclusive collection of Scout books and training materials from around the world",
+        "ctaShop": "Shop Now",
+        "ctaAcademy": "Start Learning",
+        "statsBooks": "+200 Books",
+        "statsCourses": "+50 Courses",
+        "statsCountries": "173 Countries",
+        "statsReaders": "+50K Readers"
+    },
+    "features": {
+        "luxury": {
+            "title": "Luxury Experience",
+            "desc": "Elegant design with 3D glassmorphism effects"
+        },
+        "arabic": {
+            "title": "Full Arabic Support",
+            "desc": "Complete Arabic interface with RTL support"
+        },
+        "premium": {
+            "title": "Premium Content",
+            "desc": "Exclusive books and courses from world-renowned Scout experts"
+        },
+        "accessible": {
+            "title": "Accessible to All",
+            "desc": "Inclusive design with sign language support"
+        }
+    },
+    "academy": {
+        "title": "Scout Academy",
+        "subtitle": "Learn from the world's best Scout trainers",
+        "free": "Free",
+        "premium": "Premium",
+        "all": "All",
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced",
+        "views": "Views",
+        "duration": "Duration",
+        "instructor": "Instructor",
+        "startLearning": "Start Learning",
+        "unlockPremium": "Unlock Premium Content",
+        "lessonsCount": "Training Courses",
+        "freeLessons": "Free Courses",
+        "premiumLessons": "Premium Courses"
+    },
+    "products": {
+        "title": "Library Store",
+        "subtitle": "Authentic & approved Scout products",
+        "addToCart": "Add to Cart",
+        "buyNow": "Buy Now",
+        "outOfStock": "Out of Stock",
+        "inStock": "In Stock",
+        "sale": "Sale",
+        "bestseller": "Bestseller",
+        "featured": "Featured",
+        "premium": "Premium",
+        "categories": {
+            "all": "All",
+            "books": "Books",
+            "gear": "Gear",
+            "courses": "Courses"
+        },
+        "price": "Price",
+        "reviews": "Reviews",
+        "stockLeft": "left",
+        "viewDetails": "View Details"
+    },
+    "cart": {
+        "title": "Shopping Cart",
+        "empty": "Your cart is empty",
+        "emptyDesc": "Add some products to get started",
+        "subtotal": "Subtotal",
+        "shipping": "Shipping",
+        "total": "Total",
+        "checkout": "Checkout",
+        "continueShopping": "Continue Shopping",
+        "remove": "Remove",
+        "quantity": "Quantity",
+        "freeShipping": "Free Shipping",
+        "securePayment": "Secure Payment"
+    },
+    "checkout": {
+        "title": "Complete Purchase",
+        "billingInfo": "Billing Information",
+        "fullName": "Full Name",
+        "email": "Email Address",
+        "phone": "Phone Number",
+        "city": "City",
+        "address": "Address",
+        "paymentInfo": "Payment Information",
+        "cardNumber": "Card Number",
+        "cardName": "Name on Card",
+        "expiry": "Expiry Date",
+        "cvv": "CVV",
+        "placeOrder": "Place Order",
+        "orderSuccess": "Order Confirmed Successfully!",
+        "orderNumber": "Order Number",
+        "orderMessage": "Order confirmation has been sent to your email",
+        "continueShopping": "Continue Shopping",
+        "orderTracking": "Track Order"
+    },
+    "tracking": {
+        "title": "Order Tracking",
+        "orderId": "Order ID",
+        "status": "Order Status",
+        "confirmed": "Order Confirmed",
+        "processing": "Processing",
+        "shipped": "Shipped",
+        "delivered": "Delivered",
+        "estimatedDelivery": "Estimated delivery in 3-5 business days"
+    },
+    "profile": {
+        "title": "My Account",
+        "myOrders": "My Orders",
+        "myCourses": "My Courses",
+        "settings": "Settings",
+        "logout": "Logout",
+        "welcome": "Welcome",
+        "ordersCount": "orders",
+        "coursesCount": "courses"
+    },
+    "accessibility": {
+        "signLanguage": "Sign Language Translation",
+        "signLanguageDesc": "Hover over text to translate to sign language gestures",
+        "highContrast": "High Contrast",
+        "screenReader": "Screen Reader",
+        "skipToContent": "Skip to Content"
+    },
+    "footer": {
+        "description": "World Scouting Library - The Official Destination for Scout Books & Resources",
+        "quickLinks": "Quick Links",
+        "contact": "Contact Us",
+        "newsletter": "Newsletter",
+        "subscribe": "Subscribe",
+        "rights": "© 2025 World Scouting Library. All rights reserved.",
+        "address": "Riyadh, Saudi Arabia",
+        "email": info@scoutlibrary.sa", "phone": "+966 11 234 5678"}}

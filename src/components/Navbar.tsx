@@ -1,14 +1,19 @@
 import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Menu, X, Globe, ShoppingCart, Store, LogIn, User, ChevronDown, LogOut } from 'lucide-react';
-import { useCart } from '../context/CartContext';
-import { useAuth } from '../context/AuthContext';
+import { 
+    Menu, X, Globe, ShoppingCart, Store, LogIn, User, 
+    ChevronDown, LogOut, BookOpen, GraduationCap, 
+    Library, Newspaper, Trophy, Info
+} from 'lucide-react';
+import { useCart } from '../contexts/CartContext';
+import { useAuth } from '../contexts/AuthContext';
 
 const Navbar = () => {
     const { i18n, t } = useTranslation();
     const [isOpen, setIsOpen] = useState(false);
     const [showUserMenu, setShowUserMenu] = useState(false);
+    const [showModulesMenu, setShowModulesMenu] = useState(false);
     const location = useLocation();
     const navigate = useNavigate();
     const isAr = i18n.language === 'ar';
@@ -28,13 +33,21 @@ const Navbar = () => {
         navigate('/');
     };
 
-    const navLinks: Array<{ path: string; label: string; icon?: React.ComponentType<{ size?: number }> }> = [
+    const navLinks = [
         { path: '/', label: t('nav.home') },
-        { path: '/newsroom', label: t('nav.newsroom') },
+        { path: '/academy', label: isAr ? 'الأكاديمية' : 'Academy', icon: GraduationCap },
+        { path: '/library', label: isAr ? 'المكتبة' : 'Library', icon: Library },
+        { path: '/newsroom', label: t('nav.newsroom'), icon: Newspaper },
+        { path: '/shop', label: isAr ? 'المتجر' : 'Shop', icon: Store },
+    ];
+
+    const modules = [
+        { path: '/visual-training', label: isAr ? 'التدريب المرئي' : 'Visual Training' },
         { path: '/treehouse', label: t('nav.treehouse') },
         { path: '/wood-badge', label: t('nav.woodBadge') },
-        { path: '/accessibility', label: t('nav.accessibility') },
-        { path: '/shop', label: isAr ? 'المتجر' : 'Shop', icon: Store },
+        { path: '/inclusive-library', label: isAr ? 'المكتبة الدامجة' : 'Inclusive Library' },
+        { path: '/games', label: isAr ? 'الألعاب' : 'Games' },
+        { path: '/events', label: isAr ? 'الفعاليات' : 'Events' },
     ];
 
     return (
@@ -69,6 +82,36 @@ const Navbar = () => {
                                 {link.label}
                             </Link>
                         ))}
+
+                        {/* More Modules Dropdown */}
+                        <div className="relative">
+                            <button
+                                onMouseEnter={() => setShowModulesMenu(true)}
+                                onClick={() => setShowModulesMenu(!showModulesMenu)}
+                                className={`px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 flex items-center gap-2 text-gray-300 hover:text-white hover:bg-white/5`}
+                            >
+                                <ChevronDown size={16} className={`transition-transform ${showModulesMenu ? 'rotate-180' : ''}`} />
+                                {isAr ? 'المزيد' : 'More'}
+                            </button>
+
+                            {showModulesMenu && (
+                                <div 
+                                    onMouseLeave={() => setShowModulesMenu(false)}
+                                    className="absolute top-full mt-2 start-0 w-56 bg-slate-900 border border-white/10 rounded-2xl shadow-2xl overflow-hidden z-50 p-2"
+                                >
+                                    {modules.map((mod) => (
+                                        <Link
+                                            key={mod.path}
+                                            to={mod.path}
+                                            onClick={() => setShowModulesMenu(false)}
+                                            className="flex items-center gap-3 px-4 py-2.5 text-gray-300 hover:text-white hover:bg-white/5 rounded-xl transition-colors text-sm"
+                                        >
+                                            {mod.label}
+                                        </Link>
+                                    ))}
+                                </div>
+                            )}
+                        </div>
                     </div>
 
                     {/* Right Side Actions */}
@@ -97,7 +140,6 @@ const Navbar = () => {
 
                         {/* Auth Section */}
                         {isAuthenticated ? (
-                            /* User Menu */
                             <div className="relative">
                                 <button
                                     onClick={() => setShowUserMenu(!showUserMenu)}
@@ -114,39 +156,26 @@ const Navbar = () => {
                                     <ChevronDown size={14} className={`text-gray-400 transition-transform ${showUserMenu ? 'rotate-180' : ''}`} />
                                 </button>
 
-                                {/* Dropdown */}
                                 {showUserMenu && (
                                     <>
-                                        <div
-                                            className="fixed inset-0 z-40"
-                                            onClick={() => setShowUserMenu(false)}
-                                        />
-                                        <div className="absolute top-full mt-2 end-0 w-56 bg-slate-900 border border-white/10 rounded-2xl shadow-2xl shadow-black/50 overflow-hidden z-50">
-                                            {/* User Info Header */}
+                                        <div className="fixed inset-0 z-40" onClick={() => setShowUserMenu(false)} />
+                                        <div className="absolute top-full mt-2 end-0 w-56 bg-slate-900 border border-white/10 rounded-2xl shadow-2xl z-50 overflow-hidden">
                                             <div className="p-4 bg-gradient-to-r from-purple-900/50 to-violet-900/30 border-b border-white/10">
                                                 <p className={`text-white font-medium ${isAr ? 'font-cairo' : 'font-inter'}`}>{user?.name}</p>
                                                 <p className="text-gray-400 text-xs">{user?.email}</p>
                                             </div>
-
-                                            {/* Menu Items */}
                                             <div className="py-2">
-                                                <Link
-                                                    to="/profile"
-                                                    onClick={() => setShowUserMenu(false)}
-                                                    className="flex items-center gap-3 px-4 py-2.5 text-gray-300 hover:text-white hover:bg-white/5 transition-colors"
-                                                >
-                                                    <User size={16} />
-                                                    <span className="text-sm">{isAr ? 'الملف الشخصي' : 'Profile'}</span>
+                                                <Link to="/profile" onClick={() => setShowUserMenu(false)} className="flex items-center gap-3 px-4 py-2.5 text-gray-300 hover:text-white hover:bg-white/5 transition-colors">
+                                                    <User size={16} /><span className="text-sm">{isAr ? 'الملف الشخصي' : 'Profile'}</span>
                                                 </Link>
-
+                                                {user?.role === 'admin' && (
+                                                    <Link to="/admin" onClick={() => setShowUserMenu(false)} className="flex items-center gap-3 px-4 py-2.5 text-gray-300 hover:text-white hover:bg-white/5 transition-colors">
+                                                        <Trophy size={16} /><span className="text-sm">{isAr ? 'لوحة التحكم' : 'Admin Panel'}</span>
+                                                    </Link>
+                                                )}
                                                 <hr className="border-white/10 my-1" />
-
-                                                <button
-                                                    onClick={handleLogout}
-                                                    className="w-full flex items-center gap-3 px-4 py-2.5 text-red-400 hover:text-red-300 hover:bg-red-500/10 transition-colors"
-                                                >
-                                                    <LogOut size={16} />
-                                                    <span className="text-sm">{isAr ? 'تسجيل الخروج' : 'Sign Out'}</span>
+                                                <button onClick={handleLogout} className="w-full flex items-center gap-3 px-4 py-2.5 text-red-400 hover:text-red-300 hover:bg-red-500/10 transition-colors">
+                                                    <LogOut size={16} /><span className="text-sm">{isAr ? 'تسجيل الخروج' : 'Sign Out'}</span>
                                                 </button>
                                             </div>
                                         </div>
@@ -154,21 +183,12 @@ const Navbar = () => {
                                 )}
                             </div>
                         ) : (
-                            /* Login Button */
-                            <button
-                                onClick={() => navigate('/auth')}
-                                className="flex items-center gap-2 px-4 py-2.5 bg-gradient-to-r from-emerald-600 to-teal-600 text-white rounded-xl font-medium text-sm hover:from-emerald-500 hover:to-teal-500 transition-all duration-300 shadow-lg shadow-emerald-500/25"
-                            >
-                                <LogIn size={16} />
-                                <span className="hidden sm:inline">{isAr ? 'تسجيل الدخول' : 'Sign In'}</span>
+                            <button onClick={() => navigate('/auth')} className="flex items-center gap-2 px-4 py-2.5 bg-gradient-to-r from-emerald-600 to-teal-600 text-white rounded-xl font-medium text-sm hover:from-emerald-500 hover:to-teal-500 transition-all shadow-lg shadow-emerald-500/25">
+                                <LogIn size={16} /><span className="hidden sm:inline">{isAr ? 'تسجيل الدخول' : 'Sign In'}</span>
                             </button>
                         )}
 
-                        {/* Mobile Menu Button */}
-                        <button
-                            onClick={() => setIsOpen(!isOpen)}
-                            className="lg:hidden p-2 text-gray-300 hover:text-white transition-colors"
-                        >
+                        <button onClick={() => setIsOpen(!isOpen)} className="lg:hidden p-2 text-gray-300 hover:text-white transition-colors">
                             {isOpen ? <X size={24} /> : <Menu size={24} />}
                         </button>
                     </div>
@@ -177,71 +197,21 @@ const Navbar = () => {
 
             {/* Mobile Menu */}
             {isOpen && (
-                <div className="lg:hidden bg-slate-900/98 backdrop-blur-xl border-t border-white/10">
-                    <div className="px-4 py-6 space-y-2">
+                <div className="lg:hidden bg-slate-900/98 backdrop-blur-xl border-t border-white/10 overflow-y-auto max-h-[80vh]">
+                    <div className="px-4 py-6 space-y-1">
                         {navLinks.map((link) => (
-                            <Link
-                                key={link.path}
-                                to={link.path}
-                                onClick={() => setIsOpen(false)}
-                                className={`block px-4 py-3 rounded-xl text-base font-medium transition-all duration-300 ${location.pathname === link.path
-                                        ? 'bg-purple-500/20 text-purple-300'
-                                        : 'text-gray-300 hover:text-white hover:bg-white/5'
-                                    }`}
-                            >
+                            <Link key={link.path} to={link.path} onClick={() => setIsOpen(false)} className="block px-4 py-3 rounded-xl text-base font-medium text-gray-300 hover:text-white hover:bg-white/5">
                                 {link.label}
                             </Link>
                         ))}
-
-                        {/* Cart in Mobile Menu */}
-                        <button
-                            onClick={() => { toggleCart(); setIsOpen(false); }}
-                            className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium transition-all duration-300 ${location.pathname === '/shop'
-                                    ? 'bg-purple-500/20 text-purple-300'
-                                    : 'text-gray-300 hover:text-white hover:bg-white/5'
-                                }`}
-                        >
-                            <span className="flex items-center gap-2">
-                                <ShoppingCart size={18} />
-                                {isAr ? 'سلة التسوق' : 'Shopping Cart'}
-                            </span>
-                            {totalItems > 0 && (
-                                <span className="px-2.5 py-0.5 bg-purple-500 text-white rounded-full text-xs font-bold">
-                                    {totalItems}
-                                </span>
-                            )}
-                        </button>
-
-                        {/* Auth in Mobile Menu */}
-                        {isAuthenticated ? (
-                            <>
-                                <Link
-                                    to="/profile"
-                                    onClick={() => setIsOpen(false)}
-                                    className="block px-4 py-3 rounded-xl text-base font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all"
-                                >
-                                    <span className="flex items-center gap-2">
-                                        <User size={18} />
-                                        {isAr ? 'الملف الشخصي' : 'Profile'}
-                                    </span>
-                                </Link>
-                                <button
-                                    onClick={() => { logout(); setIsOpen(false); }}
-                                    className="w-full flex items-center gap-2 px-4 py-3 rounded-xl text-base font-medium text-red-400 hover:bg-red-500/10 transition-colors"
-                                >
-                                    <LogOut size={18} />
-                                    {isAr ? 'تسجيل الخروج' : 'Sign Out'}
-                                </button>
-                            </>
-                        ) : (
-                            <button
-                                onClick={() => { navigate('/auth'); setIsOpen(false); }}
-                                className="w-full flex items-center justify-center gap-2 px-4 py-3 bg-gradient-to-r from-emerald-600 to-teal-600 text-white rounded-xl font-medium hover:from-emerald-500 hover:to-teal-500 transition-all"
-                            >
-                                <LogIn size={18} />
-                                {isAr ? 'تسجيل الدخول' : 'Sign In'}
-                            </button>
-                        )}
+                        <div className="pt-2 pb-1 px-4 text-xs font-bold text-gray-500 uppercase tracking-widest">
+                            {isAr ? 'المزيد من الأقسام' : 'More Sections'}
+                        </div>
+                        {modules.map((mod) => (
+                            <Link key={mod.path} to={mod.path} onClick={() => setIsOpen(false)} className="block px-4 py-2 rounded-xl text-sm font-medium text-gray-400 hover:text-white hover:bg-white/5">
+                                {mod.label}
+                            </Link>
+                        ))}
                     </div>
                 </div>
             )}

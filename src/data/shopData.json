@@ -1,0 +1,191 @@
+[
+  {
+    "id": "braille-compass",
+    "name": {
+      "en": "Tactile Braille Compass",
+      "ar": "بوصلة برايل اللمسية",
+      "fr": "Boussole Tactile Braille",
+      "es": "Brújula Táctil Braille"
+    },
+    "description": {
+      "en": "A precision compass with raised tactile markings for visually impaired scouts, allowing for independent navigation.",
+      "ar": "بوصلة دقيقة بعلامات لمسية بارزة للكشافة المكفوفين، تتيح الملاحة المستقلة.",
+      "fr": "Une boussole de précision avec des repères tactiles en relief pour les scouts malvoyants, permettant une navigation indépendante.",
+      "es": "Una brújula de precisión con marcas táctiles en relieve para scouts con discapacidad visual, permitiendo la navegación independiente."
+    },
+    "price": {
+      "EGP": 550,
+      "USD": 18
+    },
+    "image": "https://images.unsplash.com/photo-1533411444521-396f901a763c?auto=format&fit=crop&q=80&w=800",
+    "category": "Navigation",
+    "department": "blind",
+    "stock": 12,
+    "isFeatured": true
+  },
+  {
+    "id": "visual-signal-light",
+    "name": {
+      "en": "Visual Scout Signal Tower",
+      "ar": "برج الإشارة البصري الكشفي",
+      "fr": "Tour de Signalisation Visuelle Scoute",
+      "es": "Torre de Señalización Visual Scout"
+    },
+    "description": {
+      "en": "Professional-grade multi-color LED signal system for group coordination without sound. Essential for Deaf scouts.",
+      "ar": "نظام إشارات LED احترافي متعدد الألوان للتنسيق الجماعي بدون صوت. ضروري للكشافة الصم.",
+      "fr": "Système de signalisation LED multicolore de qualité professionnelle pour la coordination de groupe sans son. Essentiel pour les scouts sourds.",
+      "es": "Sistema de señales LED multicolor de calidad profesional para la coordinación de grupos sin sonido. Esencial para scouts sordos."
+    },
+    "price": {
+      "EGP": 1800,
+      "USD": 60
+    },
+    "image": "https://images.unsplash.com/photo-1517055727195-b4046317bcde?auto=format&fit=crop&q=80&w=800",
+    "category": "Communication",
+    "department": "sign",
+    "stock": 8,
+    "isFeatured": true
+  },
+  {
+    "id": "vibro-compass-pro",
+    "name": {
+      "en": "Vibrating Haptic Compass Pro",
+      "ar": "بوصلة الملاحة الاهتزازية للمحترفين",
+      "fr": "Boussole Haptique Vibrante Pro",
+      "es": "Brújula Háptica Vibratoria Pro"
+    },
+    "description": {
+      "en": "Pocket-sized haptic device that provides directional feedback through vibration pulses. Ideal for silent navigation.",
+      "ar": "جهاز لمسي بحجم الجيب يوفر توجيهًا من خلال نبضات اهتزازية. مثالي للملاحة الصامتة.",
+      "fr": "Appareil haptique de poche qui fournit un retour directionnel via des impulsions vibrantes. Idéal pour la navigation silencieuse.",
+      "es": "Dispositivo háptico de bolsillo que proporciona retroalimentación direccional a través de pulsos vibratorios. Ideal para la navegación silenciosa."
+    },
+    "price": {
+      "EGP": 1200,
+      "USD": 40
+    },
+    "image": "https://images.unsplash.com/photo-1542332213-31f87348ca5c?auto=format&fit=crop&q=80&w=800",
+    "category": "Navigation",
+    "department": "sign",
+    "stock": 15
+  },
+  {
+    "id": "sign-kit-educational",
+    "name": {
+      "en": "Tactile Sign Language Literacy Kit",
+      "ar": "حقيبة تعليم لغة الإشارة اللمسية",
+      "fr": "Kit de Littératie en Langue des Signes Tactile",
+      "es": "Kit de Alfabetización en Lengua de Señas Táctil"
+    },
+    "description": {
+      "en": "A comprehensive educational set featuring embossed cards and visual aids for learning international scout signs.",
+      "ar": "مجموعة تعليمية شاملة تضم بطاقات بارزة ووسائل بصرية لتعلم الإشارات الكشفية الدولية.",
+      "fr": "Un ensemble éducatif complet comprenant des cartes gaufrées et des aides visuelles pour apprendre les signes scouts internationaux.",
+      "es": "Un conjunto educativo integral con tarjetas en relieve y ayudas visuales para aprender las señas scout internacionales."
+    },
+    "price": {
+      "EGP": 450,
+      "USD": 15
+    },
+    "image": "https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&q=80&w=800",
+    "category": "Education",
+    "department": "sign",
+    "stock": 25
+  },
+  {
+    "id": "haptic-alert-watch",
+    "name": {
+      "en": "Flash-Alert Field Watch",
+      "ar": "ساعة التنبيه الضوئي للميدان",
+      "fr": "Montre de Terrain à Alerte Flash",
+      "es": "Reloj de Campo con Alerta de Flash"
+    },
+    "description": {
+      "en": "Rugged waterproof watch that vibrates and flashes strobe light for tactical group alerts and morning calls.",
+      "ar": "ساعة متينة مقاومة للماء تهتز وتصدر ضوءًا وامضًا لتنبيهات المجموعات التكتيكية ومكالمات الصباح.",
+      "fr": "Montre étanche robuste qui vibre et clignote un flash pour les alertes tactiques de groupe et les appels du matin.",
+      "es": "Reloj resistente e impermeable que vibra y emite un destello para alertas tácticas grupales y llamadas matutinas."
+    },
+    "price": {
+      "EGP": 950,
+      "USD": 32
+    },
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&q=80&w=800",
+    "category": "Tools",
+    "department": "sign",
+    "stock": 10
+  },
+  {
+    "id": "adapted-poles-pro",
+    "name": {
+      "en": "Pro-Series Adapted Trekking Poles",
+      "ar": "عصي مشي احترافية معدلة",
+      "fr": "Bâtons de Randonnée Adaptés Série Pro",
+      "es": "Bastones de Trekking Adaptados Serie Pro"
+    },
+    "description": {
+      "en": "Ultra-light carbon fiber poles with ergonomic handles specifically designed for mobility assistance on rough trails.",
+      "ar": "عصي من ألياف الكربون خفيفة الوزن للغاية مع مقابض مريحة مصممة خصيصًا للمساعدة في الحركة على المسارات الوعرة.",
+      "fr": "Bâtons en fibre de carbone ultra-légers avec poignées ergonomiques spécifiquement conçues pour l'assistance à la mobilité sur les sentiers accidentés.",
+      "es": "Bastones de fibra de carbono ultraligeros con mangos ergonómicos diseñados específicamente para asistencia a la movilidad en senderos difíciles."
+    },
+    "price": {
+      "EGP": 1500,
+      "USD": 50
+    },
+    "image": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80&w=800",
+    "category": "Equipment",
+    "department": "motor",
+    "stock": 10,
+    "isFeatured": true
+  },
+  {
+    "id": "inclusive-scout-kit",
+    "name": {
+      "en": "Comprehensive Inclusive Scout Kit",
+      "ar": "حقيبة الكشافة الشاملة للدمج",
+      "fr": "Kit Scout Inclusif Complet",
+      "es": "Kit Scout Inclusivo Integral"
+    },
+    "description": {
+      "en": "A legendary all-in-one kit featuring tools for all abilities, promoting unity across the Scouting World.",
+      "ar": "حقيبة أسطورية شاملة تضم أدوات لجميع القدرات، تعزز الوحدة عبر عالم الكشافة.",
+      "fr": "Un kit tout-en-un légendaire comprenant des outils pour toutes les capacités, favorisant l'unité à travers le monde du scoutisme.",
+      "es": "Un kit legendario todo en uno con herramientas para todas las capacidades, promoviendo la unidad en todo el mundo scout."
+    },
+    "price": {
+      "EGP": 4500,
+      "USD": 150
+    },
+    "image": "https://images.unsplash.com/photo-1533675116905-f066358dbcb7?auto=format&fit=crop&q=80&w=800",
+    "category": "Kits",
+    "department": "comprehensive",
+    "stock": 5,
+    "isFeatured": true
+  },
+  {
+    "id": "official-shirt",
+    "name": {
+      "en": "Official Scouting World Jersey",
+      "ar": "قميص عالم الكشافة الرسمي",
+      "fr": "Maillot Officiel Monde du Scoutisme",
+      "es": "Camiseta Oficial Mundo Scout"
+    },
+    "description": {
+      "en": "Premium uniform for the modern scout, featuring moisture-wicking technology and Al-Fahoud branding.",
+      "ar": "زي متميز للكشاف العصري، يتميز بتقنية امتصاص الرطوبة وعلامة الفهود.",
+      "fr": "Uniforme haut de gamme pour le scout moderne, doté d'une technologie d'évacuation de l'humidité et de la marque Al-Fahoud.",
+      "es": "Uniforme premium para el scout moderno, con tecnología de absorción de humedad y marca Al-Fahoud."
+    },
+    "price": {
+      "EGP": 480,
+      "USD": 16
+    },
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&q=80&w=800",
+    "category": "Uniforms",
+    "department": "general",
+    "stock": 100,
+    "isFeatured": true
+  }
+]

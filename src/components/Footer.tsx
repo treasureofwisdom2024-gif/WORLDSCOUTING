@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Send, Mail, Phone, MapPin, Facebook, Twitter, Instagram, Youtube } from 'lucide-react';
+import { Send, Mail, Phone, MapPin, Share2, Globe } from 'lucide-react';
 import { useState } from 'react';
 
 const Footer = () => {
@@ -36,7 +36,7 @@ const Footer = () => {
                             {t('footer.description')}
                         </p>
                         <div className="flex gap-3">
-                            {[Facebook, Twitter, Instagram, Youtube].map((Icon, idx) => (
+                            {[Mail, Globe, Share2].map((Icon, idx) => (
                                 <a
                                     key={idx}
                                     href="#"

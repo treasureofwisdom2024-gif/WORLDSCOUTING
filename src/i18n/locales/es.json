@@ -1,0 +1,139 @@
+﻿{
+  "nav": {
+    "title": "Mundo Scout",
+    "group": "Grupo Al-Fahoud",
+    "home": "Inicio",
+    "about": "Quiأ©nes Somos",
+    "whatWeDo": "Quأ© Hacemos",
+    "events": "Eventos",
+    "newsroom": "Sala de Prensa",
+    "library": "Biblioteca",
+    "store": "Tienda",
+    "games": "Juegos",
+    "contact": "Contacto",
+    "joinUs": "أڑnete"
+  },
+  "hero": {
+    "slides": [
+      {
+        "badge": "Mundo Scout",
+        "title": "Fuerza en el Desafأ­o",
+        "subtitle": "Crecimiento por la Acciأ³n",
+        "description": "Autoeducaciأ³n a travأ©s de los ocho elementos esenciales del escultismo mundial."
+      },
+      {
+        "badge": "Woodcraft",
+        "title": "Habilidades de Aire Libre",
+        "subtitle": "Pionerismo y Naturaleza",
+        "description": "Dominar amarres, nudos y supervivencia en el gran exterior."
+      },
+      {
+        "badge": "Campismo",
+        "title": "El Arte de Acampar",
+        "subtitle": "Siempre Listos",
+        "description": "Crear un hogar en la naturaleza con disciplina e ingenio."
+      },
+      {
+        "badge": "Liderazgo",
+        "title": "Liderazgo de Servicio",
+        "subtitle": "Guiando la Patrulla",
+        "description": "Desarrollar el carأ،cter y la responsabilidad a travأ©s del sistema de patrulla."
+      },
+      {
+        "badge": "ODS",
+        "title": "Scouts por los ODS",
+        "subtitle": "Impactar el Futuro",
+        "description": "Tomar acciones locales para lograr los Objetivos de Desarrollo Sostenible."
+      },
+      {
+        "badge": "Valores",
+        "title": "Promesa y Ley",
+        "subtitle": "Nuestro Cأ³digo Sagrado",
+        "description": "Los valores que guأ­an cada acciأ³n y decisiأ³n que tomamos."
+      },
+      {
+        "badge": "Inclusiأ³n",
+        "title": "Puentes de Esperanza",
+        "subtitle": "Inclusiأ³n para Todos",
+        "description": "Escultismo integrado para jأ³venes con discapacidad y sus compaأ±eros."
+      },
+      {
+        "badge": "Patrimonio",
+        "title": "Tradiciones Scout",
+        "subtitle": "Herencia Al-Fahoud",
+        "description": "Preservar el legado del Alexandria Scouts Hub y el Grupo Al-Fahoud."
+      },
+      {
+        "badge": "Servicio",
+        "title": "Servicio a los Demأ،s",
+        "subtitle": "Fe en Acciأ³n",
+        "description": "Hacer una buena acciأ³n diaria para ayudar a construir un mundo mejor."
+      },
+      {
+        "badge": "Hermandad",
+        "title": "Hermandad Mundial",
+        "subtitle": "Un Mundo, Un Scout",
+        "description": "Unidos por el espأ­ritu de paz y amistad internacional."
+      }
+    ],
+    "explore": "Explorar Concepto",
+    "watchStory": "Ver Historia"
+  },
+  "footer": {
+    "branding": "Mundo Scout - Grupo Al-Fahoud",
+    "description": "Mundo Scout â€” La plataforma mundial integral del escultismo. Fuerza en el desafأ­o, esperanza en la inclusiأ³n.",
+    "newsletter": "Boletأ­n",
+    "emailPlaceholder": "Tu correo electrأ³nico",
+    "subscribe": "Suscribirse",
+    "rights": "Todos los derechos reservados",
+    "sections": {
+      "organization": "Organizaciأ³n",
+      "resources": "Recursos",
+      "quickLinks": "Enlaces Rأ،pidos"
+    },
+    "links": {
+      "whoWeAre": "Quiأ©nes Somos",
+      "leadership": "Equipo de Liderazgo",
+      "partnerships": "Alianzas",
+      "visualIdentity": "Identidad Visual",
+      "scoutMethod": "Mأ©todo Scout",
+      "safeFromHarm": "A Salvo del Peligro",
+      "sdgs": "Sustentabilidad",
+      "guides": "Guأ­as y Herramientas",
+      "privacyPolicy": "Privacidad",
+      "termsOfUse": "Tأ©rminos",
+      "contactUs": "Contacto",
+      "childSafety": "Seguridad Infantil"
+    }
+  },
+  "store": {
+    "title": "Tienda Scout Inclusiva",
+    "subtitle": "Equipo Al-Fahoud â€” Calidad y excelencia",
+    "search": "Buscar un producto...",
+    "addToCart": "Aأ±adir al Carrito",
+    "inquire": "Consultar Precio",
+    "estimatedPrice": "Precio Estimado",
+    "talkToExpert": "Hablar con un Experto",
+    "helpTitle": "آ؟Necesitas ayuda para elegir el producto?",
+    "helpDesc": "Nuestros expertos estأ،n aquأ­ para ayudarte a obtener las mejores soluciones inclusivas.",
+    "qualityGuaranteed": "Calidad Garantizada",
+    "egp": "EGP",
+    "usd": "USD",
+    "relatedGear": "Equipo Relacionado",
+    "viewInStore": "Ver en Tienda",
+    "departments": {
+      "blind": "Discapacidad Visual",
+      "sign": "Sordos y Discapacidad Auditiva",
+      "motor": "Movilidad Reducida",
+      "general": "Scouts Estأ،ndar",
+      "comprehensive": "El Rincأ³n Integral"
+    }
+  },
+  "common": {
+    "loading": "Cargando...",
+    "returnToCity": "Volver a la Ciudad",
+    "language": "Idioma",
+    "internalWiki": "Mundo Scout - Wiki Interna",
+    "officialResource": "Recurso de Conocimiento Oficial"
+  }
+}

@@ -1,12 +1,28 @@
-﻿import {defineField, defineType} from 'sanity'
-export const postType = defineType({
-  name: 'post',
-  title: 'Post',
-  type: 'document',
-  fields: [
-    defineField({ name: 'title', type: 'string', validation: (rule) => rule.required() }),
-    defineField({ name: 'slug', type: 'slug', options: {source: 'title'} }),
-    defineField({ name: 'publishedAt', type: 'datetime' }),
-    defineField({ name: 'body', type: 'array', of: [{type: 'block'}] }),
-  ],
-})
+// Post / News type definitions for the Scouting platform
+
+export interface Post {
+    id: string | number;
+    title: string;
+    titleAr?: string;
+    excerpt?: string;
+    excerptAr?: string;
+    body?: string;
+    bodyAr?: string;
+    date: string;
+    category: string;
+    image?: string;
+    slug?: string;
+    author?: string;
+    tags?: string[];
+}
+
+export interface NewsItem {
+    id: number;
+    title: string;
+    titleAr?: string;
+    excerpt: string;
+    excerptAr?: string;
+    date: string;
+    category: string;
+    image: string;
+}

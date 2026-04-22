@@ -1,0 +1,21 @@
+﻿{
+  "nav": {
+    "home": "Startseite",
+    "about": "أœber Uns",
+    "whatWeDo": "Was Wir Tun",
+    "events": "Veranstaltungen",
+    "newsroom": "Nachrichten",
+    "library": "Bibliothek",
+    "store": "Shop",
+    "games": "Spiele",
+    "contact": "Kontakt",
+    "joinUs": "Mitmachen"
+  },
+  "access": { "standard": "Standard", "audio": "Audio", "sign": "Gebأ¤rden", "motor": "Motorik" },
+  "store": { "title": "Inklusiver Pfadfinder-Shop", "search": "Suchen...", "addToCart": "In den Warenkorb", "departments": { "blind": "Blinden-Bereich", "sign": "Gebأ¤rden-Bereich", "motor": "Motorik-Bereich", "general": "Allgemein" } },
+  "library": { "title": "Pfadfinder-Bibliothek", "search": "Suchen...", "summarize": "KI-Zusammenfassung", "summary": "Zusammenfassung", "noResults": "Keine Ergebnisse" },
+  "games": { "title": "Pfadfinder-Spielecke", "subtitle": "Teste dein Wissen", "quiz": "Pfadfinder-Quiz", "riddles": "Rأ¤tsel", "memory": "Memory-Spiel", "score": "Punkte", "question": "Frage", "retry": "Nochmal", "nextRiddle": "Nأ¤chstes Rأ¤tsel", "showAnswer": "Antwort zeigen", "moves": "Zأ¼ge", "reset": "Zurأ¼cksetzen", "won": "Gewonnen!", "playAgain": "Nochmal spielen", "excellent": "Ausgezeichnet! Du bist ein echter Pfadfinder ًںڈ†", "good": "Gut gemacht! Lerne weiter", "tryAgain": "Versuch es nochmal!" },
+  "common": { "loading": "Laden...", "returnToCity": "Zurأ¼ck zur Stadt", "language": "Sprache" },
+  "hero": { "title": "Leoparden-Pfadfinder-Stadt", "subtitle": "Alexandria" },
+  "signAvatar": { "title": "Pfadfinder-Dolmetscher", "active": "Gebأ¤rdensprachmodus aktiv", "currentPage": "Du bist auf:", "scoutSigns": "Pfadfinder-Zeichen:" }
+}
