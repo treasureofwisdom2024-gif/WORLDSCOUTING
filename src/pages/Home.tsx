@@ -3,6 +3,8 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Users, Globe, Award, Heart, Target, Handshake, TreePine, BookOpen, Star, Accessibility, ExternalLink } from 'lucide-react';
 
+import ScoutGroupsSection from '../components/ScoutGroupsSection';
+
 const Home = () => {
     const { t, i18n } = useTranslation();
     const isAr = i18n.language === 'ar';
@@ -79,6 +81,12 @@ const Home = () => {
                     </motion.div>
                 </div>
             </section>
+
+            {/* High Visibility Inclusive Section */}
+            <div id="inclusive-scouting-showcase" className="relative z-30">
+                <ScoutGroupsSection />
+                <div className="h-px w-full bg-gradient-to-r from-transparent via-green-500/20 to-transparent" />
+            </div>
 
             {/* Stats Section */}
             <section className="py-20 bg-slate-900/50 relative overflow-hidden">
@@ -193,86 +201,7 @@ const Home = () => {
                 </div>
             </section>
 
-            {/* Inclusive Scout Groups Showcase */}
-            <section className="py-24 bg-slate-950">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        className="text-center mb-16"
-                    >
-                        <Users className="mx-auto text-green-400 mb-4" size={40} />
-                        <h2 className={`text-4xl sm:text-5xl font-bold text-white mb-4 ${isAr ? 'font-cairo' : 'font-inter'}`}>
-                            {isAr ? 'عالم الكشافة الشامل' : 'Inclusive Scouting World'}
-                        </h2>
-                        <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-                            {isAr 
-                                ? 'نؤمن بأن الحركة الكشفية تسع الجميع. مجموعاتنا الرائدة تدمج ذوي الهمم في بيئة تفاعلية وآمنة.' 
-                                : 'We believe scouting is for everyone. Our leading groups integrate people of determination in an interactive and safe environment.'}
-                        </p>
-                    </motion.div>
-
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                        {[
-                            {
-                                id: 'al-fahoud',
-                                name: isAr ? 'مجموعة الفهود الكشفية' : 'Al-Fahoud Scouting Group',
-                                image: 'https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=800&q=80',
-                                color: 'from-green-500 to-emerald-600',
-                                desc: isAr 
-                                    ? 'المجموعة الرائدة في دمج المكفوفين وضعاف البصر في الأنشطة الميدانية والمغامرات الكشفية.'
-                                    : 'Leading group in integrating the blind and visually impaired in field activities and scouting adventures.'
-                            },
-                            {
-                                id: 'al-salam',
-                                name: isAr ? 'مجموعة السلام الكشفية' : 'Al-Salam Scouting Group',
-                                image: 'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80',
-                                color: 'from-blue-500 to-cyan-600',
-                                desc: isAr 
-                                    ? 'مجموعة متخصصة في دمج الصم وضعاف السمع باستخدام لغة الإشارة والتقنيات الحديثة.'
-                                    : 'Specialized group in integrating the deaf and hard of hearing using sign language and modern technology.'
-                            }
-                        ].map((group, idx) => (
-                            <motion.div
-                                key={group.id}
-                                initial={{ opacity: 0, x: idx === 0 ? (isAr ? 50 : -50) : (isAr ? -50 : 50) }}
-                                whileInView={{ opacity: 1, x: 0 }}
-                                viewport={{ once: true }}
-                                className="group relative rounded-[3rem] overflow-hidden border border-white/5 bg-slate-900/50 hover:border-green-500/30 transition-all duration-500"
-                            >
-                                <div className="aspect-[16/9] relative overflow-hidden">
-                                    <img 
-                                        src={group.image} 
-                                        alt={group.name} 
-                                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-60"
-                                    />
-                                    <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent" />
-                                </div>
-                                
-                                <div className="p-10 relative -mt-32 bg-gradient-to-b from-transparent via-slate-900 to-slate-900">
-                                    <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${group.color} flex items-center justify-center shadow-2xl mb-6 group-hover:scale-110 transition-transform`}>
-                                        <Users className="text-white" size={32} />
-                                    </div>
-                                    <h3 className={`text-3xl font-black text-white mb-4 ${isAr ? 'font-cairo' : 'font-inter'}`}>
-                                        {group.name}
-                                    </h3>
-                                    <p className="text-slate-400 mb-8 text-lg leading-relaxed line-clamp-3">
-                                        {group.desc}
-                                    </p>
-                                    <Link 
-                                        to={`/accessibility`}
-                                        className="inline-flex items-center gap-3 px-8 py-4 bg-white/5 border border-white/10 text-white font-black rounded-2xl hover:bg-white/10 transition-all group/btn"
-                                    >
-                                        {isAr ? 'دخول الصفحة الخاصة' : 'Enter Private Page'}
-                                        <ArrowRight size={20} className="group-hover/btn:translate-x-2 transition-transform rtl:rotate-180" />
-                                    </Link>
-                                </div>
-                            </motion.div>
-                        ))}
-                    </div>
-                </div>
-            </section>
+            {/* Mission & Vision Section done */}
 
 
             {/* Scout Promise Section */}

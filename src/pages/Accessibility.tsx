@@ -6,11 +6,11 @@ import {
     Users,
     Settings,
     HandHeart,
-    Sparkles,
     BookOpen,
     FileText,
     Shield,
     ArrowRight,
+    ArrowLeft,
     CheckCircle,
     Star,
     Send,
@@ -21,12 +21,20 @@ import {
     Scale,
     Ear,
     Brain,
-    Eye
+    Eye,
+    Play,
+    Calendar,
+    Sparkles
 } from 'lucide-react';
+import HeroSection from '../components/HeroSection';
+import { scoutGroups } from '../data/groupDetails';
+
+import ScoutGroupsSection from '../components/ScoutGroupsSection';
 
 const Accessibility = () => {
     const { t, i18n } = useTranslation();
     const isAr = i18n.language === 'ar';
+    const lang = i18n.language as 'ar' | 'en' | 'es';
 
     const stats = [
         { label: t('accessibility.stats.members'), value: '15%', icon: Users },
@@ -239,69 +247,8 @@ const Accessibility = () => {
                 </div>
             </section>
 
-            {/* Resources Section */}
-            <section className="py-24 bg-slate-900/30">
-                <div className="max-w-7xl mx-auto px-6">
-                    <div className="text-center mb-16 space-y-4">
-                        <h2 className="text-4xl md:text-6xl font-black">{t('accessibility.resourcesTitle')}</h2>
-                        <p className="text-xl text-slate-400 font-bold">{t('accessibility.resourcesSubtitle')}</p>
-                    </div>
-
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        {resources.map((res, idx) => (
-                            <motion.div
-                                key={idx}
-                                initial={{ opacity: 0, scale: 0.95 }}
-                                whileInView={{ opacity: 1, scale: 1 }}
-                                viewport={{ once: true }}
-                                className="group flex items-center gap-6 p-8 rounded-[2.5rem] bg-slate-900/60 border border-white/5 hover:bg-slate-800/80 transition-all cursor-pointer"
-                            >
-                                <div className="w-16 h-16 shrink-0 bg-green-500/10 rounded-2xl flex items-center justify-center text-green-400 group-hover:bg-green-600 group-hover:text-slate-950 transition-all">
-                                    <res.icon size={32} />
-                                </div>
-                                <div className="flex-1 min-w-0">
-                                    <h3 className="text-xl font-black mb-1 truncate">{res.title}</h3>
-                                    <div className="flex items-center gap-3 text-sm font-bold text-slate-400">
-                                        <span>{res.type}</span>
-                                        <span className="w-1 h-1 rounded-full bg-slate-600" />
-                                        <span>{res.size}</span>
-                                    </div>
-                                </div>
-                                <button className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-slate-400 group-hover:border-green-500 group-hover:text-green-400 transition-all">
-                                    <Download size={20} />
-                                </button>
-                            </motion.div>
-                        ))}
-                    </div>
-                </div>
-            </section>
-
-            {/* Final CTA */}
-            <section className="py-32 bg-slate-950">
-                <div className="max-w-4xl mx-auto px-6 text-center">
-                    <motion.div
-                        initial={{ opacity: 0, y: 30 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        className="space-y-10"
-                    >
-                        <h2 className="text-5xl md:text-7xl font-black leading-tight">
-                            {t('accessibility.contactTitle')}
-                        </h2>
-                        <p className="text-2xl text-slate-300 font-medium">
-                            {t('accessibility.contactText')}
-                        </p>
-                        <div className="flex flex-wrap justify-center gap-6 pt-6">
-                            <button className="px-14 py-6 bg-green-600 text-slate-950 font-black text-2xl rounded-[2rem] hover:bg-green-500 transition-all shadow-2xl shadow-green-600/40">
-                                {t('accessibility.contactButton')}
-                            </button>
-                            <button className="px-14 py-6 bg-white/5 backdrop-blur-xl border border-white/20 text-white font-black text-2xl rounded-[2rem] hover:bg-white/10 transition-all">
-                                {t('accessibility.downloadGuide')}
-                            </button>
-                        </div>
-                    </motion.div>
-                </div>
-            </section>
+            {/* Inclusive Groups Hub - Contains Groups, Resources, and Contact */}
+            <ScoutGroupsSection />
         </div>
     );
 };

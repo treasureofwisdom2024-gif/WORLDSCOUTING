@@ -24,7 +24,7 @@ const ScoutGroupCards = () => {
       .from("scout_groups")
       .select("id, name, name_ar, description_ar, gradient_from, gradient_to, is_active")
       .eq("is_active", true)
-      .then(({ data }) => {
+      .then(({ data }: any) => {
         if (data) setGroups(data as unknown as ScoutGroup[]);
       });
   }, []);

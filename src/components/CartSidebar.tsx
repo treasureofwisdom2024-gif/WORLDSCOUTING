@@ -7,19 +7,18 @@ import settings from '../data/settings.json';
 
 const CartSidebar = () => {
   const { 
-    items, 
-    isOpen, 
-    setIsOpen, 
+    state: { items, isOpen },
+    closeCart,
     removeItem, 
     updateQuantity, 
-    total, 
-    shippingFee,
-    currency,
-    itemCount,
-    isInternational,
-    hasPhysicalItems
+    subtotal: total,
+    totalItems: itemCount
   } = useCart();
-  const { protectPrice } = useCurrency();
+  const setIsOpen = (v: boolean) => { if (!v) closeCart(); };
+  const { protectPrice, getShippingFee, geoData } = useCurrency();
+  const currency = geoData.currency;
+  const shippingFee = getShippingFee().amount;
+  const isInternational = geoData.isInternational;
   const { t, i18n } = useTranslation();
   const lang = i18n.language;
   const isRTL = lang === "ar";
@@ -31,7 +30,7 @@ const CartSidebar = () => {
 
   const handleWhatsAppCheckout = () => {
     const divider = "──────────";
-    const itemList = items.map((i) => 
+    const itemList = items.map((i: any) => 
       `- ${i.title} ${i.size ? `(${i.size})` : ""} (×${i.quantity}) → ${formatCurrency(protectPrice(i.prices).finalPrice * i.quantity, currency)}`
     ).join("\n");
     
@@ -72,7 +71,7 @@ const CartSidebar = () => {
               </div>
             </div>
           ) : (
-            items.map((item) => {
+            items.map((item: any) => {
               const { finalPrice, finalCurrency } = protectPrice(item.prices);
               
               return (
@@ -113,21 +112,21 @@ const CartSidebar = () => {
                     <div className="flex items-center gap-3">
                       <div className="flex items-center bg-white rounded-xl border border-border/50 p-1">
                         <button
-                          onClick={() => updateQuantity(item.id, item.quantity - 1, item.size)}
+                          onClick={() => updateQuantity(item.id, item.quantity - 1)}
                           className="w-6 h-6 rounded-lg flex items-center justify-center hover:bg-muted transition-all"
                         >
                           <Minus size={10} />
                         </button>
                         <span className="text-xs font-black w-6 text-center">{item.quantity}</span>
                         <button
-                          onClick={() => updateQuantity(item.id, item.quantity + 1, item.size)}
+                          onClick={() => updateQuantity(item.id, item.quantity + 1)}
                           className="w-6 h-6 rounded-lg flex items-center justify-center hover:bg-muted transition-all"
                         >
                           <Plus size={10} />
                         </button>
                       </div>
                       <button
-                        onClick={() => removeItem(item.id, item.size)}
+                        onClick={() => removeItem(item.id)}
                         className="text-[10px] font-black text-destructive uppercase tracking-widest hover:underline"
                       >
                         {isRTL ? "حذف" : "Remove"}

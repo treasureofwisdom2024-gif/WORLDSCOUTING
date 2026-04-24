@@ -44,9 +44,10 @@ interface CardProps {
   accentColor: string;
   gradient: string;
   onHover: (video: string | null) => void;
+  t: any;
 }
 
-const ResourceCard = ({ res, lang, isRTL, accentColor, gradient, onHover }: CardProps) => {
+const ResourceCard = ({ res, lang, isRTL, accentColor, gradient, onHover, t }: CardProps) => {
   const [hovered, setHovered] = useState(false);
   const [videoPlaying, setVideoPlaying] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -207,8 +208,9 @@ interface SectionHeaderProps {
   isRTL: boolean;
   isOpen: boolean;
   onToggle: () => void;
+  t: any;
 }
-const SectionHeader = ({ group, count, isRTL, isOpen, onToggle }: SectionHeaderProps) => {
+const SectionHeader = ({ group, count, isRTL, isOpen, onToggle, t }: SectionHeaderProps) => {
   const meta = AGE_GROUPS[group];
   return (
     <button
@@ -255,7 +257,7 @@ const SectionHeader = ({ group, count, isRTL, isOpen, onToggle }: SectionHeaderP
 // ─────────────────────────────────────────────────────────────────────────────
 const InclusiveLibrary = () => {
   const { t, i18n } = useTranslation();
-  const { setSignVideo } = useAccessibility();
+  const { setSignActive } = useAccessibility();
   const { getSignProps } = useSignLanguage();
   const lang  = i18n.language;
   const isRTL = lang === "ar";
@@ -306,8 +308,8 @@ const InclusiveLibrary = () => {
 
   // ── Sign video trigger ────────────────────────────────────────────────────
   const handleCardHover = useCallback((video: string | null) => {
-    setSignVideo(video);
-  }, [setSignVideo]);
+    setSignActive(!!video);
+  }, [setSignActive]);
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -389,15 +391,15 @@ const InclusiveLibrary = () => {
 
             {/* Quick type filter pills */}
             <div className="flex bg-muted p-1.5 rounded-2xl gap-1 shrink-0">
-              {(["all", "pdf", "video", "interactive"] as const).map(t => (
+              {(["all", "pdf", "video", "interactive"] as const).map(typeVal => (
                 <button
-                  key={t}
-                  onClick={() => setTypeFilter(t)}
+                  key={typeVal}
+                  onClick={() => setTypeFilter(typeVal)}
                   className={`px-4 py-2 rounded-xl text-[10px] font-black uppercase tracking-wider transition-all ${
-                    typeFilter === t ? "bg-white text-primary shadow" : "text-muted-foreground hover:text-foreground"
+                    typeFilter === typeVal ? "bg-white text-primary shadow" : "text-muted-foreground hover:text-foreground"
                   }`}
                 >
-                  {t === "all" ? t("library.all") : t === "pdf" ? "PDF" : t === "video" ? t("inclusive.video") : t("library.categories.interactive") ?? t}
+                  {typeVal === "all" ? t("library.all") : typeVal === "pdf" ? "PDF" : typeVal === "video" ? t("inclusive.video") : t("library.categories.interactive") ?? typeVal}
                 </button>
               ))}
             </div>
@@ -500,6 +502,7 @@ const InclusiveLibrary = () => {
                 isRTL={isRTL}
                 isOpen={isOpen}
                 onToggle={() => toggleGroup(group)}
+                t={t}
               />
 
               {/* Cards grid */}
@@ -518,6 +521,7 @@ const InclusiveLibrary = () => {
                         accentColor={meta.accent}
                         gradient={meta.gradient}
                         onHover={handleCardHover}
+                        t={t}
                       />
                     </div>
                   ))}

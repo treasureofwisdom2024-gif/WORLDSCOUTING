@@ -20,7 +20,7 @@ const GracePeriodBanner = () => {
       .from("scout_groups")
       .select("name_ar, subscription_expires_at, grace_period_days, subscription_active")
       .eq("subscription_active", true)
-      .then(({ data }) => {
+      .then(({ data }: any) => {
         if (!data) return;
         const expiring = (data as unknown as Array<{
           name_ar: string;

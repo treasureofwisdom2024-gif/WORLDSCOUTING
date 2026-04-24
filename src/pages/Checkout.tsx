@@ -14,8 +14,11 @@ import settings from '../data/settings.json';
 const Checkout = () => {
   const { i18n } = useTranslation();
   const { getSignProps } = useSignLanguage();
-  const { items, total, shippingFee, currency, clearCart, isInternational } = useCart();
-  const { protectPrice } = useCurrency();
+  const { state: { items }, subtotal: total, clearCart } = useCart();
+  const { protectPrice, getShippingFee, geoData } = useCurrency();
+  const currency = geoData.currency;
+  const shippingFee = getShippingFee().amount;
+  const isInternational = geoData.isInternational;
   const { user } = useAuth();
   const [name, setName] = useState("");
   const [email, setEmail] = useState(user?.email || "");
@@ -27,7 +30,7 @@ const Checkout = () => {
   const isRTL = i18n.language.startsWith('ar');
 
   const productionCostValidation = () => {
-    const totalProductionCost = items.reduce((sum, item) => {
+    const totalProductionCost = items.reduce((sum: number, item: any) => {
       const cost = item.prices.productionCost || (item.prices.EGP * 0.6);
       return sum + cost * item.quantity;
     }, 0);
@@ -43,7 +46,7 @@ const Checkout = () => {
       customer_name: name,
       customer_phone: phone,
       customer_email: email,
-      items: items.map(i => ({ id: i.id, title: i.title, price: i.prices[currency], quantity: i.quantity })),
+      items: items.map((i: any) => ({ id: i.id, title: i.title, price: i.prices[currency], quantity: i.quantity })),
       total,
       payment_method: paymentMethod,
     };
@@ -62,7 +65,7 @@ const Checkout = () => {
     try {
       const { data, error } = await supabase.functions.invoke("create-checkout", {
         body: {
-          items: items.map(i => ({ id: i.id, title: i.title, price: i.prices[currency], quantity: i.quantity })),
+          items: items.map((i: any) => ({ id: i.id, title: i.title, price: i.prices[currency], quantity: i.quantity })),
           customerName: name,
           customerEmail: email,
           customerPhone: phone,
@@ -90,7 +93,7 @@ const Checkout = () => {
 
     const divider = "━━━━━━━━━━━━━━━";
     const itemsList = items
-      .map((i, idx) => `${idx + 1}. ${i.title}\n   Qty: ${i.quantity} × ${i.prices[currency]} = ${i.prices[currency] * i.quantity} ${currency}`)
+      .map((i: any, idx: number) => `${idx + 1}. ${i.title}\n   Qty: ${i.quantity} × ${i.prices[currency]} = ${i.prices[currency] * i.quantity} ${currency}`)
       .join("\n\n");
 
     const invoice = `🦁 *New Order — Scout World*\n${divider}\n\n👤 *Customer:* ${name}\n📱 *Phone:* ${phone}\n📧 *Email:* ${email || "—"}\n\n${divider}\n📦 *Details:*\n\n${itemsList}\n\n🚢 *Shipping:* ${shippingFee} USD\n${divider}\n💰 *Total: ${total} ${currency}*\n💳 *Method:* WhatsApp\n${divider}\n\n✅ Please confirm the order.`;
@@ -204,7 +207,7 @@ const Checkout = () => {
                 {isRTL ? "ملخص الطلب" : "Order Summary"}
               </h3>
               <div className="space-y-4 mb-6">
-                {items.map((item) => (
+                {items.map((item: any) => (
                   <div key={item.id} className="flex items-center justify-between text-sm bg-slate-50 p-4 rounded-2xl border border-slate-100">
                     <div className="flex flex-col max-w-[65%]">
                       <span className="font-bold text-slate-800 line-clamp-1">{item.title}</span>

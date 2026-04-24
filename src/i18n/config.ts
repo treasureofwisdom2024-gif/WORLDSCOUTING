@@ -10,10 +10,12 @@ export const languages = [
 
 import ar from './locales/ar.json';
 import en from './locales/en.json';
+import es from './locales/es.json';
 
 const resources = {
     ar: { translation: ar },
     en: { translation: en },
+    es: { translation: es },
 };
 
 // استخدام i18next مباشرة بدلاً من i18n لتجنب مشاكل التصدير في Vite
@@ -24,7 +26,7 @@ i18next
         resources,
         lng: localStorage.getItem('i18nextLng') || 'ar', // جعل العربية هي اللغة الافتراضية
         fallbackLng: 'en',
-        supportedLngs: ['ar', 'en'],
+        supportedLngs: ['ar', 'en', 'es'],
         interpolation: {
             escapeValue: false, // لا نحتاجه مع React لأنه يحمينا تلقائياً
         },

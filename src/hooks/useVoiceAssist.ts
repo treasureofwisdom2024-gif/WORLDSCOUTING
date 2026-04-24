@@ -4,7 +4,8 @@ import { useTranslation } from "react-i18next";
 import { languages } from '../i18n/config';
 
 export const useVoiceAssist = () => {
-  const { isAudioMode } = useAccessibility();
+  const { mode } = useAccessibility();
+  const isAudioMode = mode === 'audio';
   const { i18n } = useTranslation();
   const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
 

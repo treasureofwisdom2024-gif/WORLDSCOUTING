@@ -1,9 +1,9 @@
-﻿import React from 'react';
+import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { useCurrency } from '../contexts/CurrencyContext';
 const ShopLayout = ({ children }: { children: React.ReactNode }) => {
   const { t } = useTranslation();
-  const { currency, setCurrency, formatPrice } = useCurrency();
+  const { targetCurrency, setTargetCurrency, formatPrice } = useCurrency();
   return (
     <div className="min-h-screen bg-gray-50 pb-20">
       <div className="bg-white border-b sticky top-0 z-40 px-4 py-3">
@@ -12,8 +12,8 @@ const ShopLayout = ({ children }: { children: React.ReactNode }) => {
           <div className="flex items-center gap-4">
             {/* Currency Selector UI */}
             <select 
-              value={currency} 
-              onChange={(e) => setCurrency(e.target.value)}
+              value={targetCurrency} 
+              onChange={(e) => setTargetCurrency(e.target.value as any)}
               className="bg-blue-50 border-none rounded-lg px-3 py-1 text-sm font-medium text-blue-700 outline-none"
             >
               <option value="EGP">EGP (ج.م)</option>

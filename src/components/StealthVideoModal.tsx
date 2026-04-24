@@ -11,7 +11,8 @@ interface StealthVideoModalProps {
 }
 
 const StealthVideoModal = ({ isOpen, onClose, videoId, title }: StealthVideoModalProps) => {
-  const { isSignMode } = useAccessibility();
+  const { mode } = useAccessibility();
+  const isSignMode = mode === 'sign';
   const [showPip, setShowPip] = useState(true);
 
   if (!isOpen) return null;

@@ -4,7 +4,7 @@ import { Checkbox } from '../components/ui/checkbox';
 import { Globe, ShieldCheck } from "lucide-react";
 
 const CurrencySelector = () => {
-  const { selectedCurrencies, toggleCurrency, geoData } = useCurrency();
+  const { targetCurrency, toggleCurrency, geoData } = useCurrency();
 
   const currencies: { code: CurrencyCode; label: string; symbol: string }[] = [
     { code: "EGP", label: "Egyptian Pound", symbol: "ج.م" },
@@ -22,7 +22,7 @@ const CurrencySelector = () => {
           <div>
             <h4 className="font-black text-sm uppercase tracking-wider">Display Currencies</h4>
             <p className="text-[10px] text-muted-foreground font-medium">
-              Detection: {geoData.countryCode} ({geoData.region} Region)
+              Detection: {geoData.country || "Unknown"}
             </p>
           </div>
         </div>
@@ -32,7 +32,7 @@ const CurrencySelector = () => {
             <div key={curr.code} className="flex items-center space-x-3 group">
               <Checkbox 
                 id={`curr-${curr.code}`}
-                checked={selectedCurrencies.includes(curr.code)}
+                checked={targetCurrency === curr.code}
                 onCheckedChange={() => toggleCurrency(curr.code)}
                 className="w-5 h-5 rounded-md border-2 border-primary/20 data-[state=checked]:bg-primary"
               />

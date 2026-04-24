@@ -349,7 +349,7 @@ const VisualTraining = () => {
              {!allCompleted && (
                <div className="bg-amber-50 rounded-[2.5rem] p-8 border border-amber-100 space-y-6">
                   <div className="flex items-center gap-4 text-amber-600 font-black uppercase text-[10px] tracking-widest">
-                     <Info size={18} />
+                     <Info size={18} className="text-amber-600" />
                      {t("academy.certNote")}
                   </div>
                   <p className="text-amber-800 font-bold leading-relaxed">
@@ -364,7 +364,7 @@ const VisualTraining = () => {
   );
 };
 
-const Info = ({ size, className }: { size: number, className: string }) => (
+const Info = ({ size, className }: { size: number, className?: string }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
     <circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>
   </svg>

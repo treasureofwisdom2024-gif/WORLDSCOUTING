@@ -2,7 +2,10 @@ import { useEffect, Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
-import './i18n/config';
+
+// Professional Deployment Fix: Correct i18n and Logo paths
+import "./i18n/config"; 
+import logoImage from "@/assets/مدينة الفهود الكشفية الأرشادية لذوي الهمم والأسوياء_1.png";
 
 // Providers
 import { CartProvider } from './contexts/CartContext';
@@ -20,11 +23,11 @@ import SignLanguageWidget from './components/SignLanguageWidget';
 
 // Lazy loading for better performance
 const Index = lazy(() => import('./pages/Index'));
-const Home = lazy(() => import('./pages/Home'));
+import Home from './pages/Home';
 const Newsroom = lazy(() => import('./pages/Newsroom'));
 const Treehouse = lazy(() => import('./pages/Treehouse'));
 const WoodBadge = lazy(() => import('./pages/WoodBadge'));
-const Accessibility = lazy(() => import('./pages/Accessibility'));
+import Accessibility from './pages/Accessibility';
 const Shop = lazy(() => import('./pages/Shop'));
 const Auth = lazy(() => import('./pages/Auth'));
 const Profile = lazy(() => import('./pages/Profile'));
@@ -42,6 +45,10 @@ const Store = lazy(() => import('./pages/Store'));
 const VisualTraining = lazy(() => import('./pages/VisualTraining'));
 const WhatWeDo = lazy(() => import('./pages/WhatWeDo'));
 const WhoWeAre = lazy(() => import('./pages/WhoWeAre'));
+import Programs from './pages/Programs';
+const ProgramDetail = lazy(() => import('./pages/ProgramDetail'));
+import GroupDetail from './pages/GroupDetail';
+const SDGDetail = lazy(() => import('./pages/SDGDetail'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
 const PageTransition = ({ children }: { children: React.ReactNode }) => (
@@ -87,6 +94,10 @@ const AppContent = () => {
                                 <Route path="/accessibility" element={<PageTransition><Accessibility /></PageTransition>} />
                                 <Route path="/shop" element={<PageTransition><Shop /></PageTransition>} />
                                 <Route path="/store" element={<PageTransition><Store /></PageTransition>} />
+                                <Route path="/programs" element={<PageTransition><Programs /></PageTransition>} />
+                                <Route path="/programs/:id" element={<PageTransition><ProgramDetail /></PageTransition>} />
+                                <Route path="/groups/:id" element={<PageTransition><GroupDetail /></PageTransition>} />
+                                <Route path="/sdgs/:id" element={<PageTransition><SDGDetail /></PageTransition>} />
                                 
                                 {/* New Scouting Modules */}
                                 <Route path="/academy" element={<PageTransition><Academy /></PageTransition>} />

@@ -1,0 +1,83 @@
+﻿src/components/CartSidebar.tsx(10,5): error TS2339: Property 'items' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(11,5): error TS2339: Property 'isOpen' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(12,5): error TS2339: Property 'setIsOpen' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(15,5): error TS2339: Property 'total' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(16,5): error TS2339: Property 'shippingFee' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(17,5): error TS2339: Property 'currency' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(18,5): error TS2339: Property 'itemCount' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(19,5): error TS2339: Property 'isInternational' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(20,5): error TS2339: Property 'hasPhysicalItems' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(34,33): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/components/CartSidebar.tsx(75,24): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/CartSidebar.tsx(116,85): error TS2554: Expected 2 arguments, but got 3.
+src/components/CartSidebar.tsx(123,85): error TS2554: Expected 2 arguments, but got 3.
+src/components/CartSidebar.tsx(130,60): error TS2554: Expected 1 arguments, but got 2.
+src/components/CurrencySelector.tsx(7,11): error TS2339: Property 'selectedCurrencies' does not exist on type 'CurrencyContextType'.
+src/components/CurrencySelector.tsx(25,35): error TS2339: Property 'countryCode' does not exist on type 'GeoData'.
+src/components/CurrencySelector.tsx(25,58): error TS2339: Property 'region' does not exist on type 'GeoData'.
+src/components/GracePeriodBanner.tsx(23,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/components/GroupShowcase.tsx(35,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/components/Navbar.tsx(251,43): error TS2339: Property 'icon' does not exist on type '{ path: string; label: string; }'.
+src/components/Navbar.tsx(251,57): error TS2339: Property 'icon' does not exist on type '{ path: string; label: string; }'.
+src/components/ScoutGroupCards.tsx(27,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/components/shop/ProductPortal.tsx(51,11): error TS2339: Property 'selectedCurrencies' does not exist on type 'CurrencyContextType'.
+src/components/shop/ProductPortal.tsx(78,7): error TS2322: Type 'string' is not assignable to type 'number'.
+src/components/shop/ProductPortal.tsx(203,45): error TS7006: Parameter 'code' implicitly has an 'any' type.
+src/components/shop/ProductPortal.tsx(206,43): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ EGP: number; USD: number; EUR: number; }'.
+src/components/ShopLayout.tsx(6,11): error TS2339: Property 'currency' does not exist on type 'CurrencyContextType'.
+src/components/ShopLayout.tsx(6,21): error TS2339: Property 'setCurrency' does not exist on type 'CurrencyContextType'.
+src/components/StealthVideoModal.tsx(14,11): error TS2339: Property 'isSignMode' does not exist on type 'AccessibilityContextType'.
+src/hooks/useAuth.ts(11,79): error TS7006: Parameter '_event' implicitly has an 'any' type.
+src/hooks/useAuth.ts(11,87): error TS7006: Parameter 'session' implicitly has an 'any' type.
+src/hooks/useAuth.ts(29,48): error TS7031: Binding element 'session' implicitly has an 'any' type.
+src/hooks/useSignLanguage.ts(4,11): error TS2339: Property 'isSignMode' does not exist on type 'AccessibilityContextType'.
+src/hooks/useSignLanguage.ts(4,23): error TS2339: Property 'setSignVideo' does not exist on type 'AccessibilityContextType'.
+src/hooks/useVoiceAssist.ts(7,11): error TS2339: Property 'isAudioMode' does not exist on type 'AccessibilityContextType'.
+src/integrations/supabase/mock.ts(2,10): error TS2305: Module '"../../types/postType"' has no exported member 'PostType'.
+src/layouts/ShopLayout.tsx(6,11): error TS2339: Property 'currency' does not exist on type 'CurrencyContextType'.
+src/layouts/ShopLayout.tsx(6,21): error TS2339: Property 'setCurrency' does not exist on type 'CurrencyContextType'.
+src/lib/i18n.ts(5,16): error TS2307: Cannot find module '../locales/ar.json' or its corresponding type declarations.
+src/lib/i18n.ts(6,16): error TS2307: Cannot find module '../locales/en.json' or its corresponding type declarations.
+src/pages/Checkout.tsx(17,11): error TS2339: Property 'items' does not exist on type 'CartContextType'.
+src/pages/Checkout.tsx(17,18): error TS2339: Property 'total' does not exist on type 'CartContextType'.
+src/pages/Checkout.tsx(17,25): error TS2339: Property 'shippingFee' does not exist on type 'CartContextType'.
+src/pages/Checkout.tsx(17,38): error TS2339: Property 'currency' does not exist on type 'CartContextType'.
+src/pages/Checkout.tsx(17,59): error TS2339: Property 'isInternational' does not exist on type 'CartContextType'.
+src/pages/Checkout.tsx(30,47): error TS7006: Parameter 'sum' implicitly has an 'any' type.
+src/pages/Checkout.tsx(30,52): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/pages/Checkout.tsx(46,24): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/pages/Checkout.tsx(65,28): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/pages/Checkout.tsx(93,13): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/pages/Checkout.tsx(93,16): error TS7006: Parameter 'idx' implicitly has an 'any' type.
+src/pages/Checkout.tsx(207,29): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/pages/GroupMagazine.tsx(45,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/pages/InclusiveLibrary.tsx(112,42): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(116,35): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(130,54): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(169,28): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(174,14): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(180,28): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(185,14): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(190,28): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(233,12): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(242,20): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(258,11): error TS2339: Property 'setSignVideo' does not exist on type 'AccessibilityContextType'.
+src/pages/InclusiveLibrary.tsx(400,34): error TS2349: This expression is not callable.
+  Type 'String' has no call signatures.
+src/pages/InclusiveLibrary.tsx(400,91): error TS2349: This expression is not callable.
+  Type 'String' has no call signatures.
+src/pages/InclusiveLibrary.tsx(400,114): error TS2349: This expression is not callable.
+  Type 'String' has no call signatures.
+src/pages/Library.tsx(3,18): error TS7016: Could not find a declaration file for module 'papaparse'. 'D:/World Scouting_22_04_2026_New/node_modules/papaparse/papaparse.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/papaparse` if it exists or add a new declaration (.d.ts) file containing `declare module 'papaparse';`
+src/pages/Library.tsx(15,73): error TS7006: Parameter 'res' implicitly has an 'any' type.
+src/pages/PDFLibrary.tsx(3,18): error TS7016: Could not find a declaration file for module 'papaparse'. 'D:/World Scouting_22_04_2026_New/node_modules/papaparse/papaparse.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/papaparse` if it exists or add a new declaration (.d.ts) file containing `declare module 'papaparse';`
+src/pages/Store.tsx(43,11): error TS2339: Property 'items' does not exist on type 'CartContextType'.
+src/pages/Store.tsx(43,39): error TS2339: Property 'itemCount' does not exist on type 'CartContextType'.
+src/pages/Store.tsx(43,50): error TS2339: Property 'total' does not exist on type 'CartContextType'.
+src/pages/Store.tsx(60,7): error TS2322: Type 'string' is not assignable to type 'number'.
+src/pages/Store.tsx(201,29): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/pages/VisualTraining.tsx(352,23): error TS2741: Property 'className' is missing in type '{ size: number; }' but required in type '{ size: number; className: string; }'.
+src/pages/WhatWeDo.tsx(50,9): error TS2322: Type '{ fullWidth: true; title: string; subtitle: string; badge: string; images: string[]; zoomDuration: number; }' is not assignable to type 'IntrinsicAttributes & HeroSectionProps'.
+  Property 'zoomDuration' does not exist on type 'IntrinsicAttributes & HeroSectionProps'.

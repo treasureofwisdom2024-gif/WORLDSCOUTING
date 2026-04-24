@@ -1,139 +1,94 @@
-﻿{
+{
   "nav": {
     "title": "Mundo Scout",
     "group": "Grupo Al-Fahoud",
     "home": "Inicio",
-    "about": "Quiأ©nes Somos",
-    "whatWeDo": "Quأ© Hacemos",
+    "about": "Quiénes Somos",
+    "whatWeDo": "Qué Hacemos",
+    "programs": "Programas",
     "events": "Eventos",
     "newsroom": "Sala de Prensa",
-    "library": "Biblioteca",
-    "store": "Tienda",
-    "games": "Juegos",
+    "treehouse": "Casa del Árbol",
+    "accessibility": "Accesibilidad",
+    "woodBadge": "Insignia de Madera",
+    "shop": "Tienda",
     "contact": "Contacto",
-    "joinUs": "أڑnete"
+    "joinUs": "Únete",
+    "language": "Español"
   },
   "hero": {
-    "slides": [
-      {
-        "badge": "Mundo Scout",
-        "title": "Fuerza en el Desaf",
-        "subtitle": "Crecimiento por la Accion",
-        "description": "Autoeducacion a traves de los ocho elementos esenciales del escultismo mundial."
-      },
-      {
-        "badge": "Woodcraft",
-        "title": "Habilidades de Aire Libre",
-        "subtitle": "Pionerismo y Naturaleza",
-        "description": "Dominar amarres, nudos y supervivencia en el gran exterior."
-      },
-      {
-        "badge": "Campismo",
-        "title": "El Arte de Acampar",
-        "subtitle": "Siempre Listos",
-        "description": "Crear un hogar en la naturaleza con disciplina e ingenio."
-      },
-      {
-        "badge": "Liderazgo",
-        "title": "Liderazgo de Servicio",
-        "subtitle": "Guiando la Patrulla",
-        "description": "Desarrollar el carأ،cter y la responsabilidad a travأ©s del sistema de patrulla."
-      },
-      {
-        "badge": "ODS",
-        "title": "Scouts por los ODS",
-        "subtitle": "Impactar el Futuro",
-        "description": "Tomar acciones locales para lograr los Objetivos de Desarrollo Sostenible."
-      },
-      {
-        "badge": "Valores",
-        "title": "Promesa y Ley",
-        "subtitle": "Nuestro Cأ³digo Sagrado",
-        "description": "Los valores que guأ­an cada acciأ³n y decisiأ³n que tomamos."
-      },
-      {
-        "badge": "Inclusion",
-        "title": "Puentes de Esperanza",
-        "subtitle": "Inclusion para Todos",
-        "description": "Escultismo integrado para jأ³venes con discapacidad y sus compaأ±eros."
-      },
-      {
-        "badge": "Patrimonio",
-        "title": "Tradiciones Scout",
-        "subtitle": "Herencia Al-Fahoud",
-        "description": "Preservar el legado del Alexandria Scouts Hub y el Grupo Al-Fahoud."
-      },
-      {
-        "badge": "Servicio",
-        "title": "Servicio a los Demأ،s",
-        "subtitle": "Fe en Acciأ³n",
-        "description": "Hacer una buena acciأ³n diaria para ayudar a construir un mundo mejor."
-      },
-      {
-        "badge": "Hermandad",
-        "title": "Hermandad Mundial",
-        "subtitle": "Un Mundo, Un Scout",
-        "description": "Unidos por el espأ­ritu de paz y amistad internacional."
-      }
-    ],
-    "explore": "Explorar Concepto",
-    "watchStory": "Ver Historia"
+    "title": "Mundo Scout Digital",
+    "subtitle": "Aventura, Habilidad, Liderazgo",
+    "badge": "Grupo Scout Al-Fahoud",
+    "welcome": "Bienvenido a la Ciudad Scout Digital",
+    "cta_primary": "Entrar a la Academia",
+    "cta_secondary": "Comprar Ahora"
   },
-  "footer": {
-    "branding": "Mundo Scout - Grupo Al-Fahoud",
-    "description": "Mundo Scout â€” La plataforma mundial integral del escultismo. Fuerza en el desafأ­o, esperanza en la inclusiأ³n.",
-    "newsletter": "Boletأ­n",
-    "emailPlaceholder": "Tu correo electrأ³nico",
-    "subscribe": "Suscribirse",
-    "rights": "Todos los derechos reservados",
-    "sections": {
-      "organization": "Organizaciأ³n",
-      "resources": "Recursos",
-      "quickLinks": "Enlaces Rأ،pidos"
-    },
-    "links": {
-      "whoWeAre": "Quiأ©nes Somos",
-      "leadership": "Equipo de Liderazgo",
-      "partnerships": "Alianzas",
-      "visualIdentity": "Identidad Visual",
-      "scoutMethod": "Mأ©todo Scout",
-      "safeFromHarm": "A Salvo del Peligro",
-      "sdgs": "Sustentabilidad",
-      "guides": "Guأ­as y Herramientas",
-      "privacyPolicy": "Privacidad",
-      "termsOfUse": "Tأ©rminos",
-      "contactUs": "Contacto",
-      "childSafety": "Seguridad Infantil"
+  "whoWeAre": {
+    "title": "Quiénes Somos",
+    "subtitle": "Descubre el corazón y el alma del Movimiento Scout Mundial",
+    "badge": "Grupo Scout Leopards",
+    "vision": "Nuestra Visión",
+    "visionDesc": "Ser el movimiento juvenil líder en el mundo, empoderando a los jóvenes para que se conviertan en ciudadanos activos.",
+    "mission": "Nuestra Misión",
+    "missionDesc": "Educar a los jóvenes a través de un sistema de valores basado en la Promesa y la Ley Scout.",
+    "scoutMethod": "El Método Scout",
+    "scoutMethodDesc": "Un sistema educativo único que fomenta la autoeducación a través de la práctica y el trabajo en equipo.",
+    "readMore": "Leer Más",
+    "explore": "Explorar",
+    "leadershipModel": "Modelo de Liderazgo",
+    "leadershipDesc": "Creemos en el liderazgo a través del servicio y en empoderar a otros para que lideren.",
+    "quote": "\"El escultismo es un juego para muchachos bajo la dirección de muchachos, en el que los hermanos mayores pueden dar a sus hermanos menores un ambiente saludable para el desarrollo de su carácter.\"",
+    "methodElements": {
+      "law": { "title": "Promesa y Ley", "desc": "Un código de vida basado en valores." },
+      "patrol": { "title": "Sistema de Patrulla", "desc": "Pequeños grupos trabajando juntos." },
+      "doing": { "title": "Aprender Haciendo", "desc": "Experiencia práctica y habilidades aplicadas." },
+      "outdoors": { "title": "Naturaleza y Aire Libre", "desc": "Explorando el mundo que nos rodea." },
+      "symbolic": { "title": "Marco Simbólico", "desc": "Uso de temas e historias para inspirar." },
+      "service": { "title": "Servicio Comunitario", "desc": "Ayudar a los demás y generar impacto." },
+      "progression": { "title": "Progresión Personal", "desc": "Un viaje continuo de superación personal." },
+      "adult": { "title": "Apoyo Adulto", "desc": "Orientación y tutoría de líderes." }
     }
   },
-  "store": {
-    "title": "Tienda Scout Inclusiva",
-    "subtitle": "Equipo Al-Fahoud â€” Calidad y excelencia",
-    "search": "Buscar un producto...",
-    "addToCart": "Aأ±adir al Carrito",
-    "inquire": "Consultar Precio",
-    "estimatedPrice": "Precio Estimado",
-    "talkToExpert": "Hablar con un Experto",
-    "helpTitle": "آ؟Necesitas ayuda para elegir el producto?",
-    "helpDesc": "Nuestros expertos estأ،n aquأ­ para ayudarte a obtener las mejores soluciones inclusivas.",
-    "qualityGuaranteed": "Calidad Garantizada",
-    "egp": "EGP",
-    "usd": "USD",
-    "relatedGear": "Equipo Relacionado",
-    "viewInStore": "Ver en Tienda",
-    "departments": {
-      "blind": "Discapacidad Visual",
-      "sign": "Sordos y Discapacidad Auditiva",
-      "motor": "Movilidad Reducida",
-      "general": "Scouts Estأ،ndar",
-      "comprehensive": "El Rincأ³n Integral"
+  "whatWeDo": {
+    "title": "Qué Hacemos",
+    "desc": "Empoderar a la juventud a través de diversos programas educativos y recreativos.",
+    "badge": "Nuestro Impacto",
+    "ourPrograms": "Nuestros Programas",
+    "integratedDesign": "Un diseño educativo integrado que cubre todos los aspectos del desarrollo juvenil.",
+    "sdgTitle": "Scouts por los ODS",
+    "sdgDesc": "Contribuyendo a los Objetivos de Desarrollo Sostenible de la ONU a través de la acción local.",
+    "safeFromHarmTitle": "A Salvo del Peligro",
+    "safeFromHarmDesc": "Garantizar un entorno seguro para cada scout es nuestra máxima prioridad.",
+    "sfhPrinciples": [
+      "Política de protección integral",
+      "Capacitación continua para líderes",
+      "Mecanismos de denuncia seguros",
+      "Monitoreo y evaluación constante"
+    ],
+    "programs": {
+      "camps": { "title": "Campamentos y Aventuras", "desc": "Explorando la naturaleza y forjando el carácter a través del campismo." },
+      "badges": { "title": "Insignias y Habilidades", "desc": "Ganar insignias a través del dominio de habilidades." },
+      "leadership": { "title": "Formación de Líderes", "desc": "Desarrollando la próxima generación de líderes." },
+      "volunteer": { "title": "Trabajo Voluntario", "desc": "Retribuir a la comunidad." },
+      "environment": { "title": "Medio Ambiente", "desc": "Protegiendo nuestro planeta y la biodiversidad." },
+      "lifeSkills": { "title": "Habilidades para la Vida", "desc": "Habilidades esenciales para una vida exitosa." }
     }
   },
   "common": {
     "loading": "Cargando...",
     "returnToCity": "Volver a la Ciudad",
     "language": "Idioma",
-    "internalWiki": "Mundo Scout - Wiki Interna",
+    "internalWiki": "Wiki Interna de Mundo Scout",
     "officialResource": "Recurso de Conocimiento Oficial"
+  },
+  "stats": {
+    "activeScouts": "57 Millones+",
+    "location": "Scouts Activos",
+    "globalDesc": "Somos parte del mayor movimiento juvenil educativo del mundo, empoderando a los jóvenes para estar listos para la vida.",
+    "years": "Años de Impacto",
+    "camps": "Eventos Globales",
+    "sdgTitle": "Scouts por los ODS",
+    "sdgDesc": "El Movimiento Scout es la mayor contribución juvenil coordinada del mundo a los Objetivos de Desarrollo Sostenible."
   }
 }

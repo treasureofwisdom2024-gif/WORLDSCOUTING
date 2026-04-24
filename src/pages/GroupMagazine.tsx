@@ -42,7 +42,7 @@ const GroupMagazine = () => {
       .from("scout_groups")
       .select("*")
       .eq("is_active", true)
-      .then(({ data }) => {
+      .then(({ data }: any) => {
         if (data) {
           const found = (data as unknown as ScoutGroup[]).find(
             (g) => g.name.toLowerCase().replace(/\s+/g, "-") === slug

@@ -1,0 +1,64 @@
+﻿src/components/CurrencySelector.tsx(7,11): error TS2339: Property 'selectedCurrencies' does not exist on type 'CurrencyContextType'.
+src/components/CurrencySelector.tsx(25,35): error TS2339: Property 'countryCode' does not exist on type 'GeoData'.
+src/components/CurrencySelector.tsx(25,58): error TS2339: Property 'region' does not exist on type 'GeoData'.
+src/components/GracePeriodBanner.tsx(23,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/components/GroupShowcase.tsx(35,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/components/Navbar.tsx(251,43): error TS2339: Property 'icon' does not exist on type '{ path: string; label: string; }'.
+src/components/Navbar.tsx(251,57): error TS2339: Property 'icon' does not exist on type '{ path: string; label: string; }'.
+src/components/ScoutGroupCards.tsx(27,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/components/shop/ProductPortal.tsx(51,11): error TS2339: Property 'selectedCurrencies' does not exist on type 'CurrencyContextType'.
+src/components/shop/ProductPortal.tsx(78,7): error TS2322: Type 'string' is not assignable to type 'number'.
+src/components/shop/ProductPortal.tsx(203,45): error TS7006: Parameter 'code' implicitly has an 'any' type.
+src/components/shop/ProductPortal.tsx(206,43): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ EGP: number; USD: number; EUR: number; }'.
+src/components/ShopLayout.tsx(6,11): error TS2339: Property 'currency' does not exist on type 'CurrencyContextType'.
+src/components/ShopLayout.tsx(6,21): error TS2339: Property 'setCurrency' does not exist on type 'CurrencyContextType'.
+src/components/StealthVideoModal.tsx(14,11): error TS2339: Property 'isSignMode' does not exist on type 'AccessibilityContextType'.
+src/components/ui/alert-dialog.tsx(2,39): error TS2307: Cannot find module '@radix-ui/react-alert-dialog' or its corresponding type declarations.
+src/components/ui/calendar.tsx(3,27): error TS2307: Cannot find module 'react-day-picker' or its corresponding type declarations.
+src/components/ui/chart.tsx(2,36): error TS2307: Cannot find module 'recharts' or its corresponding type declarations.
+src/components/ui/chart.tsx(163,25): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/ui/chart.tsx(163,31): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/components/ui/chart.tsx(249,21): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/ui/command.tsx(3,45): error TS2307: Cannot find module 'cmdk' or its corresponding type declarations.
+src/components/ui/drawer.tsx(2,43): error TS2307: Cannot find module 'vaul' or its corresponding type declarations.
+src/components/ui/form.tsx(4,99): error TS2307: Cannot find module 'react-hook-form' or its corresponding type declarations.
+src/components/ui/input-otp.tsx(2,43): error TS2307: Cannot find module 'input-otp' or its corresponding type declarations.
+src/components/ui/input-otp.tsx(29,44): error TS18046: 'inputOTPContext' is of type 'unknown'.
+src/components/ui/resizable.tsx(2,37): error TS2307: Cannot find module 'react-resizable-panels' or its corresponding type declarations.
+src/components/ui/sonner.tsx(1,26): error TS2307: Cannot find module 'next-themes' or its corresponding type declarations.
+src/components/ui/toggle-group.tsx(2,39): error TS2307: Cannot find module '@radix-ui/react-toggle-group' or its corresponding type declarations.
+src/components/ui/toggle.tsx(2,34): error TS2307: Cannot find module '@radix-ui/react-toggle' or its corresponding type declarations.
+src/hooks/useAuth.ts(11,79): error TS7006: Parameter '_event' implicitly has an 'any' type.
+src/hooks/useAuth.ts(11,87): error TS7006: Parameter 'session' implicitly has an 'any' type.
+src/hooks/useAuth.ts(29,48): error TS7031: Binding element 'session' implicitly has an 'any' type.
+src/hooks/useSignLanguage.ts(4,11): error TS2339: Property 'isSignMode' does not exist on type 'AccessibilityContextType'.
+src/hooks/useSignLanguage.ts(4,23): error TS2339: Property 'setSignVideo' does not exist on type 'AccessibilityContextType'.
+src/hooks/useVoiceAssist.ts(7,11): error TS2339: Property 'isAudioMode' does not exist on type 'AccessibilityContextType'.
+src/integrations/supabase/mock.ts(2,10): error TS2305: Module '"../../types/postType"' has no exported member 'PostType'.
+src/layouts/ShopLayout.tsx(6,11): error TS2339: Property 'currency' does not exist on type 'CurrencyContextType'.
+src/layouts/ShopLayout.tsx(6,21): error TS2339: Property 'setCurrency' does not exist on type 'CurrencyContextType'.
+src/lib/i18n.ts(5,16): error TS2307: Cannot find module '../locales/ar.json' or its corresponding type declarations.
+src/lib/i18n.ts(6,16): error TS2307: Cannot find module '../locales/en.json' or its corresponding type declarations.
+src/pages/GroupMagazine.tsx(45,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/pages/InclusiveLibrary.tsx(112,42): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(116,35): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(130,54): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(169,28): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(174,14): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(180,28): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(185,14): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(190,28): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(233,12): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(242,20): error TS2304: Cannot find name 't'.
+src/pages/InclusiveLibrary.tsx(258,11): error TS2339: Property 'setSignVideo' does not exist on type 'AccessibilityContextType'.
+src/pages/InclusiveLibrary.tsx(400,34): error TS2349: This expression is not callable.
+  Type 'String' has no call signatures.
+src/pages/InclusiveLibrary.tsx(400,91): error TS2349: This expression is not callable.
+  Type 'String' has no call signatures.
+src/pages/InclusiveLibrary.tsx(400,114): error TS2349: This expression is not callable.
+  Type 'String' has no call signatures.
+src/pages/Store.tsx(60,7): error TS2322: Type 'string' is not assignable to type 'number'.
+src/pages/VisualTraining.tsx(352,23): error TS2741: Property 'className' is missing in type '{ size: number; }' but required in type '{ size: number; className: string; }'.
+src/pages/WhatWeDo.tsx(50,9): error TS2322: Type '{ fullWidth: true; title: string; subtitle: string; badge: string; images: string[]; zoomDuration: number; }' is not assignable to type 'IntrinsicAttributes & HeroSectionProps'.
+  Property 'zoomDuration' does not exist on type 'IntrinsicAttributes & HeroSectionProps'.
+src/test/example.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.

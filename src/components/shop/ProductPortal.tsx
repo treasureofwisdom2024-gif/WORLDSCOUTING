@@ -48,7 +48,7 @@ const ProductPortal = () => {
   const isRTL = lang === "ar";
   const { dept, corner } = useParams();
   const { addItem } = useCart();
-  const { selectedCurrencies, geoData } = useCurrency();
+  const { targetCurrency, geoData } = useCurrency();
 
   const [selectedSizes, setSelectedSizes] = useState<Record<string, string>>({});
 
@@ -75,12 +75,12 @@ const ProductPortal = () => {
     }
 
     addItem({ 
-      id: product.id, 
+      id: product.id as any, 
       title: product.name[lang] || product.name.en, 
       prices: { ...product.price, productionCost: product.productionCost }, 
       image: product.image,
       size: size
-    });
+    } as any);
   };
 
   const getDeptLabel = (d?: string) => {
@@ -199,15 +199,15 @@ const ProductPortal = () => {
                 )}
 
                 <div className="mt-auto pt-6 border-t border-border/50">
-                  <div className="flex flex-col gap-1 mb-6">
-                    {selectedCurrencies.map(code => (
-                      <div key={code} className="flex items-center justify-between">
-                        <span className={`font-black ${code === (geoData.isInternational ? 'USD' : 'EGP') ? 'text-2xl text-primary' : 'text-sm text-muted-foreground'}`}>
-                          {formatCurrency(product.price[code], code)}
-                        </span>
-                      </div>
-                    ))}
-                  </div>
+                    <div className="flex flex-col gap-1 mb-6">
+                      {[targetCurrency].map(code => (
+                        <div key={code} className="flex items-center justify-between">
+                          <span className={`font-black ${code === (geoData.isInternational ? 'USD' : 'EGP') ? 'text-2xl text-primary' : 'text-sm text-muted-foreground'}`}>
+                            {formatCurrency(product.price[code as keyof typeof product.price], code)}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
                   
                   <div className="grid grid-cols-2 gap-3">
                     <button 

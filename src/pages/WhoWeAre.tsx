@@ -1,3 +1,4 @@
+
 import HeroSection from '../components/HeroSection';
 import leadershipImg from '../assets/leadership.jpg';
 import { Compass, Users, BookOpen, Flame, Star, Heart, TreePine, Award, ArrowLeft, ArrowRight } from "lucide-react";
@@ -24,7 +25,7 @@ const WhoWeAre = () => {
   ];
 
   return (
-    <div className="min-h-screen">
+    <div className={`min-h-screen ${isRTL ? 'font-cairo' : 'font-inter'}`}>
 
       <HeroSection 
         fullWidth
@@ -57,7 +58,7 @@ const WhoWeAre = () => {
                   {t("whoWeAre.visionDesc")}
                 </p>
                 <div className="flex items-center gap-2 text-primary font-black text-sm opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                  <span>{isRTL ? "اقرأ أكثر" : "Read more"}</span>
+                  <span>{t("whoWeAre.readMore")}</span>
                   <ArrowIcon size={16} />
                 </div>
               </Link>
@@ -79,7 +80,7 @@ const WhoWeAre = () => {
                   {t("whoWeAre.missionDesc")}
                 </p>
                 <div className="flex items-center gap-2 text-indigo-600 font-black text-sm opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                  <span>{isRTL ? "اقرأ أكثر" : "Read more"}</span>
+                  <span>{t("whoWeAre.readMore")}</span>
                   <ArrowIcon size={16} />
                 </div>
               </Link>
@@ -123,7 +124,7 @@ const WhoWeAre = () => {
                     {t(`whoWeAre.methodElements.${el.key}.desc`)}
                   </p>
                   <div className="flex items-center gap-1.5 text-emerald-400 font-black text-xs mt-6 opacity-0 group-hover:opacity-100 translate-y-1 group-hover:translate-y-0 transition-all duration-300">
-                    <span>{isRTL ? "اكتشف" : "Explore"}</span>
+                    <span>{t("whoWeAre.explore")}</span>
                     <ArrowIcon size={12} />
                   </div>
                 </Link>

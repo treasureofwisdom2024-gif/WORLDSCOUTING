@@ -10,6 +10,7 @@ import ScrollingGallery from '../components/ScrollingGallery';
 import VideoGrid from '../components/VideoGrid';
 import LatestNews from '../components/LatestNews';
 import CtaSection from '../components/CtaSection';
+import ScoutGroupsSection from '../components/ScoutGroupsSection';
 import WikiModal from '../components/WikiModal';
 
 const Index = () => {
@@ -20,7 +21,7 @@ const Index = () => {
   const handleCloseWiki = () => setActiveWikiId(null);
 
   return (
-    <div className="min-h-screen bg-background font-cairo">
+    <div className="min-h-screen bg-background">
       <main>
         {/* Cinematic Header from the new design - now using a 3s image slider */}
         <HeroSection 
@@ -32,13 +33,11 @@ const Index = () => {
         
         <HeroAccessCards />
         
-        {/* We keep the old components as requested: "الشغل القديم كله يشتغل مع الشكل الجديد" */}
-        <GroupShowcase />
+        {/* The new Inclusive Hub with Cinematic Gallery and Groups */}
+        <ScoutGroupsSection />
+        
         <StatsSection />
         <WhatWeDoSection />
-        
-        {/* New Scrolling Gallery in the middle of the page */}
-        <ScrollingGallery />
         
         <VideoGrid />
         

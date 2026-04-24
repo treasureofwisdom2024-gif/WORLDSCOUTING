@@ -10,6 +10,7 @@ import {
 import { useCart } from '../contexts/CartContext';
 import { useAuth } from '../contexts/AuthContext';
 import { motion, AnimatePresence } from 'framer-motion';
+import logoImage from "@/assets/مدينة الفهود الكشفية الأرشادية لذوي الهمم والأسوياء_1.png";
 
 const Navbar = () => {
     const { i18n, t } = useTranslation();
@@ -58,15 +59,18 @@ const Navbar = () => {
                 <div className="flex items-center justify-between">
                     {/* Logo & Primary Nav */}
                     <div className="flex items-center gap-12">
-                        <Link to="/" className="flex items-center gap-4 group">
-                            <div className="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center shadow-2xl shadow-green-500/20 group-hover:scale-110 transition-all duration-500 border border-white/10">
-                                <img src="/images/scout-emblem.jpg" alt="Scout Emblem" className="w-10 h-10 rounded-lg object-cover" />
+                        <Link to="/" className="flex items-center gap-6 group">
+                            <div className="relative">
+                                <div className="absolute inset-0 bg-green-500 rounded-2xl blur-xl opacity-0 group-hover:opacity-40 transition-opacity duration-500" />
+                                <div className="relative w-16 h-16 bg-slate-900 rounded-2xl flex items-center justify-center shadow-2xl group-hover:scale-110 transition-all duration-500 border border-white/10 overflow-hidden">
+                                    <img src={logoImage} alt="Leopard Scout City" className="w-14 h-14 object-contain" />
+                                </div>
                             </div>
                             <div className="hidden xl:block">
                                 <span className={`text-2xl font-black text-white tracking-tighter block leading-none ${isAr ? 'font-cairo' : 'font-inter'}`}>
-                                    {t('nav.home')}
+                                    {isAr ? 'مدينة الفهود' : 'Leopard City'}
                                 </span>
-                                <span className="text-[10px] uppercase tracking-[0.3em] text-green-400 font-black mt-1 block">World Organization</span>
+                                <span className="text-[10px] uppercase tracking-[0.3em] text-green-400 font-black mt-1 block">Scout & Guide Hub</span>
                             </div>
                         </Link>
 
@@ -225,11 +229,11 @@ const Navbar = () => {
                         className="fixed inset-0 z-[60] bg-slate-950 flex flex-col"
                     >
                         <div className="p-6 flex items-center justify-between border-b border-white/5">
-                            <div className="flex items-center gap-3">
-                                <div className="w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center">
-                                    <img src="/images/scout-emblem.jpg" alt="" className="w-8 h-8 rounded-lg" />
+                            <div className="flex items-center gap-4">
+                                <div className="w-12 h-12 bg-slate-900 rounded-xl flex items-center justify-center border border-white/10">
+                                    <img src={logoImage} alt="Leopard Scout City" className="w-10 h-10 object-contain" />
                                 </div>
-                                <span className="font-black text-xl">{t('nav.home')}</span>
+                                <span className="font-black text-xl text-white">{isAr ? 'مدينة الفهود' : 'Leopard City'}</span>
                             </div>
                             <button onClick={() => setIsOpen(false)} className="w-12 h-12 flex items-center justify-center bg-white/5 rounded-xl">
                                 <X size={24} />
@@ -237,17 +241,20 @@ const Navbar = () => {
                         </div>
                         
                         <div className="flex-1 overflow-y-auto p-6 space-y-2">
-                            {[...primaryLinks, ...secondaryLinks].map((link) => (
+                            {[...primaryLinks, ...secondaryLinks].map((link) => {
+                                const Icon = (link as any).icon;
+                                return (
                                 <Link 
                                     key={link.path} 
                                     to={link.path} 
                                     onClick={() => setIsOpen(false)} 
                                     className="flex items-center gap-4 p-5 rounded-3xl text-xl font-black text-slate-300 hover:text-green-400 hover:bg-green-500/10 transition-all"
                                 >
-                                    {link.icon && <link.icon size={24} />}
+                                    {Icon && <Icon size={24} />}
                                     {link.label}
                                 </Link>
-                            ))}
+                                );
+                            })}
                         </div>
 
                         <div className="p-8 border-t border-white/5 flex gap-4">

@@ -1,3 +1,4 @@
+
 import HeroSection from '../components/HeroSection';
 import sdgsImg from '../assets/sdgs-scouts.jpg';
 import safeFromHarmImg from '../assets/safe-from-harm.png';
@@ -34,7 +35,7 @@ const WhatWeDo = () => {
   const safeFromHarmPrinciples = t("whatWeDo.sfhPrinciples", { returnObjects: true }) as string[];
 
   return (
-    <div className="min-h-screen">
+    <div className={`min-h-screen ${isRTL ? 'font-cairo' : 'font-inter'}`}>
 
       <HeroSection 
         fullWidth
@@ -46,7 +47,6 @@ const WhatWeDo = () => {
           "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
           "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=1200"
         ]}
-        zoomDuration={6}
       />
 
       <section className="py-24 bg-slate-50">
@@ -83,7 +83,7 @@ const WhatWeDo = () => {
                     {t(`whatWeDo.programs.${p.key}.desc`)}
                   </p>
                   <div className="flex items-center gap-2 text-primary font-black text-sm opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                    <span>{isRTL ? "اكتشف أكثر" : "Learn more"}</span>
+                    <span>{t("whoWeAre.readMore")}</span>
                     <ArrowIcon size={16} className="group-hover:translate-x-1 transition-transform" />
                   </div>
                 </Link>
@@ -112,11 +112,9 @@ const WhatWeDo = () => {
               </p>
               <div className="grid grid-cols-2 gap-4">
                 {sdgGoals.map((g, i) => (
-                  <a 
+                  <Link 
                     key={i} 
-                    href={g.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    to={`/sdgs/${g.num}`}
                     className="flex items-center gap-4 bg-slate-800/80 backdrop-blur-sm rounded-[1.5rem] p-4 border border-white/10 shadow-sm hover:shadow-lg hover:border-emerald-500/50 transition-all cursor-pointer group/sdg" 
                     {...getSignProps("scouting")}
                   >
@@ -124,7 +122,7 @@ const WhatWeDo = () => {
                       {g.num}
                     </div>
                     <span className="text-white font-black text-sm group-hover/sdg:text-emerald-400 transition-colors">{g.title}</span>
-                  </a>
+                  </Link>
                 ))}
               </div>
             </motion.div>

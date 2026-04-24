@@ -1,0 +1,89 @@
+﻿src/components/CartDrawer.tsx(9,13): error TS2339: Property 'state' does not exist on type 'CartContextType'.
+src/components/CartDrawer.tsx(9,80): error TS2339: Property 'totalItems' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(12,5): error TS2339: Property 'setIsOpen' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(20,5): error TS2339: Property 'hasPhysicalItems' does not exist on type 'CartContextType'.
+src/components/CartSidebar.tsx(35,14): error TS2339: Property 'title' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(35,25): error TS2339: Property 'size' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(35,38): error TS2339: Property 'size' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(35,103): error TS2339: Property 'prices' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(35,136): error TS2345: Argument of type 'string' is not assignable to parameter of type 'CurrencyCode'.
+src/components/CartSidebar.tsx(39,161): error TS2345: Argument of type 'string' is not assignable to parameter of type 'CurrencyCode'.
+src/components/CartSidebar.tsx(76,71): error TS2339: Property 'prices' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(79,35): error TS2339: Property 'id' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(79,46): error TS2339: Property 'size' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(81,27): error TS2339: Property 'image' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(82,38): error TS2339: Property 'image' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(90,98): error TS2339: Property 'title' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(92,31): error TS2339: Property 'size' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(94,35): error TS2339: Property 'size' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(97,31): error TS2339: Property 'isDigital' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(108,49): error TS2339: Property 'prices' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(108,79): error TS2345: Argument of type 'string' is not assignable to parameter of type 'CurrencyCode'.
+src/components/CartSidebar.tsx(116,62): error TS2339: Property 'id' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(116,85): error TS2554: Expected 2 arguments, but got 3.
+src/components/CartSidebar.tsx(116,90): error TS2339: Property 'size' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(123,62): error TS2339: Property 'id' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(123,85): error TS2554: Expected 2 arguments, but got 3.
+src/components/CartSidebar.tsx(123,90): error TS2339: Property 'size' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(130,56): error TS2339: Property 'id' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(130,60): error TS2554: Expected 1 arguments, but got 2.
+src/components/CartSidebar.tsx(130,65): error TS2339: Property 'size' does not exist on type 'CartItem'.
+src/components/CartSidebar.tsx(164,74): error TS2345: Argument of type 'string' is not assignable to parameter of type 'CurrencyCode'.
+src/components/CurrencySelector.tsx(7,11): error TS2339: Property 'selectedCurrencies' does not exist on type 'CurrencyContextType'.
+src/components/CurrencySelector.tsx(25,35): error TS2339: Property 'countryCode' does not exist on type 'GeoData'.
+src/components/CurrencySelector.tsx(25,58): error TS2339: Property 'region' does not exist on type 'GeoData'.
+src/components/GracePeriodBanner.tsx(23,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/components/GroupShowcase.tsx(35,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/components/Navbar.tsx(23,13): error TS2339: Property 'totalItems' does not exist on type 'CartContextType'.
+src/components/Navbar.tsx(251,43): error TS2339: Property 'icon' does not exist on type '{ path: string; label: string; }'.
+src/components/Navbar.tsx(251,57): error TS2339: Property 'icon' does not exist on type '{ path: string; label: string; }'.
+src/components/ScoutGroupCards.tsx(27,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/components/shop/ProductPortal.tsx(51,11): error TS2339: Property 'selectedCurrencies' does not exist on type 'CurrencyContextType'.
+src/components/shop/ProductPortal.tsx(203,45): error TS7006: Parameter 'code' implicitly has an 'any' type.
+src/components/shop/ProductPortal.tsx(206,43): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ EGP: number; USD: number; EUR: number; }'.
+src/components/ShopLayout.tsx(16,44): error TS2345: Argument of type 'string' is not assignable to parameter of type 'CurrencyCode'.
+src/components/ui/alert-dialog.tsx(2,39): error TS2307: Cannot find module '@radix-ui/react-alert-dialog' or its corresponding type declarations.
+src/components/ui/calendar.tsx(3,27): error TS2307: Cannot find module 'react-day-picker' or its corresponding type declarations.
+src/components/ui/chart.tsx(2,36): error TS2307: Cannot find module 'recharts' or its corresponding type declarations.
+src/components/ui/chart.tsx(163,25): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/ui/chart.tsx(163,31): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/components/ui/chart.tsx(249,21): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/ui/command.tsx(3,45): error TS2307: Cannot find module 'cmdk' or its corresponding type declarations.
+src/components/ui/drawer.tsx(2,43): error TS2307: Cannot find module 'vaul' or its corresponding type declarations.
+src/components/ui/form.tsx(4,99): error TS2307: Cannot find module 'react-hook-form' or its corresponding type declarations.
+src/components/ui/input-otp.tsx(2,43): error TS2307: Cannot find module 'input-otp' or its corresponding type declarations.
+src/components/ui/input-otp.tsx(29,44): error TS18046: 'inputOTPContext' is of type 'unknown'.
+src/components/ui/resizable.tsx(2,37): error TS2307: Cannot find module 'react-resizable-panels' or its corresponding type declarations.
+src/components/ui/sonner.tsx(1,26): error TS2307: Cannot find module 'next-themes' or its corresponding type declarations.
+src/components/ui/toggle-group.tsx(2,39): error TS2307: Cannot find module '@radix-ui/react-toggle-group' or its corresponding type declarations.
+src/components/ui/toggle.tsx(2,34): error TS2307: Cannot find module '@radix-ui/react-toggle' or its corresponding type declarations.
+src/hooks/useAuth.ts(11,79): error TS7006: Parameter '_event' implicitly has an 'any' type.
+src/hooks/useAuth.ts(11,87): error TS7006: Parameter 'session' implicitly has an 'any' type.
+src/hooks/useAuth.ts(29,48): error TS7031: Binding element 'session' implicitly has an 'any' type.
+src/integrations/supabase/mock.ts(2,10): error TS2305: Module '"../../types/postType"' has no exported member 'PostType'.
+src/layouts/ShopLayout.tsx(15,44): error TS2345: Argument of type 'string' is not assignable to parameter of type 'CurrencyCode'.
+src/pages/Checkout.tsx(31,25): error TS2339: Property 'prices' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(31,56): error TS2339: Property 'prices' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(46,38): error TS2339: Property 'id' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(46,51): error TS2339: Property 'title' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(46,67): error TS2339: Property 'prices' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(65,42): error TS2339: Property 'id' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(65,55): error TS2339: Property 'title' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(65,71): error TS2339: Property 'prices' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(93,41): error TS2339: Property 'title' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(93,77): error TS2339: Property 'prices' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(93,101): error TS2339: Property 'prices' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(208,34): error TS2339: Property 'id' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(210,85): error TS2339: Property 'title' does not exist on type 'CartItem'.
+src/pages/Checkout.tsx(213,84): error TS2339: Property 'prices' does not exist on type 'CartItem'.
+src/pages/GroupMagazine.tsx(45,16): error TS7031: Binding element 'data' implicitly has an 'any' type.
+src/pages/InclusiveLibrary.tsx(402,34): error TS2349: This expression is not callable.
+  Type 'String' has no call signatures.
+src/pages/InclusiveLibrary.tsx(402,91): error TS2349: This expression is not callable.
+  Type 'String' has no call signatures.
+src/pages/InclusiveLibrary.tsx(402,114): error TS2349: This expression is not callable.
+  Type 'String' has no call signatures.
+src/pages/Library.tsx(15,73): error TS7006: Parameter 'res' implicitly has an 'any' type.
+src/pages/Store.tsx(205,108): error TS2339: Property 'title' does not exist on type 'Product'.
+src/pages/Store.tsx(206,104): error TS2551: Property 'prices' does not exist on type 'Product'. Did you mean 'price'?
+src/test/example.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.

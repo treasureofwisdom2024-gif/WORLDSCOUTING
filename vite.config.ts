@@ -1,19 +1,24 @@
+
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
+import path from 'path';
 
 // https://vitejs.dev/config/
-// Note: vite-tsconfig-paths removed — Vite 8 supports tsconfig paths natively
 export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
   ],
   resolve: {
-    tsconfigPaths: true,
+    alias: {
+      '@': path.resolve(__dirname, './src'),
+    },
   },
   server: {
     port: 5173,
+    strictPort: true, // Prevent port jumping
+    host: true,
     proxy: {
       '/api': {
         target: 'http://localhost:3001',
@@ -22,4 +27,3 @@ export default defineConfig({
     },
   },
 });
-// Trigger dev server restart 4

@@ -1,7 +1,7 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
-import logo from '../assets/logo-leopards.png';
+import logoImage from "@/assets/مدينة الفهود الكشفية الأرشادية لذوي الهمم والأسوياء_1.png";
 import { Sparkles, X } from "lucide-react";
 import { useSignLanguage } from '../hooks/useSignLanguage';
 import { Link } from "react-router-dom";
@@ -99,7 +99,7 @@ const HeroSection = ({ title, subtitle, badge, images: customImages, fullWidth =
                exit={{ opacity: 0, y: -20, scale: 0.9 }}
                className="bg-white/10 backdrop-blur-3xl px-10 py-4 rounded-[3rem] border border-white/20 text-white font-black text-sm shadow-[0_20px_50px_rgba(0,0,0,0.3)] flex items-center gap-6"
             >
-              <img src={logo} className="w-14 h-14 object-contain animate-sign-wave" alt="" />
+              <img src={logoImage} className="w-14 h-14 object-contain animate-sign-wave" alt="" />
               <span {...getSignProps("scouting")}>{t("hero.welcome")}</span>
               <button 
                 onClick={() => setIsSignVisible(false)} 
@@ -133,13 +133,15 @@ const HeroSection = ({ title, subtitle, badge, images: customImages, fullWidth =
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.8 }}
-            className="text-5xl md:text-8xl font-black tracking-tighter leading-[0.85] drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)]" 
-            style={{ fontFamily: isRTL ? "Cairo" : "Inter" }}
+            className={`text-5xl md:text-8xl font-black tracking-tighter leading-[0.85] drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)] ${isRTL ? "font-cairo" : "font-inter"}`} 
             {...getSignProps("scouting")}
           >
-            {(title || "").split(' ').map((word, i) => (
-               <span key={i} className={word === "الكشافة" || word === "Scouting" ? "text-primary italic" : ""}>{word} </span>
-            ))}
+            {(title || "").split(' ').map((word, i) => {
+               const isHighlight = word === "الكشافة" || word === "Scouting" || word === "الكشفية";
+               return (
+                 <span key={i} className={isHighlight ? "text-primary italic" : ""}>{word} </span>
+               );
+            })}
           </motion.h1>
           
           <motion.p 

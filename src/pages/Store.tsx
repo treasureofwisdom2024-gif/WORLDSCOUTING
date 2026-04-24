@@ -40,7 +40,7 @@ const CATEGORIES = [
 const Store = () => {
   const { t, i18n } = useTranslation();
   const isRTL = i18n.language === "ar";
-  const { items, addItem, removeItem, itemCount, total } = useCart();
+  const { state: { items }, addItem, removeItem, totalItems: itemCount, subtotal: total } = useCart();
   const { protectPrice, formatPrice } = useCurrency();
   const { getSignProps } = useSignLanguage();
   
@@ -57,11 +57,11 @@ const Store = () => {
 
   const handleAddToCart = (product: StoreProduct) => {
     addItem({
-      id: product.id,
+      id: product.id as any,
       title: isRTL ? product.name.ar : product.name.en,
       prices: product.price,
       image: product.image
-    });
+    } as any);
     setIsCartOpen(true);
   };
 
@@ -198,7 +198,7 @@ const Store = () => {
                     <p className="font-bold text-lg">{t("shop.cartEmpty")}</p>
                   </div>
                 ) : (
-                  items.map(item => (
+                  items.map((item: any) => (
                     <motion.div layout key={item.id} className="flex gap-4 p-4 bg-slate-50 rounded-[2rem] border border-slate-100">
                       <img src={item.image} alt="" className="w-20 h-20 rounded-2xl object-cover" />
                       <div className="flex-1 flex flex-col justify-center">

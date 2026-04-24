@@ -1,7 +1,8 @@
 import { useAccessibility } from '../contexts/AccessibilityContext';
 
 export function useSignLanguage() {
-  const { isSignMode, setSignVideo } = useAccessibility();
+  const { mode, setSignActive } = useAccessibility();
+  const isSignMode = mode === 'sign';
 
   const getSignProps = (signKey: string) => {
     // We bind 'data-sign' to the element so the global hover engine in
@@ -15,8 +16,8 @@ export function useSignLanguage() {
         // Fallback for click events if we are explicitly clicking interactive elements
         // The global engine usually takes care of hover, but click adds extra layer of feedback
         // Just setting it here.
-        setSignVideo(null); // Force sync
-        setTimeout(() => setSignVideo(signKey), 50);
+        setSignActive(false); // Force sync
+        setTimeout(() => setSignActive(!!signKey), 50);
       }
     };
   };

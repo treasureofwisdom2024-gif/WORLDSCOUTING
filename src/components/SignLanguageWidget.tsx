@@ -209,7 +209,7 @@ const SignLanguageWidget = () => {
                         : '0 0 0 2px rgba(124,58,237,0.2), 0 12px 40px -8px rgba(124,58,237,0.55), 0 4px 16px rgba(0,0,0,0.5)',
                 }}
                 className={`
-                    fixed bottom-28 ${isAr ? 'left-6 md:left-10' : 'right-6 md:right-10'} z-[200]
+                    fixed bottom-40 ${isAr ? 'left-4 md:left-8' : 'right-4 md:right-8'} z-[200]
                     w-[72px] h-[72px] rounded-[1.8rem] flex flex-col items-center justify-center gap-1
                     border-2 select-none cursor-pointer transition-colors duration-300
                     ${signActive
