@@ -16,6 +16,7 @@ import Footer from './components/Footer';
 import CartDrawer from './components/CartDrawer';
 import ScrollToTop from './components/ScrollToTop';
 import AIAssistantWidget from './components/AIAssistantWidget';
+import SignLanguageWidget from './components/SignLanguageWidget';
 
 // Lazy loading for better performance
 const Index = lazy(() => import('./pages/Index'));
@@ -120,6 +121,7 @@ const AppContent = () => {
                 <Footer />
                 <CartDrawer />
                 <AIAssistantWidget />
+                <SignLanguageWidget />
             </Router>
         </div>
     );

@@ -22,7 +22,6 @@ const AIAssistantWidget = () => {
     { id: "standard", icon: PersonStanding, label: "الوضع القياسي", enLabel: "Standard Mode" },
     { id: "sign", icon: HandMetal, label: "لغة الإشارة", enLabel: "Sign Language" },
     { id: "audio", icon: Mic, label: "الوصف الصوتي", enLabel: "Audio Description" },
-    { id: "motor", icon: Layout, label: "تبسيط حركي", enLabel: "Simplified Motion" },
   ];
 
   const handleLanguageToggle = () => {
@@ -31,7 +30,7 @@ const AIAssistantWidget = () => {
   };
 
   return (
-    <div className="fixed bottom-10 left-6 md:left-10 z-[100] flex flex-col items-start font-cairo" dir={isRTL ? "rtl" : "ltr"}>
+    <div className="fixed bottom-10 left-6 md:left-10 z-[100] flex flex-col items-start font-cairo" dir="ltr">
       <AnimatePresence>
         {isOpen && (
           <motion.div 
@@ -111,6 +110,31 @@ const AIAssistantWidget = () => {
                       </button>
                     ))}
                   </div>
+
+                  {/* Sign Language Usage Guide */}
+                  {mode === 'sign' && (
+                    <div className="mt-2 p-4 bg-emerald-500/10 border border-emerald-500/20 rounded-2xl space-y-2">
+                      <div className="flex items-center gap-2 mb-1">
+                        <span className="text-lg">🤟</span>
+                        <span className="text-xs font-black text-emerald-400 uppercase tracking-wide">
+                          {isRTL ? 'كيفية استخدام لغة الإشارة' : 'How to use Sign Language'}
+                        </span>
+                      </div>
+                      {(isRTL ? [
+                        '١. تفعيل الوضع هذا يشغل زر اليد في أسفل الشاشة',
+                        '٢. مرر الماوس فوق أي كلمة أو جملة',
+                        '٣. ستظهر بطاقة بالإيموجي والترجمة الإشارية',
+                        '٤. اضغط على زر اليد لإيقاف الوضع'
+                      ] : [
+                        '1. This mode activates the hand button at the bottom',
+                        '2. Hover your mouse over any word or sentence',
+                        '3. A sign language card will appear instantly',
+                        '4. Click the hand button again to disable'
+                      ]).map((step, i) => (
+                        <p key={i} className="text-[10px] text-emerald-300/80 leading-relaxed">{step}</p>
+                      ))}
+                    </div>
+                  )}
 
                   {/* System Toggles */}
                   <div className="space-y-3 pt-4 border-t border-slate-100">

@@ -23,7 +23,7 @@ const DEMO_USER: User = {
     id: '1',
     name: 'أحمد الكشاف',
     nameEn: 'Ahmed Al-Kashaf',
-    email: 'demo@scoutworld.org',
+    email: 'admin@scout.org',
     avatar: '/images/avatar.jpg',
     rank: 'قائد وحدة',
     rankEn: 'Unit Leader',
@@ -84,7 +84,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const login = async (email: string, password: string): Promise<{ success: boolean; error?: string }> => {
         await new Promise(resolve => setTimeout(resolve, 1500));
 
-        if (email === 'demo@scoutworld.org' && password === 'Scout2025!') {
+        if (email === 'admin@scout.org' && password === 'scout2024') {
             saveSession(DEMO_USER);
             return { success: true };
         }
@@ -100,7 +100,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const register = async (name: string, email: string, password: string): Promise<{ success: boolean; error?: string }> => {
         await new Promise(resolve => setTimeout(resolve, 1500));
 
-        if (email === 'demo@scoutworld.org') {
+        if (email === 'admin@scout.org') {
             return { success: false, error: 'البريد الإلكتروني مسجل مسبقاً' };
         }
 
@@ -182,3 +182,4 @@ export function useAuth() {
     }
     return context;
 }
+

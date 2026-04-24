@@ -32,13 +32,17 @@
         }
     },
     "nav": {
-        "home": "Home",
+        "home": "Scouting World",
+        "about": "Who We Are",
+        "whatWeDo": "What We Do",
+        "programs": "Programs",
+        "events": "Events",
         "newsroom": "Newsroom",
-        "treehouse": "Training Platform",
-        "woodBadge": "Wood Badge",
+        "treehouse": "Treehouse",
         "accessibility": "Accessibility",
-        "about": "About Us",
-        "contact": "Contact",
+        "woodBadge": "🪓 Wood Badge",
+        "shop": "Shop",
+        "contact": "Join Us",
         "language": "العربية"
     },
     "home": {
@@ -492,5 +496,14 @@
         "subtitle": "Join Our Next Adventure",
         "upcoming": "Upcoming Events",
         "past": "Past Events"
+    },
+    "stats": {
+        "activeScouts": "57 Million+",
+        "location": "Active Scouts",
+        "globalDesc": "We are part of the largest educational youth movement in the world, empowering young people to be ready for life.",
+        "years": "Years of Impact",
+        "camps": "Global Events",
+        "sdgTitle": "Scouts for SDGs",
+        "sdgDesc": "Scouting is the world's largest coordinated youth contribution to the Sustainable Development Goals."
     }
 }

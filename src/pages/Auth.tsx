@@ -137,8 +137,8 @@ const Auth = () => {
                         <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 max-w-sm">
                             <p className="text-purple-200 text-sm mb-3 font-medium">{isAr ? 'بيانات تجريبية:' : 'Demo Credentials:'}</p>
                             <div className="space-y-2 text-white font-mono text-sm">
-                                <p><span className="text-purple-300">Email:</span> demo@scoutworld.org</p>
-                                <p><span className="text-purple-300">Pass:</span> Scout2025!</p>
+                                <p><span className="text-purple-300">Email:</span> admin@scout.org</p>
+                                <p><span className="text-purple-300">Pass:</span> scout2024</p>
                             </div>
                         </div>
 
@@ -175,8 +175,8 @@ const Auth = () => {
                                     key={tab.key}
                                     onClick={() => handleModeChange(tab.key as AuthMode)}
                                     className={`flex-1 py-2.5 rounded-lg text-sm font-medium transition-all ${mode === tab.key
-                                            ? 'bg-white dark:bg-slate-700 text-purple-600 dark:text-purple-400 shadow-sm'
-                                            : 'text-gray-500 hover:text-gray-700 dark:hover:text-gray-300'
+                                        ? 'bg-white dark:bg-slate-700 text-purple-600 dark:text-purple-400 shadow-sm'
+                                        : 'text-gray-500 hover:text-gray-700 dark:hover:text-gray-300'
                                         }`}
                                 >
                                     {tab.label}

@@ -1,6 +1,6 @@
 import { useAccessibility, type AccessMode } from '../contexts/AccessibilityContext';
 import { useVoiceAssist } from '../hooks/useVoiceAssist';
-import { Users, Eye, Ear, Accessibility } from "lucide-react";
+import { Users, Eye, Ear } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 const cards: { mode: AccessMode; icon: typeof Users; key: string; gradient: string }[] = [
@@ -21,12 +21,6 @@ const cards: { mode: AccessMode; icon: typeof Users; key: string; gradient: stri
     icon: Ear,
     key: "sign",
     gradient: "from-[hsl(200,100%,33%)] to-[hsl(200,80%,50%)]",
-  },
-  {
-    mode: "motor",
-    icon: Accessibility,
-    key: "motor",
-    gradient: "from-[hsl(153,43%,18%)] to-[hsl(153,35%,35%)]",
   },
 ];
 
@@ -58,8 +52,8 @@ const HeroAccessCards = () => {
           </p>
         </div>
 
-        {/* Cards Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* Cards Grid — 3 columns max */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
           {cards.map((card) => {
             const Icon = card.icon;
             const active = mode === card.mode;
@@ -92,10 +86,9 @@ const HeroAccessCards = () => {
                 {/* Text */}
                 <h3 className="font-heading font-bold text-lg text-foreground mb-1">{title}</h3>
                 <p className="text-[10px] text-primary uppercase font-bold tracking-tighter mb-3">
-                  {card.key === "standard" ? "الوضع القياسي" : 
-                   card.key === "audio" ? "المساعدة الصوتية" : 
-                   card.key === "sign" ? "لغة الإشارة" : 
-                   card.key === "motor" ? "دعم الحركة" : ""}
+                  {card.key === "standard" ? (i18n.language === 'ar' ? "الوضع القياسي" : "Standard Mode") : 
+                   card.key === "audio" ? (i18n.language === 'ar' ? "المساعدة الصوتية" : "Voice Assistance") : 
+                   card.key === "sign" ? (i18n.language === 'ar' ? "لغة الإشارة" : "Sign Language") : ""}
                 </p>
                 <p className="text-sm text-muted-foreground leading-relaxed font-medium">{desc}</p>
 

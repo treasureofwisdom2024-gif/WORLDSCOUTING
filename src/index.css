@@ -89,10 +89,73 @@ body {
     -moz-osx-font-smoothing: grayscale;
 }
 
-/* RTL Support */
+/* ── RTL / Arabic Full Support ──────────────────────────────── */
 [dir="rtl"] body {
     font-family: 'Cairo', sans-serif;
+    text-align: right;
 }
+
+/* All text elements default to RTL alignment */
+[dir="rtl"] p,
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5,
+[dir="rtl"] h6,
+[dir="rtl"] span,
+[dir="rtl"] li,
+[dir="rtl"] label,
+[dir="rtl"] input,
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+    font-family: 'Cairo', sans-serif;
+}
+
+/* Flip flex row directions */
+[dir="rtl"] .flex-row          { flex-direction: row-reverse; }
+[dir="rtl"] .flex-row-reverse  { flex-direction: row; }
+
+/* Margins & paddings — swap left/right */
+[dir="rtl"] .ml-auto { margin-left: unset; margin-right: auto; }
+[dir="rtl"] .mr-auto { margin-right: unset; margin-left: auto; }
+
+/* Text alignment helpers */
+[dir="rtl"] .text-left   { text-align: right; }
+[dir="rtl"] .text-right  { text-align: left; }
+
+/* Rounded corners — swap for RTL cards */
+[dir="rtl"] .rounded-tl-none { border-top-left-radius: unset; border-top-right-radius: 0; }
+[dir="rtl"] .rounded-tr-none { border-top-right-radius: unset; border-top-left-radius: 0; }
+
+/* Number/price inputs remain LTR */
+[dir="rtl"] input[type="number"],
+[dir="rtl"] input[type="tel"],
+[dir="rtl"] input[type="email"] {
+    direction: ltr;
+    text-align: left;
+}
+
+/* Preserve logical-property support for Tailwind utilities */
+[dir="rtl"] .ps-4  { padding-inline-start: 1rem; }
+[dir="rtl"] .pe-4  { padding-inline-end: 1rem; }
+[dir="rtl"] .ms-auto { margin-inline-start: auto; }
+[dir="rtl"] .me-auto { margin-inline-end: auto; }
+
+/* Sidebar / off-canvas — ensure start/end positioning works */
+[dir="rtl"] .start-0 { left: unset; right: 0; }
+[dir="rtl"] .end-0   { right: unset; left: 0; }
+
+/* Icon rotation — chevrons, arrows etc */
+[dir="rtl"] .rtl-flip {
+    transform: scaleX(-1);
+}
+
+/* Font weight bump for Arabic readability */
+[dir="rtl"] .font-medium   { font-weight: 500; }
+[dir="rtl"] .font-semibold { font-weight: 600; }
+[dir="rtl"] .font-bold     { font-weight: 700; }
+
 
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
